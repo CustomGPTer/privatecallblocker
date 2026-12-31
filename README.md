@@ -37,7 +37,7 @@ The wording for each language is in `tools/lang/`. After changing one, run `pyth
 
 Private Call Blocker stops the numbers you choose before your phone rings. Type one in, paste it, or tap Block on the card that appears after a nuisance call.
 
-Your own list comes first. If you want more, you can also stop withheld, foreign, premium rate or made-up numbers. The app has no internet permission, so nobody else ever sees who rings you.
+Your own list comes first. If you want more, you can also stop withheld, foreign, premium rate or made-up numbers. The app has no internet permission, so your calls and lists stay on your phone.
 
 ### Your own numbers
 
