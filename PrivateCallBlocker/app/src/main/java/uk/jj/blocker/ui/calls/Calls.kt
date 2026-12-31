@@ -40,7 +40,7 @@ fun CallsTab(nav: Nav) {
     ListPage(s(R.string.tab_calls)) {
         item("tip") { Tip("calls", s(R.string.tip_calls), s(R.string.tip_calls_b)) }
         item("pick") { Segments(listOf(s(R.string.calls_all), s(R.string.calls_stopped), s(R.string.calls_through)), pick) { pick = it } }
-        if (calls.isEmpty()) item("none") { Empty(Icons.Rounded.CallReceived, s(if (pick == 1) R.string.calls_none_stopped else R.string.calls_none), s(R.string.calls_none_b)) }
+        if (calls.isEmpty()) item("none") { Empty(Icons.Rounded.CallReceived, s(if (pick == 1) R.string.calls_none_stopped else R.string.calls_none), s(if (st.keepDays > 0) R.string.calls_none_b else if (st.repeat) R.string.set_keep_0b else R.string.keep_0)) }
         days.forEach { (d, list) ->
             item("day$d") { SectionLabel(dayName(d)) }
             items(list, { "${it.at}-${it.number}" }) { r -> val can = r.number.isNotEmpty() && st.blocked.none { it.id == r.number } && !Numbers.emergency(r.number)

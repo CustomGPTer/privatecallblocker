@@ -4,6 +4,7 @@
 
 package uk.jj.blocker.call
 
+import android.app.AlarmManager
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -12,6 +13,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.graphics.drawable.Icon
+import android.os.SystemClock
 import uk.jj.blocker.MainActivity
 import uk.jj.blocker.R
 import uk.jj.blocker.data.*
@@ -28,7 +30,7 @@ object Notices {
         NotificationChannel(STOPPED, c.getString(R.string.ch_stopped), NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) },
         NotificationChannel(RECENT, c.getString(R.string.ch_recent), NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) }))
     private fun open(c: Context, route: String) = PendingIntent.getActivity(c, route.hashCode(), Intent(c, MainActivity::class.java).setAction("open").putExtra("route", route).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
-    private fun action(c: Context, what: String, number: String, id: Int, label: Int) = Notification.Action.Builder(null as Icon?, c.getString(label), PendingIntent.getBroadcast(c, (what + number).hashCode(), Intent(c, NoticeReceiver::class.java).setAction(what).putExtra("number", number).putExtra("id", id), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)).apply { if (android.os.Build.VERSION.SDK_INT >= 31) setAuthenticationRequired(true) }.build() // Nobody can change the lists from a locked phone.
+    private fun action(c: Context, what: String, number: String, id: Int, label: Int) = Notification.Action.Builder(null as Icon?, c.getString(label), PendingIntent.getBroadcast(c, (what + number + id).hashCode(), Intent(c, NoticeReceiver::class.java).setAction(what).putExtra("number", number).putExtra("id", id), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)).apply { if (android.os.Build.VERSION.SDK_INT >= 31) setAuthenticationRequired(true) }.build() // Nobody can change the lists from a locked phone.
     private fun base(c: Context, channel: String, title: String, text: String?, hidden: Int): Notification.Builder { channels(c)
         fun b() = Notification.Builder(c, channel).setSmallIcon(R.drawable.ic_notify).setColor(0xFF3FA9F5.toInt())
         return b().setContentTitle(title).setContentText(text).setAutoCancel(true).setVisibility(Notification.VISIBILITY_PRIVATE).setPublicVersion(b().setContentTitle(c.getString(hidden)).build()) }
@@ -56,8 +58,11 @@ fun Why.text() = when (this) {
     Why.FAKE -> R.string.why_fake; Why.UNISSUED -> R.string.why_unissued; Why.UNKNOWN -> R.string.why_unknown
 }
 
-/** The Block and Always allow buttons on a notification, and the pause button on the widget. */
+/** For anyone who keeps no history: clears the last five minutes once they're up, even if the app isn't opened and nobody else rings. */
+object Later { fun tidy(c: Context) { c.getSystemService(AlarmManager::class.java)?.set(AlarmManager.ELAPSED_REALTIME, SystemClock.elapsedRealtime() + REPEAT_MS + 5_000, PendingIntent.getBroadcast(c, 9, Intent(c, NoticeReceiver::class.java).setAction("tidy"), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)) } }
+
+/** The Block and Always allow buttons on a notification, the pause button on the widget, and [Later]. */
 class NoticeReceiver : BroadcastReceiver() {
-    override fun onReceive(c: Context, i: Intent) { val number = i.getStringExtra("number") ?: if (i.action == "toggle") "" else return; val id = i.getIntExtra("id", 0); val hold = goAsync()
-        thread { try { if (Repo.ready(8_000)) { when (i.action) { "toggle" -> if (!Repo.state.lock) { Phone.refresh(c); Repo.update { it.copy(protect = !it.protect) } }; "block" -> { Repo.block(Entry(number)); Notices.done(c, id, R.string.n_blocked, number) }; "allow" -> { Repo.allow(Entry(number)); Notices.done(c, id, R.string.n_allowed, number) } }; Repo.settle() } } finally { hold.finish() } } }
+    override fun onReceive(c: Context, i: Intent) { val number = i.getStringExtra("number") ?: if (i.action == "toggle" || i.action == "tidy") "" else return; val id = i.getIntExtra("id", 0); val hold = goAsync()
+        thread { try { if (Repo.ready(8_000)) { when (i.action) { "toggle" -> if (!Repo.state.lock) { Phone.refresh(c); Repo.update { it.copy(protect = !it.protect) } }; "tidy" -> Repo.tidy(); "block" -> { Repo.block(Entry(number)); Notices.done(c, id, R.string.n_blocked, number) }; "allow" -> { Repo.allow(Entry(number)); Notices.done(c, id, R.string.n_allowed, number) } }; Repo.settle() } } finally { hold.finish() } } }
 }

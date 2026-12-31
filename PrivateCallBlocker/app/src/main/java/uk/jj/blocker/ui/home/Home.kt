@@ -55,7 +55,7 @@ fun askRole(onYes: () -> Unit = {}): () -> Unit { val c = LocalContext.current; 
 
 @Composable
 fun HomeTab(nav: Nav) {
-    val st = Repo.state; val p = P; val g = guarding(st); val turnOn = askRole(); val view = LocalView.current; val week = remember(st.calls, Now.ms / 60_000) { st.calls.count { it.act != null && Now.ms - it.at < 7 * 86_400_000L } }
+    val st = Repo.state; val p = P; val g = guarding(st); val turnOn = askRole(); val view = LocalView.current; val week = remember(st.calls, st.tally, Now.ms / 60_000) { st.week(Now.ms) }
     // The newest call that got through from a number the user hasn't decided about yet.
     val c = LocalContext.current; val recent = remember(st.calls, st.blocked, st.allowed, Now.visits) { uk.jj.blocker.ui.simple.undecided(st, Now.ms)?.takeIf { Phone.name(c, it.number) == null } }
     Page(null) {

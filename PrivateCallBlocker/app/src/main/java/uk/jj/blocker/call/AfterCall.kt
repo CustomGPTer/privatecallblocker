@@ -59,16 +59,19 @@ import uk.jj.blocker.ui.theme.P
  * Any app could ask for it to be shown, so it never does anything until the user taps a button.
  */
 class AfterCallActivity : ComponentActivity() {
-    private var number by mutableStateOf<String?>(null); private var answered = true
+    private var number by mutableStateOf<String?>(null); private var answered = true; private var rung = ""
     override fun attachBaseContext(c: Context) = super.attachBaseContext(Lang.wrap(c))
     override fun onCreate(b: Bundle?) { super.onCreate(b); enableEdgeToEdge(); if (android.os.Build.VERSION.SDK_INT >= 29) window.isNavigationBarContrastEnforced = false; Lang.settle(this); take(intent)
         setContent { val st = Repo.state; val dark = when (st.theme) { "dark", "black" -> true; "light" -> false; else -> isSystemInDarkTheme() }
             number?.let { n -> var show by remember(n) { mutableStateOf(false) }; LaunchedEffect(n, Repo.load) { if (Repo.load == Repo.Load.READY && wanted(n)) show = true else if (Repo.load != Repo.Load.LOADING) finish() }; if (show) BlockerTheme(dark, st.theme == "black") { uk.jj.blocker.ui.simple.Bigger { AfterCard(n, { startActivity(Intent(this, MainActivity::class.java).setAction("open").putExtra("route", "number:$n").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); finish() }, ::finish) } } } } }
     override fun onNewIntent(i: Intent) { super.onNewIntent(i); take(i) }
 
-    private fun take(i: Intent) { @Suppress("DEPRECATION") val raw = ScreenService.numberOf(i.getParcelableExtra<Uri>(TelecomManager.EXTRA_HANDLE)); if (raw.isNullOrEmpty()) return finish(); Notices.clearRecent(this); answered = i.getIntExtra(TelecomManager.EXTRA_DISCONNECT_CAUSE, DisconnectCause.UNKNOWN) !in listOf(DisconnectCause.MISSED, DisconnectCause.REJECTED); number = Numbers.key(raw) }
+    private fun take(i: Intent) { @Suppress("DEPRECATION") val raw = ScreenService.numberOf(i.getParcelableExtra<Uri>(TelecomManager.EXTRA_HANDLE)); if (raw.isNullOrEmpty()) return finish(); Notices.clearRecent(this); answered = i.getIntExtra(TelecomManager.EXTRA_DISCONNECT_CAUSE, DisconnectCause.UNKNOWN) !in listOf(DisconnectCause.MISSED, DisconnectCause.REJECTED); rung = Numbers.dialled(raw); number = Numbers.key(raw) }
     /** Whether there's still something to decide about this caller. */
-    private fun wanted(n: String): Boolean { if (!askAbout(Repo.state, n, Repo.latest, answered, Repo.now()) || Phone.name(this, n) != null) return false
+    private fun wanted(n: String): Boolean { val now = Repo.now()
+        // Rung with 141 or the like in front, so it isn't written the way callers' numbers are.
+        if (rung != n && rung in Repo.state.dialled && !askAbout(Repo.state, rung, Repo.latest, answered, now)) return false
+        if (!askAbout(Repo.state, n, Repo.latest, answered, now) || Phone.name(this, n) != null) return false
         if (Repo.state.after == After.NOTICE) { Notices.recent(this, n); return false }; return true }
 }
 

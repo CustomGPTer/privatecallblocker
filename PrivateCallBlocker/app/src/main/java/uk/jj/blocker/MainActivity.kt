@@ -111,7 +111,8 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) { super.onNewIntent(intent); receive(intent) }
 
     /** Takes a number shared or selected in another app, or the page a notification points to. Nothing is blocked until the user taps the button. */
-    private fun receive(i: Intent?) { when (i?.action) {
+    private fun receive(i: Intent?) { if (i != null && i.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY != 0) return // Opened from the recent apps, which hands over the last share again.
+        when (i?.action) {
         Intent.ACTION_SEND -> i.getCharSequenceExtra(Intent.EXTRA_TEXT)?.let { Repo.incoming = it.toString().take(20_000) }
         Intent.ACTION_PROCESS_TEXT -> i.getCharSequenceExtra(Intent.EXTRA_PROCESS_TEXT)?.let { Repo.incoming = it.toString().take(20_000) }
         "open" -> Go.route = i.getStringExtra("route")?.takeIf { it.startsWith("number:") || it.startsWith("tab:") || it == "add:" }

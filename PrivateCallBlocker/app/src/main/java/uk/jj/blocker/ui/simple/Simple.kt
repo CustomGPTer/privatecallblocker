@@ -42,7 +42,7 @@ fun undecided(s: AppState, now: Long) = s.calls.firstOrNull { it.act == null && 
 
 /** The whole app on one page, for anyone who finds the full one too busy. The extras and settings still work; they're just out of sight. */
 @Composable
-fun SimpleHome(nav: Nav) { val st = Repo.state; val p = P; val g = guarding(st); val turnOn = askRole(); val view = LocalView.current; val week = remember(st.calls, Now.ms / 60_000) { st.calls.count { it.act != null && Now.ms - it.at < 7 * 86_400_000L } }; val c = androidx.compose.ui.platform.LocalContext.current; val recent = remember(st.calls, st.blocked, st.allowed, Now.visits) { undecided(st, Now.ms)?.takeIf { Phone.name(c, it.number) == null } }
+fun SimpleHome(nav: Nav) { val st = Repo.state; val p = P; val g = guarding(st); val turnOn = askRole(); val view = LocalView.current; val week = remember(st.calls, st.tally, Now.ms / 60_000) { st.week(Now.ms) }; val c = androidx.compose.ui.platform.LocalContext.current; val recent = remember(st.calls, st.blocked, st.allowed, Now.visits) { undecided(st, Now.ms)?.takeIf { Phone.name(c, it.number) == null } }
     Page(null) {
         GuardDial(g, week, loop(14_000).value, loop(3_400, 0.5f, true).value, Modifier.fillMaxWidth().padding(top = 8.dp).height(236.dp))
         Text(s(when (g) { Guarding.ON -> R.string.h_on; Guarding.OFF -> R.string.h_off; Guarding.NOT_SET -> R.string.h_not; Guarding.CANT -> R.string.no_calls }), style = MaterialTheme.typography.headlineMedium, color = if (g == Guarding.ON) p.text else p.warn, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().semantics { heading() })

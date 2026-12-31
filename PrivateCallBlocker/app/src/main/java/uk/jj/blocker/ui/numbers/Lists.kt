@@ -50,7 +50,8 @@ fun BlockedTab(nav: Nav) {
         item("side") { Segments(listOf(s(R.string.side_blocked), s(R.string.always_allow)), side) { side = it } }
         item("add") { Column(Modifier.padding(top = 12.dp, bottom = 6.dp)) { if (allow) SecondaryButton(s(R.string.allow_title), icon = Icons.Rounded.Add) { nav.go("allow:") } else PrimaryButton(s(R.string.add_title), icon = Icons.Rounded.Add) { nav.go("add:") } } }
         if (!allow && find.isBlank()) patterns(st).firstOrNull()?.let { x -> item("pattern${x.stem}") { PatternCard(x, Modifier.padding(vertical = 8.dp).animateItem()) } }
-        if (all.size > 5) item("find") { Field(find, { find = it }, s(R.string.find), Modifier.padding(vertical = 8.dp), KeyboardType.Text, last = true) }
+        // Still there while it's being used, or a short list could look empty with no way to see why.
+        if (all.size > 5 || find.isNotEmpty()) item("find") { Field(find, { find = it }, s(R.string.find), Modifier.padding(vertical = 8.dp), KeyboardType.Text, last = true) }
         if (all.isEmpty()) item("none") { Empty(if (allow) Icons.Rounded.CheckCircle else Icons.Rounded.Block, s(if (allow) R.string.allowed_none else R.string.blocked_none), s(if (allow) R.string.allowed_none_b else R.string.blocked_none_b)) }
         else if (shown.isEmpty()) item("miss") { Text(s(R.string.find_none), style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(24.dp)) }
         items(shown, { it.id }) { e -> EntryRow(e, allow, Modifier.animateItem()) { nav.go("entry:${e.id}") } }

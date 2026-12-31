@@ -41,10 +41,14 @@ data class AppState(
     val theme: String = "system", val opening: Boolean = true, val setUp: Boolean = false, val tips: Set<String> = emptySet(),
     /** [lock] asks for a fingerprint or the phone's PIN to open the app. It never holds up a call. [passed] is the number patterns the user has said no to. */
     val lock: Boolean = false, val lockMinutes: Int = 1, val simple: Boolean = false, val passed: Set<String> = emptySet(),
+    /** How many calls were stopped on each of the last seven days, so the count is right even when no history is kept. It never holds a number. */
+    val tally: Map<Long, Int> = emptyMap(),
 ) {
     fun rule(r: Rule) = rules[r] ?: RuleSet()
     val rulesOn get() = Rule.entries.count { rule(it).on }
     fun waiting(now: Long) = waitingUntil > now
+    /** How many calls were stopped in the last week. */
+    fun week(now: Long): Int { val today = dayOf(now); return maxOf(calls.count { it.act != null && now - it.at < 7 * 86_400_000L }, tally.filterKeys { today - it in 0..6 }.values.sum()) }
     fun entry(id: String) = blocked.firstOrNull { it.id == id } ?: allowed.firstOrNull { it.id == id }
 }
 
@@ -63,11 +67,11 @@ object Codec {
         .put("calls", JSONArray(s.calls.map { JSONObject().put("t", it.at).put("n", it.number).put("a", it.act?.name ?: "").put("w", it.why.name).put("b", it.by) }))
         .put("dialled", JSONObject().apply { s.dialled.forEach { (k, v) -> put(k, v) } }).put("stopped", s.stopped)
         .put("after", s.after.name).put("tell", s.tell).put("keep", s.keepDays).put("theme", s.theme).put("opening", s.opening).put("setUp", s.setUp).put("tips", JSONArray(s.tips.toList()))
-        .put("lock", s.lock).put("lockMins", s.lockMinutes).put("simple", s.simple).put("passed", JSONArray(s.passed.toList()))
+        .put("lock", s.lock).put("lockMins", s.lockMinutes).put("simple", s.simple).put("passed", JSONArray(s.passed.toList())).put("tally", JSONObject().apply { s.tally.forEach { (k, v) -> put(k.toString(), v) } })
         .toString().toByteArray()
 
     fun read(b: ByteArray): AppState { val o = JSONObject(b.decodeToString()); val d = AppState()
-        return AppState(
+        val s = AppState(
             o.optJSONArray("blocked").each(::entry), o.optJSONArray("allowed").each(::entry),
             o.optJSONObject("rules")?.let { r -> Rule.entries.mapNotNull { k -> r.optJSONObject(k.name)?.let { k to RuleSet(it.optBoolean("on"), pick(it.optString("a"), Act.SILENCE), it.optInt("f", -1), it.optInt("u", -1)) } }.toMap() }.orEmpty(), o.optJSONArray("countries").words(),
             o.optBoolean("protect", true), o.optLong("waiting"), o.optBoolean("repeat", true), o.optBoolean("rang", true),
@@ -75,5 +79,8 @@ object Codec {
             o.optJSONObject("dialled")?.let { m -> m.keys().asSequence().associateWith { m.getLong(it) } }.orEmpty(), o.optInt("stopped"),
             pick(o.optString("after"), d.after), o.optBoolean("tell", true), o.optInt("keep", 90), o.optString("theme", "system"), o.optBoolean("opening", true), o.optBoolean("setUp"), o.optJSONArray("tips").words(),
             o.optBoolean("lock"), o.optInt("lockMins", 1), o.optBoolean("simple"), o.optJSONArray("passed").words(),
-        ) }
+            o.optJSONObject("tally")?.let { m -> m.keys().asSequence().mapNotNull { k -> k.toLongOrNull()?.let { it to m.optInt(k) } }.toMap() }.orEmpty(),
+        )
+        // Saved before the daily count was kept, so it starts from the history.
+        return if (o.has("tally")) s else s.copy(tally = s.calls.filter { it.act != null }.groupingBy { dayOf(it.at) }.eachCount()) }
 }

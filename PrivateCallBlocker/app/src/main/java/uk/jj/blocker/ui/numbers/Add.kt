@@ -65,7 +65,7 @@ import uk.jj.blocker.ui.theme.Manrope
 import uk.jj.blocker.ui.theme.P
 
 /** The number and name of someone picked in the phone's own contact list. Android lets the app see only the one that was picked. */
-private fun Context.picked(u: Uri): Pair<String, String>? = runCatching { contentResolver.query(u, arrayOf(ContactPhone.NUMBER, ContactPhone.DISPLAY_NAME), null, null, null)?.use { if (it.moveToFirst()) it.getString(0) to it.getString(1).orEmpty() else null } }.getOrNull()
+private fun Context.picked(u: Uri): Pair<String, String>? = runCatching { contentResolver.query(u, arrayOf(ContactPhone.NUMBER, ContactPhone.DISPLAY_NAME), null, null, null)?.use { if (it.moveToFirst()) it.getString(0)?.let { n -> n to it.getString(1).orEmpty() } else null } }.getOrNull()
 
 /**
  * Adding a number, the quickest way there is: type it, paste it, pick it from recent callers or contacts, or share a message

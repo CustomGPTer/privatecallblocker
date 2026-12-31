@@ -48,6 +48,9 @@ fun askAbout(s: AppState, n: String, last: CallRecord?, answered: Boolean, now: 
     if (rang != null && rang > (came?.at ?: 0) && now - rang < 6 * 3_600_000L) return false
     return answered || came?.act != Act.SILENCE }
 
+/** The day on the phone's own calendar, counted from 1970. */
+fun dayOf(at: Long): Long = Instant.ofEpochMilli(at).atZone(ZoneId.systemDefault()).toLocalDate().toEpochDay()
+
 /** Minutes since midnight on the phone's own clock. */
 fun minuteOf(at: Long): Int = Instant.ofEpochMilli(at).atZone(ZoneId.systemDefault()).let { it.hour * 60 + it.minute }
 

@@ -45,10 +45,11 @@ object Repo {
     /** Told about every change, so the widget and the quick settings tile can keep up. */
     var watch: ((old: AppState, new: AppState) -> Unit)? = null
 
-    fun update(f: (AppState) -> AppState) { val (old, next) = synchronized(lock) { val o = state; val n = f(o); if (n == o) return; state = n; o to n }; file?.let { x -> writer.execute { save(x, next); runCatching { watch?.invoke(old, next) } } } }
+    fun update(f: (AppState) -> AppState) { val (old, next) = synchronized(lock) { val o = state; val n = f(o); if (n == o) return; state = n; o to n }; file?.let { x -> writer.execute { save(x); runCatching { watch?.invoke(old, next) } } } }
     /** Waits until everything so far is on disk, because Android may close the app the moment a call has been dealt with. */
     fun settle() { runCatching { writer.submit {}.get(5, TimeUnit.SECONDS) } }
-    private fun save(x: SecureFile, s: AppState) { try { x.write(Codec.write(s)) } catch (_: Exception) { unsaved = true } }
+    /** Always saves the newest, because changes made at the same moment on two threads can join the queue in either order. */
+    private fun save(x: SecureFile) { try { x.write(Codec.write(state)) } catch (_: Exception) { unsaved = true } }
     fun erase() { val old = state; before = null; latest = null; synchronized(lock) { state = AppState() }; file?.let { x -> writer.submit { x.erase() }.get(); load = Load.READY; writer.execute { runCatching { watch?.invoke(old, state) } } } }
     /** For tests and previews: puts [s] on screen without touching any file. */
     fun preview(s: AppState) { file = null; before = null; latest = null; state = s; load = Load.READY; loaded.countDown() }
@@ -82,11 +83,11 @@ object Repo {
     fun record(number: String, v: Verdict, at: Long) { val r = CallRecord(at, number, v.act, v.why, v.entry?.label.orEmpty()); latest = r; update { s ->
         val oldest = if (s.keepDays == 0) at - REPEAT_MS else at - s.keepDays * 86_400_000L
         val hit = v.entry?.takeIf { v.act != null }?.id
-        s.copy(calls = if (s.keepDays == 0 && !s.repeat) emptyList() else (listOf(r) + s.calls).filter { it.at >= oldest }.take(1_000), stopped = s.stopped + if (v.act != null) 1 else 0,
+        s.copy(calls = if (s.keepDays == 0 && !s.repeat) emptyList() else (listOf(r) + s.calls).filter { it.at >= oldest }.take(1_000), stopped = s.stopped + if (v.act != null) 1 else 0, tally = if (v.act == null) s.tally else dayOf(at).let { d -> (s.tally + (d to (s.tally[d] ?: 0) + 1)).filterKeys { d - it in 0..6 } },
             blocked = if (hit == null) s.blocked else s.blocked.map { if (it.id == hit) it.copy(hits = it.hits + 1, last = at) else it })
     } }
-    /** Forgets calls older than the user wants kept. */
-    fun tidy() = update { s -> val now = now(); val keep = if (s.keepDays > 0) s.keepDays * 86_400_000L else if (s.repeat) REPEAT_MS else 0L; s.copy(calls = s.calls.filter { now - it.at < keep }) }
+    /** Forgets calls older than the user wants kept, and numbers rung more than 30 days ago. */
+    fun tidy() = update { s -> val now = now(); val keep = if (s.keepDays > 0) s.keepDays * 86_400_000L else if (s.repeat) REPEAT_MS else 0L; s.copy(calls = s.calls.filter { now - it.at < keep }, dialled = s.dialled.filterValues { now - it < RANG_MS }) }
     fun dialled(number: String, at: Long) = update { s -> s.copy(dialled = (s.dialled + (number to at)).filterValues { at - it < RANG_MS }) }
     fun now() = System.currentTimeMillis()
 }
