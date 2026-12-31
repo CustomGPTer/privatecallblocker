@@ -1,16 +1,16 @@
-Private Call Blocker 1.0.1
+Private Call Blocker 1.0.2
 
-Fixes from a full check of the first version.
+Fixes from a second full check.
 
-- The "Who was that?" card no longer appears after a call you made, or after a missed call that rang silently.
-- Calls from your contacts are no longer kept in the history while blocking is paused.
-- With the app lock set to "Straight away", choosing a contact or a backup file no longer locks the app and loses your place. Anything half typed is still there when you unlock.
-- "Calls from abroad" now includes countries that share a dialling code, such as Canada and the USA, or Russia and Kazakhstan.
-- Undo puts back exactly what was there before.
-- Saying no to a permission no longer sends you to the phone's settings.
-- The message about a wrong backup password is no longer hidden by the keyboard.
-- Clearer wording about contacts and ringing twice, in all eleven languages.
+- Numbers you block at the same moment as a call comes in are always saved.
+- On the Numbers page, the search box no longer disappears while it's still hiding numbers from the list.
+- Home and the widget count stopped calls correctly when you choose not to keep a history.
+- With no history kept, the last five minutes of calls are now cleared by themselves, even if you don't open the app.
+- The "Who was that?" card no longer appears after a call you made with 141 in front to hide your number.
+- Numbers you've rung are forgotten after 30 days, even if you don't ring anyone else.
+- The app checks which country your SIM is from on every call, so numbers are read correctly straight after a restart.
+- Smaller fixes to notifications, and to numbers shared from other apps.
 
-It installs over 1.0.0 and keeps your lists, history and settings.
+It installs over earlier versions and keeps your lists, history and settings.
 
 Needs Android 10 or later. Free, with no adverts, no tracking and no account.
