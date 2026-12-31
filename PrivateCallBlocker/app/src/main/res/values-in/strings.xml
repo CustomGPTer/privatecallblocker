@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- Made from tools/lang/id.txt by tools/lang/build.py. Change the text there. -->
+<resources>
+    <string name="locale_tag">id</string>
+    <string name="tagline">Ponselmu. Aturanmu.</string>
+    <string name="opening_footer">TORUS APPS  ·  TANPA INTERNET</string>
+    <string name="opening_description">%s sedang dibuka</string>
+    <string name="share_label">Blokir nomor ini</string>
+    <string name="back">Kembali</string>
+    <string name="next">Lanjut</string>
+    <string name="done">Selesai</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="close">Tutup</string>
+    <string name="clear">Hapus</string>
+    <string name="undo">Urungkan</string>
+    <string name="paste">Tempel</string>
+    <string name="contacts">Kontak</string>
+    <string name="more">Lainnya</string>
+    <string name="got_it">Mengerti</string>
+    <string name="today">Hari ini</string>
+    <string name="yesterday">Kemarin</string>
+    <string name="day_time">%1$s, %2$s</string>
+    <string name="dot">%1$s · %2$s</string>
+    <string name="block">Blokir</string>
+    <string name="always_allow">Selalu izinkan</string>
+    <string name="withheld">Nomor tersembunyi</string>
+    <string name="withheld_sub">Penelepon menyembunyikan nomornya</string>
+    <string name="tab_home">Beranda</string>
+    <string name="tab_blocked">Nomor</string>
+    <string name="tab_calls">Panggilan</string>
+    <string name="tab_rules">Ekstra</string>
+    <string name="tab_settings">Setelan</string>
+    <string name="pane_empty">Pilih sesuatu untuk melihatnya di sini</string>
+    <string name="t_mobile">Seluler</string>
+    <string name="t_landline">Telepon rumah</string>
+    <string name="t_phone">Nomor telepon</string>
+    <string name="t_free">Bebas pulsa</string>
+    <string name="t_premium">Tarif premium</string>
+    <string name="t_personal">Nomor pribadi, sering mahal</string>
+    <string name="t_shared">Nomor layanan</string>
+    <string name="t_internet">Telepon internet</string>
+    <string name="t_company">Nomor perusahaan</string>
+    <string name="t_short">Nomor pendek</string>
+    <string name="t_fake">Nomor ini tidak mungkin asli</string>
+    <string name="act_cut">Tolak</string>
+    <string name="act_silent">Tanpa suara</string>
+    <string name="act_cut_b">Panggilan diakhiri sebelum ponselmu berdering. Penelepon biasanya mendengar pesan suaramu.</string>
+    <string name="act_silent_b">Panggilan masuk tanpa suara, jadi kamu tetap bisa melihat dan menjawabnya.</string>
+    <string name="why_ok">Berdering seperti biasa</string>
+    <string name="why_own">Kamu memblokir nomor ini</string>
+    <string name="why_range">Kamu memblokir nomor seperti ini</string>
+    <string name="why_allowed">Ada di daftar selalu izinkan</string>
+    <string name="why_rang">Lolos: kamu pernah menelepon nomor ini</string>
+    <string name="why_waiting">Lolos: kamu menunggu panggilan</string>
+    <string name="why_repeat">Lolos: menelepon dua kali dalam 5 menit</string>
+    <string name="why_emergency">Nomor darurat selalu lolos</string>
+    <string name="why_off">Berdering biasa: pemblokiran mati</string>
+    <string name="why_withheld">Nomor disembunyikan</string>
+    <string name="why_foreign">Dari luar negeri</string>
+    <string name="why_premium">Nomor tarif premium</string>
+    <string name="why_fake">Bukan nomor asli</string>
+    <string name="why_unknown">Tidak ada di kontakmu</string>
+    <string name="r_withheld">Nomor tersembunyi</string>
+    <string name="r_withheld_sub">Penelepon yang menyembunyikan nomor</string>
+    <string name="r_withheld_note">Rumah sakit dan klinik sering menyembunyikan nomornya. “Tanpa suara” adalah pilihan yang lebih aman.</string>
+    <string name="r_foreign">Panggilan luar negeri</string>
+    <string name="r_foreign_sub">Dari luar negaramu</string>
+    <string name="r_premium">Nomor tarif premium</string>
+    <string name="r_premium_sub">Mahal, seperti nomor 09 di Inggris</string>
+    <string name="r_fake">Nomor yang tidak mungkin asli</string>
+    <string name="r_fake_sub">Dikarang untuk menyembunyikan penelepon</string>
+    <string name="r_unknown">Semua yang bukan kontakku</string>
+    <string name="r_unknown_sub">Hanya orang tersimpan yang berdering</string>
+    <string name="unknown_q">Hentikan semua yang belum kamu simpan?</string>
+    <string name="unknown_b">Ini termasuk kurir, doktermu, dan siapa pun yang baru pertama menelepon. Mereka berdering tanpa suara kecuali kamu memilih “Tolak”. Menunggu panggilan? Ketuk dulu “Menunggu panggilan?” di beranda.</string>
+    <string name="unknown_yes">Nyalakan</string>
+    <string name="rules_b">Semuanya opsional dan mati sampai kamu nyalakan. Nomor pilihanmu sendiri selalu didahulukan.</string>
+    <string name="tip_rules">Mulai tanpa ekstra</string>
+    <string name="tip_rules_b">Daftarmu sendiri cukup bagi kebanyakan orang. Tambah ekstra hanya jika satu jenis panggilan terus mengganggu.</string>
+    <string name="never_miss">Jangan lewatkan panggilan penting</string>
+    <string name="repeat">Loloskan yang menelepon lagi</string>
+    <string name="repeat_b">Menelepon dua kali dalam 5 menit melewati ekstra, kecuali dari nomor karangan atau yang kamu blokir</string>
+    <string name="rang">Loloskan nomor yang pernah kutelepon</string>
+    <string name="rang_b">Selama 30 hari setelah kamu menelepon</string>
+    <string name="not_sure">Lupa apa yang kamu atur?</string>
+    <string name="test">Uji nomor</string>
+    <string name="test_sub">Lihat apa yang terjadi jika ia menelepon</string>
+    <string name="test_b">Ketik nomor untuk melihat apa yang terjadi jika ia meneleponmu sekarang, dan alasannya. Tidak ada yang disimpan.</string>
+    <string name="test_cut">Akan ditolak</string>
+    <string name="test_silent">Akan berdering tanpa suara</string>
+    <string name="test_ring">Akan berdering</string>
+    <string name="test_ring_b">Tidak ada setelanmu yang menghentikannya</string>
+    <string name="test_off">Pemblokiran sedang mati, jadi semua panggilan akan berdering.</string>
+    <string name="countries">Negara yang boleh menelepon</string>
+    <string name="countries_none">Belum ada yang dipilih</string>
+    <string name="countries_b">Centang tempat keluarga, teman, atau pekerjaanmu. Panggilan mereka tetap berdering.</string>
+    <string name="countries_find">Cari negara</string>
+    <string name="add_title">Blokir nomor</string>
+    <string name="add_one">Satu nomor</string>
+    <string name="add_range">Diawali</string>
+    <string name="add_hint">Nomor telepon</string>
+    <string name="add_hint_range">Awal nomornya</string>
+    <string name="add_tip">Ketik, tempel, atau pilih di bawah</string>
+    <string name="add_tip_range">Misalnya 0203 812 memblokir semua nomor yang diawali begitu</string>
+    <string name="add_more">Ketik sisa nomornya</string>
+    <string name="add_short">Tambah beberapa angka lagi</string>
+    <string name="add_nothing">Tidak ada nomor telepon untuk ditempel</string>
+    <string name="add_emergency">Nomor darurat tidak bisa diblokir</string>
+    <string name="add_covers">%1$s mencakup %2$s nomor</string>
+    <string name="add_wide">%1$s mencakup %2$s nomor. Kamu yakin?</string>
+    <string name="add_already">Sudah diblokir</string>
+    <string name="add_was_allowed">Ada di daftar selalu izinkan. Memblokirnya akan mengeluarkannya.</string>
+    <string name="add_contact">Tersimpan di kontak sebagai %s</string>
+    <string name="add_name">Nama</string>
+    <string name="add_name_hint">Opsional, misalnya “Sales”</string>
+    <string name="add_recent">Penelepon terbaru</string>
+    <string name="add_found">Nomor ditemukan</string>
+    <string name="add_found_b">Hapus centang yang ingin kamu biarkan.</string>
+    <string name="add_another">Tambah lagi</string>
+    <string name="block_this">Blokir nomor ini</string>
+    <string name="block_these">Blokir nomor-nomor ini</string>
+    <string name="allow_this">Selalu izinkan nomor ini</string>
+    <string name="allow_these">Selalu izinkan nomor-nomor ini</string>
+    <string name="allow_title">Selalu izinkan nomor</string>
+    <string name="near_title">Menelepon dari nomor mirip?</string>
+    <string name="near_sub">Blokir seluruh deretnya, bukan hanya ini</string>
+    <string name="near_count">%s nomor</string>
+    <string name="near_less">Lebih sedikit nomor</string>
+    <string name="near_more">Lebih banyak nomor</string>
+    <string name="near_block">Blokir semua %s</string>
+    <string name="contacts_q">Blokir %s?</string>
+    <string name="contacts_b">Android tidak meneruskan panggilan dari kontakmu, jadi mereka selalu berdering. Untuk memblokir orang tersimpan, izinkan aplikasi melihat kontakmu. Aplikasi hanya memeriksa siapa yang menelepon, dan tidak ada yang keluar dari ponselmu.</string>
+    <string name="contacts_yes">Izinkan kontak</string>
+    <string name="blocked_b">Tidak akan berdering lagi di ponsel ini.</string>
+    <string name="blocked_range_b">Semuanya tidak akan berdering lagi.</string>
+    <string name="blocked_many_b">Mereka tidak akan berdering lagi di ponsel ini.</string>
+    <string name="allowed_b">Ini selalu berdering, apa pun yang kamu nyalakan.</string>
+    <string name="not_on">Tersimpan, tetapi pemblokiran belum aktif</string>
+    <string name="not_on_b">Android perlu tahu ini pemblokir panggilanmu sebelum bisa menghentikan apa pun.</string>
+    <string name="side_blocked">Diblokir</string>
+    <string name="tip_blocked">Daftar ini adalah inti aplikasi</string>
+    <string name="tip_blocked_b">Setiap nomor di sini dihentikan sebelum ponselmu berdering. Ketuk satu untuk memberi nama, membuka blokir, atau membuatnya tanpa suara.</string>
+    <string name="blocked_none">Belum ada nomor yang diblokir</string>
+    <string name="blocked_none_b">Tambahkan sendiri, atau ketuk “Blokir” setelah panggilan yang mengganggu.</string>
+    <string name="allowed_none">Belum ada siapa pun di daftar ini</string>
+    <string name="allowed_none_b">Tambahkan doktermu, perawat, atau sekolah anakmu. Mereka selalu berdering, apa pun yang kamu nyalakan.</string>
+    <string name="any_of">Salah satu dari %s nomor</string>
+    <string name="find">Cari nomor atau nama</string>
+    <string name="find_none">Tidak ada yang cocok</string>
+    <string name="number">Nomor</string>
+    <string name="range">Nomor seperti ini</string>
+    <string name="is_blocked">Diblokir</string>
+    <string name="is_allowed">Selalu diizinkan</string>
+    <string name="is_covered">Diblokir oleh deret yang lebih luas</string>
+    <string name="is_neither">Tidak ada di daftarmu</string>
+    <string name="covered_by">Diblokir karena</string>
+    <string name="block_number">Blokir nomor ini</string>
+    <string name="unblock">Buka blokir</string>
+    <string name="stop_allowing">Berhenti selalu izinkan</string>
+    <string name="on_ring">Saat menelepon</string>
+    <string name="saved_q">Apakah orang ini ada di kontakmu?</string>
+    <string name="saved_b">Android membiarkan kontak tersimpan berdering kecuali kamu mengizinkan aplikasi melihatnya.</string>
+    <string name="save_contact">Simpan ke kontak</string>
+    <string name="save_contact_sub">Membuka aplikasi kontak ponselmu</string>
+    <string name="history">Riwayat</string>
+    <string name="history_none">Belum ada panggilan dari sini</string>
+    <string name="tip_calls">Geser ke kiri untuk memblokir</string>
+    <string name="tip_calls_b">Atau ketuk “Blokir”. Setiap panggilan menunjukkan alasannya dihentikan atau lolos. Panggilan dari kontakmu tidak pernah disimpan di sini.</string>
+    <string name="calls_all">Semua</string>
+    <string name="calls_stopped">Dihentikan</string>
+    <string name="calls_through">Lolos</string>
+    <string name="calls_none">Belum ada panggilan</string>
+    <string name="calls_none_stopped">Belum ada yang dihentikan</string>
+    <string name="calls_none_b">Mulai sekarang, panggilan dari nomor yang belum kamu simpan muncul di sini.</string>
+    <string name="h_on">Kamu terlindungi</string>
+    <string name="h_on_none">Tambahkan nomor pertama yang tak ingin kamu dengar lagi</string>
+    <string name="h_on_both">Daftar dan ekstramu sedang berjaga</string>
+    <string name="h_off">Pemblokiran dijeda</string>
+    <string name="h_off_b">Semua panggilan berdering sampai kamu nyalakan lagi</string>
+    <string name="h_not">Pemblokiran belum aktif</string>
+    <string name="h_not_b">Satu ketukan menjadikannya pemblokir panggilanmu</string>
+    <string name="h_turn_on">Nyalakan pemblokiran</string>
+    <string name="h_last">Apakah ini mengganggu?</string>
+    <string name="h_stopped">Terakhir dihentikan</string>
+    <string name="wait_title">Menunggu panggilan?</string>
+    <string name="wait_sub">Loloskan penelepon tak dikenal sementara</string>
+    <string name="wait_on">Penelepon diloloskan</string>
+    <string name="wait_until">Sampai %s. Nomor yang diblokir tetap diblokir.</string>
+    <string name="wait_stop">Berhenti</string>
+    <string name="wait_hour">1 jam</string>
+    <string name="wait_day">Sisa hari ini</string>
+    <string name="no_calls">Perangkat ini tidak bisa memblokir panggilan</string>
+    <string name="no_calls_b">Butuh ponsel yang bisa menelepon dan menerima panggilan</string>
+    <string name="after_title">Siapa itu tadi?</string>
+    <string name="after_more">Lainnya</string>
+    <string name="after_blocked">Diblokir</string>
+    <string name="after_allowed">Selalu diizinkan</string>
+    <string name="set_guard">Pemblokiran</string>
+    <string name="set_protect">Pemblokiran</string>
+    <string name="set_protect_on">Aktif</string>
+    <string name="set_protect_off">Dijeda, jadi semua panggilan berdering</string>
+    <string name="set_contacts">Memblokir orang tersimpan</string>
+    <string name="set_contacts_on">Diizinkan. Ketuk untuk mengubahnya di setelan ponsel.</string>
+    <string name="set_contacts_off">Kontak selalu berdering. Ketuk agar bisa memblokirnya.</string>
+    <string name="set_after">Setelah panggilan</string>
+    <string name="set_after_q">Saat panggilan dari nomor tak dikenal berakhir</string>
+    <string name="after_card">Tampilkan kartu</string>
+    <string name="after_note">Notifikasi senyap</string>
+    <string name="after_off">Tidak ada</string>
+    <string name="after_card_b">Kartu muncul agar kamu bisa memblokir penelepon dengan satu ketukan.</string>
+    <string name="after_note_b">Notifikasi senyap dengan tombol “Blokir”.</string>
+    <string name="after_off_b">Kamu tetap bisa memblokir dari halaman Panggilan.</string>
+    <string name="set_notes">Notifikasi</string>
+    <string name="set_tell">Beri tahu saat panggilan dihentikan</string>
+    <string name="set_tell_b">Senyap, dan nomor disembunyikan di layar terkunci</string>
+    <string name="notes_off">Notifikasi dimatikan</string>
+    <string name="notes_off_b">Ketuk untuk mengizinkan</string>
+    <string name="set_history">Riwayat</string>
+    <string name="set_keep">Simpan panggilan selama</string>
+    <string name="set_keep_b">Yang lebih lama dihapus selamanya. Daftarmu tidak berubah.</string>
+    <string name="keep_0">Jangan simpan</string>
+    <string name="keep_30">30 hari</string>
+    <string name="keep_90">90 hari</string>
+    <string name="keep_365">1 tahun</string>
+    <string name="set_look">Tampilan</string>
+    <string name="theme_system">Ikuti ponsel</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_black">Hitam</string>
+    <string name="set_lang">Bahasa</string>
+    <string name="set_opening">Animasi pembuka</string>
+    <string name="set_more">Lainnya</string>
+    <string name="callguard_sub">Rekam panggilan penipuan sebagai bukti</string>
+    <string name="update">Periksa pembaruan</string>
+    <string name="update_sub">Membuka halaman aplikasi ini di torusapps.com</string>
+    <string name="source">Kode sumber</string>
+    <string name="more_apps">Aplikasi lainnya</string>
+    <string name="privacy">Privasimu</string>
+    <string name="privacy_sub">Apa yang disimpan, dan di mana</string>
+    <string name="about">Tentang %s</string>
+    <string name="version">Versi %s</string>
+    <string name="about_dev">Dikembangkan oleh Jonathan Jackson</string>
+    <string name="about_b">Pemblokir panggilan pribadi yang mengutamakan daftarmu. Tanpa iklan, tanpa akun, dan tanpa akses internet.</string>
+    <string name="limits">Perlu diketahui</string>
+    <string name="limits_b">Aplikasi ini bekerja pada panggilan telepon biasa, bukan panggilan di aplikasi seperti WhatsApp. Setelah dimulai ulang, pemblokiran berjalan begitu kamu membuka kunci ponsel pertama kali. Hanya satu aplikasi yang bisa menjadi pemblokir panggilan ponselmu.</string>
+    <string name="licences">Lisensi</string>
+    <string name="licences_b">Aplikasi ini perangkat lunak bebas di bawah GPL-3.0. Data nomor telepon berasal dari libphonenumber milik Google. Komponen Android berasal dari Android Open Source Project. Keduanya di bawah Lisensi Apache 2.0. Daftar nomor Inggris yang dipakai berasal dari data penomoran Ofcom, %1$s. © Ofcom. Huruf Manrope di bawah SIL Open Font License 1.1.</string>
+    <string name="erase">Hapus semuanya</string>
+    <string name="erase_sub">Daftar, riwayat, dan setelanmu</string>
+    <string name="erase_b">Ini menghapus daftar, riwayat, dan setelanmu dari ponsel ini. Tidak bisa diurungkan.</string>
+    <string name="erase_yes">Hapus</string>
+    <string name="bad">Daftarmu tidak bisa dibaca</string>
+    <string name="bad_b">Kunci aman yang dibuat ponsel ini untuknya sudah hilang, yang bisa terjadi setelah ponsel direset atau diperbaiki. Panggilan akan berdering seperti biasa. Kamu bisa mulai lagi dengan daftar kosong.</string>
+    <string name="bad_reset">Mulai lagi</string>
+    <string name="full">Itu tidak tersimpan</string>
+    <string name="full_b">Ponselmu mungkin kehabisan ruang. Kosongkan sedikit, lalu ulangi perubahannya.</string>
+    <string name="pr_b">Siapa yang meneleponmu adalah urusanmu. Begini cara menjaganya.</string>
+    <string name="pr_1">Tidak bisa online</string>
+    <string name="pr_1b">Aplikasi ini tidak punya akses internet, jadi Android sendiri mencegahnya mengirim apa pun</string>
+    <string name="pr_2">Daftarmu dienkripsi</string>
+    <string name="pr_2b">Kuncinya ada di perangkat keras aman ponselmu dan tidak pernah keluar</string>
+    <string name="pr_3">Kontak tetap pribadi</string>
+    <string name="pr_3b">Panggilan dari orang tersimpan tidak pernah dicatat, dan aplikasi hanya melihat kontakmu jika kamu izinkan</string>
+    <string name="pr_4">Riwayat milikmu</string>
+    <string name="pr_4b">Terhapus sendiri setelah waktu yang kamu pilih, atau langsung jika kamu mau</string>
+    <string name="pr_5">Tanpa pelacakan</string>
+    <string name="pr_5b">Tanpa iklan, tanpa akun, dan tidak ada yang menghitung kegiatanmu</string>
+    <string name="ch_stopped">Panggilan yang dihentikan</string>
+    <string name="ch_recent">Panggilan yang bisa diblokir</string>
+    <string name="n_stopped">%s dihentikan</string>
+    <string name="n_silenced">Tanpa suara: %s</string>
+    <string name="n_hidden">Sebuah panggilan dihentikan</string>
+    <string name="n_call">Panggilan dari %s</string>
+    <string name="n_call_sub">Mengganggu? Ketuk “Blokir” dan ia tak akan berdering lagi.</string>
+    <string name="n_call_hidden">Panggilan dari nomor tak dikenal</string>
+    <string name="n_blocked">%s diblokir</string>
+    <string name="n_allowed">%s akan selalu berdering</string>
+    <string name="step_of">Langkah %1$d dari %2$d</string>
+    <string name="g_skip">Lewati</string>
+    <string name="g_start">Siapkan</string>
+    <string name="g_welcome">Tenang, dengan caramu</string>
+    <string name="g_welcome_b">Kamu yang memilih siapa yang tak bisa meneleponmu. Panggilan itu dihentikan sebelum ponselmu bersuara.</string>
+    <string name="g_add">Blokir nomor dalam hitungan detik</string>
+    <string name="g_add_b">Ketik, tempel, atau pilih penelepon terbaru. Kamu juga bisa memblokir semua nomor dengan awalan sama.</string>
+    <string name="g_add_done">Diblokir selamanya</string>
+    <string name="g_after">Baru dapat panggilan mengganggu?</string>
+    <string name="g_after_b">Saat panggilan dari nomor tak dikenal berakhir, sebuah kartu muncul. Satu ketukan dan ia tak berdering lagi.</string>
+    <string name="g_after_ended">Panggilan berakhir</string>
+    <string name="g_after_place">Manchester · Telepon rumah</string>
+    <string name="g_after_done">Tidak akan berdering lagi</string>
+    <string name="g_extra">Lebih jauh jika kamu mau</string>
+    <string name="g_extra_b">Hentikan nomor tersembunyi, luar negeri, premium, atau karangan. Ini ekstra, jadi semuanya mati sampai kamu memutuskan.</string>
+    <string name="g_safe">Panggilan penting tetap lolos</string>
+    <string name="g_safe_1">Klinik dokter</string>
+    <string name="g_safe_2">Kantor sekolah</string>
+    <string name="g_safe_b">Tambahkan siapa saja ke “Selalu izinkan”. Menunggu panggilan? Satu ketukan meloloskan yang tak dikenal sementara.</string>
+    <string name="g_private">Tidak ada yang keluar dari ponselmu</string>
+    <string name="g_private_b">Tanpa akun dan tanpa akses internet. Daftarmu dienkripsi dan tetap bersamamu.</string>
+    <string name="su_role">Nyalakan pemblokiran</string>
+    <string name="su_role_b">Android akan menanyakan aplikasi ID penelepon dan spam. Pilih %s, lalu ketuk “Setel sebagai default”.</string>
+    <string name="su_role_1">Aplikasi telepon biasamu tetap sama</string>
+    <string name="su_role_2">Kontakmu tetap berdering seperti biasa</string>
+    <string name="su_role_3">Kamu bisa berubah pikiran kapan saja</string>
+    <string name="su_role_yes">Nyalakan pemblokiran</string>
+    <string name="su_later">Nanti saja</string>
+    <string name="su_note">Kabar senyap saat bekerja</string>
+    <string name="su_note_b">Lihat kapan panggilan dihentikan, agar bisa kamu perbaiki jika itu orang yang kamu kenal.</string>
+    <string name="su_note_1">Tidak pernah bersuara</string>
+    <string name="su_note_2">Tidak menampilkan nomor di layar terkunci</string>
+    <string name="su_note_yes">Izinkan notifikasi</string>
+    <string name="su_note_no">Tidak, terima kasih</string>
+    <string name="ready">Kamu terlindungi</string>
+    <string name="ready_b">Sudah ada nomor di pikiranmu? Tambahkan sekarang dan ia tak akan mengganggu lagi.</string>
+    <string name="ready_not">Hampir selesai</string>
+    <string name="ready_not_b">Kamu bisa mulai membuat daftar sekarang. Panggilan dihentikan setelah kamu menyalakan pemblokiran di beranda.</string>
+    <string name="ready_add">Blokir nomor pertamaku</string>
+    <string name="ready_home">Ke beranda</string>
+    <string name="help">Bantuan</string>
+    <string name="help_sub">Panduan dan jawaban pertanyaan umum</string>
+    <string name="help_guide">Tampilkan panduan</string>
+    <string name="help_guide_sub">Gambar yang kamu lihat saat pertama membuka aplikasi</string>
+    <string name="help_how">Bagaimana cara…</string>
+    <string name="blocked_paused">Ada di daftarmu. Akan dihentikan begitu pemblokiran aktif.</string>
+    <string name="still_rings">Ada di daftarmu, tetapi Android membiarkan kontak tersimpan berdering sampai kamu mengizinkan aplikasi melihatnya.</string>
+    <string name="set_keep_0b">Hanya 5 menit terakhir yang disimpan, untuk mengenali yang menelepon dua kali.</string>
+    <string name="why_unissued">Nomor yang tidak diberikan Ofcom</string>
+    <string name="t_unissued">Ofcom tidak memberikan nomor ini, jadi mungkin palsu</string>
+    <string name="r_fake_note">Nomor Inggris dicocokkan dengan daftar Ofcom tanggal %s</string>
+    <string name="r_fake_old">Daftar itu berusia lebih dari enam bulan, jadi yang cocok berdering tanpa suara sampai kamu memperbarui aplikasi.</string>
+    <string name="hours">Kapan berlaku</string>
+    <string name="hours_all">Setiap saat</string>
+    <string name="hours_some">Jam tertentu</string>
+    <string name="hours_span">%1$s sampai %2$s</string>
+    <string name="hours_b">Di luar jam ini, panggilan seperti ini berdering biasa.</string>
+    <string name="hours_b_all">Berlaku siang dan malam.</string>
+    <string name="hours_night">%1$s sampai %2$s esok paginya</string>
+    <string name="from">Dari</string>
+    <string name="to">Sampai</string>
+    <string name="hours_dial">Berlaku dari %1$s sampai %2$s</string>
+    <string name="ok">OK</string>
+    <string name="pat_title">Pola ditemukan</string>
+    <string name="pat_yes">Blokir semua %s</string>
+    <string name="pat_no">Tidak, terima kasih</string>
+    <string name="set_lock">Kunci aplikasi</string>
+    <string name="lk_on">Kunci aplikasi</string>
+    <string name="lk_on_sub">Minta sidik jari atau PIN ponsel untuk membukanya</string>
+    <string name="lk_when">Kunci setelah keluar dari aplikasi</string>
+    <string name="lk_now">Langsung</string>
+    <string name="lk_none">Ponselmu tidak punya kunci layar. Atur dulu di setelan ponsel.</string>
+    <string name="lk_note">Panggilan tetap dihentikan saat aplikasi terkunci. Aplikasi juga tersembunyi dari daftar aplikasi terbaru.</string>
+    <string name="lk_prompt">Buka %s</string>
+    <string name="lk_prompt_sub">Gunakan sidik jari atau PIN ponsel</string>
+    <string name="lk_title">%s terkunci</string>
+    <string name="lk_title_b">Panggilanmu tetap dijaga</string>
+    <string name="lk_open">Buka kunci</string>
+    <string name="set_files">Cadangan dan daftar</string>
+    <string name="set_files_sub">Pindah ke ponsel baru atau ambil daftar nomor</string>
+    <string name="fl_all">Semuanya</string>
+    <string name="fl_make">Buat cadangan</string>
+    <string name="fl_make_sub">Satu file, dikunci dengan kata sandi</string>
+    <string name="fl_list">Hanya nomornya</string>
+    <string name="fl_out">Simpan nomorku sebagai daftar</string>
+    <string name="fl_out_sub">Untuk spreadsheet. Siapa pun yang membukanya bisa membacanya.</string>
+    <string name="fl_in">Ambil daftar</string>
+    <string name="fl_in_sub">Dari pemblokir lain, spreadsheet, atau file teks</string>
+    <string name="fl_saved">Tersimpan</string>
+    <string name="fl_failed">Tidak bisa disimpan di sana. Coba tempat lain.</string>
+    <string name="fl_empty">Belum ada nomor untuk disimpan</string>
+    <string name="bk_body">Simpan daftar, ekstra, riwayat, dan setelan dalam satu file terkunci, untuk ponsel baru atau jika ponsel ini hilang.</string>
+    <string name="bk_go">Pilih tempat menyimpan</string>
+    <string name="bk_saved">Cadangan tersimpan</string>
+    <string name="bk_warn">Jaga kata sandinya baik-baik</string>
+    <string name="bk_warn_sub">Tak ada yang bisa membuka file tanpanya, termasuk kami</string>
+    <string name="bk_restore">Pulihkan cadangan</string>
+    <string name="bk_restore_sub">Kembalikan semuanya dari file</string>
+    <string name="bk_restore_body">Pilih file cadanganmu, lalu ketik kata sandinya.</string>
+    <string name="bk_replaces">Ini mengganti semua yang ada di aplikasi sekarang. Buat cadangan dulu jika ingin menyimpannya.</string>
+    <string name="bk_choose">Pilih file</string>
+    <string name="bk_replace">Ganti dan pulihkan</string>
+    <string name="bk_got">File dipilih</string>
+    <string name="bk_got_sub">Sekarang ketik kata sandinya</string>
+    <string name="bk_password">Kata sandi cadangan</string>
+    <string name="bk_wrong">Kata sandi itu tidak membuka cadangan ini.</string>
+    <string name="bk_not">Ini bukan cadangan dari aplikasi ini, atau sudah rusak. Pilih file lain.</string>
+    <string name="bk_unread">File itu tidak bisa dibaca. Coba yang lain.</string>
+    <string name="pw_new">Kata sandi baru</string>
+    <string name="pw_hint">Minimal 8 karakter</string>
+    <string name="pw_again">Ketik lagi</string>
+    <string name="pw_differ">Kedua kata sandi tidak sama</string>
+    <string name="pw_show">Tampilkan kata sandi</string>
+    <string name="pw_hide">Sembunyikan kata sandi</string>
+    <string name="pw_0">Terlalu mudah ditebak. Coba yang lebih panjang.</string>
+    <string name="pw_1">Bisa lebih kuat. Tambahkan satu kata lagi.</string>
+    <string name="pw_2">Bagus</string>
+    <string name="pw_3">Sangat kuat</string>
+    <string name="pw_memory">Ponselmu kekurangan memori. Tutup aplikasi lain dan coba lagi.</string>
+    <string name="im_title">Ambil daftar</string>
+    <string name="im_b">Pilih file dan aplikasi akan mencari nomor teleponnya. Kamu melihat semuanya sebelum ada yang diblokir.</string>
+    <string name="im_none">Tidak ada nomor telepon di file itu.</string>
+    <string name="im_more">Hanya %s pertama yang ditampilkan. Ambil sisanya dengan file kedua.</string>
+    <string name="im_new">Hapus centang yang tidak kamu mau.</string>
+    <string name="im_have">Sudah ada di daftarmu</string>
+    <string name="set_quick">Pintasan</string>
+    <string name="qk_widget">Widget layar utama</string>
+    <string name="qk_widget_sub">Menunjukkan kamu terlindungi dan berapa panggilan dihentikan</string>
+    <string name="qk_widget_no">Tekan lama layar utama, lalu pilih Widget</string>
+    <string name="qk_tile">Kotak setelan cepat</string>
+    <string name="qk_tile_sub">Jeda pemblokiran dari panel di atas layar</string>
+    <string name="qk_tile_no">Geser ke bawah dua kali, ketuk pensil, lalu seret “Blokir panggilan” ke atas</string>
+    <string name="tile">Blokir panggilan</string>
+    <string name="tile_off">Dijeda</string>
+    <string name="tile_not">Ketuk untuk menyiapkan</string>
+    <string name="w_on">Terlindungi</string>
+    <string name="w_none">Belum aktif</string>
+    <string name="w_off">Semua panggilan berdering</string>
+    <string name="w_not">Ketuk untuk menyalakan</string>
+    <string name="w_pause_short">Jeda</string>
+    <string name="w_play_short">Aktifkan</string>
+    <string name="w_pause">Jeda pemblokiran</string>
+    <string name="w_play">Nyalakan lagi pemblokiran</string>
+    <string name="w_preview">12 panggilan dihentikan minggu ini</string>
+    <string name="w_about">Lihat kamu terlindungi, blokir nomor, atau jeda pemblokiran</string>
+    <string name="simple">Mode sederhana</string>
+    <string name="simple_sub">Tulisan dan tombol besar, hanya yang perlu</string>
+    <string name="simple_calls">Panggilan terbaru</string>
+    <string name="simple_numbers">Nomor yang diblokir</string>
+    <string name="simple_more">Bantuan dan setelan</string>
+    <string name="simple_leave">Kembali ke aplikasi lengkap</string>
+    <string name="simple_leave_sub">Menampilkan semua setelan lagi</string>
+    <string name="simple_yes">Ya, blokir</string>
+    <string name="simple_unblock_q">Buka blokir nomor ini?</string>
+    <string name="simple_unblock_b">Nomor ini akan bisa meneleponmu lagi.</string>
+    <string name="simple_extras">Perlindungan ekstra aktif</string>
+    <string name="simple_extras_b">Diatur di aplikasi lengkap</string>
+    <string name="ready_simple">Lebih suka tulisan dan tombol besar?</string>
+    <string name="ready_simple_sub">Beralih ke mode sederhana</string>
+    <string name="ready_move">Pindah dari ponsel lain?</string>
+    <string name="ready_move_sub">Pulihkan cadangan</string>
+    <plurals name="numbers_blocked">
+        <item quantity="other">nomor diblokir</item>
+    </plurals>
+    <plurals name="extras_on">
+        <item quantity="other">ekstra aktif</item>
+    </plurals>
+    <plurals name="times">
+        <item quantity="other">%s panggilan</item>
+    </plurals>
+    <plurals name="stopped_week">
+        <item quantity="other">%s panggilan dihentikan minggu ini</item>
+    </plurals>
+    <plurals name="stopped_week_short">
+        <item quantity="other">dihentikan minggu ini</item>
+    </plurals>
+    <plurals name="h_on_numbers">
+        <item quantity="other">%s nomor tidak bisa meneleponmu</item>
+    </plurals>
+    <plurals name="block_n">
+        <item quantity="other">Blokir %s nomor</item>
+    </plurals>
+    <plurals name="allow_n">
+        <item quantity="other">Selalu izinkan %s nomor</item>
+    </plurals>
+    <plurals name="blocked_n">
+        <item quantity="other">%s nomor diblokir</item>
+    </plurals>
+    <plurals name="allowed_n">
+        <item quantity="other">%s nomor selalu diizinkan</item>
+    </plurals>
+    <plurals name="block_span">
+        <item quantity="other">Blokir %s nomor</item>
+    </plurals>
+    <plurals name="pat_b">
+        <item quantity="other">%1$s nomor yang kamu blokir diawali %2$s</item>
+    </plurals>
+    <plurals name="lk_mins">
+        <item quantity="other">%s menit</item>
+    </plurals>
+    <plurals name="im_found">
+        <item quantity="other">%s nomor ditemukan</item>
+    </plurals>
+    <plurals name="im_skipped">
+        <item quantity="other">%s baris dilewati karena bukan nomor telepon lengkap.</item>
+    </plurals>
+    <plurals name="im_go">
+        <item quantity="other">Tambahkan %s nomor</item>
+    </plurals>
+    <plurals name="im_done">
+        <item quantity="other">%s nomor ditambahkan</item>
+    </plurals>
+    <string-array name="help_q">
+        <item>memblokir orang yang baru saja menelepon?</item>
+        <item>memblokir sederet nomor?</item>
+        <item>memblokir seseorang di kontakku?</item>
+        <item>memastikan seseorang selalu lolos?</item>
+        <item>meloloskan penelepon tak dikenal sementara?</item>
+        <item>mengetahui kenapa panggilan dihentikan?</item>
+        <item>membuka blokir nomor?</item>
+        <item>menghentikan semua yang tidak kukenal?</item>
+        <item>menghentikan panggilan di WhatsApp?</item>
+        <item>menjeda pemblokiran?</item>
+        <item>memblokir satu jenis panggilan hanya malam hari?</item>
+        <item>memindahkan semuanya ke ponsel baru?</item>
+        <item>mengambil nomor dari pemblokir lain?</item>
+        <item>membuatnya lebih mudah untuk seseorang?</item>
+        <item>mencegah orang lain membuka aplikasi?</item>
+    </string-array>
+    <string-array name="help_a">
+        <item>Ketuk “Blokir” di kartu yang muncul setelah panggilan. Jika sudah kamu tutup, buka Panggilan dan geser panggilan itu ke kiri.</item>
+        <item>Ketuk “Blokir nomor”, lalu “Diawali”, dan ketik awalannya. Atau ketik salah satunya dan ketuk “Menelepon dari nomor mirip?”.</item>
+        <item>Ketuk “Blokir nomor”, lalu “Kontak”, dan pilih orangnya. Android akan bertanya apakah aplikasi boleh melihat kontakmu. Tanpa itu, orang tersimpan selalu berdering.</item>
+        <item>Buka Nomor, pilih “Selalu izinkan”, dan tambahkan orangnya. Tidak ada ekstra yang bisa menghentikannya.</item>
+        <item>Ketuk “Menunggu panggilan?” di beranda dan pilih berapa lama. Nomor yang kamu blokir tetap diblokir.</item>
+        <item>Buka Panggilan. Setiap panggilan menunjukkan alasannya. Untuk memeriksa nomor sebelum ia menelepon, pakai “Uji nomor” di bagian bawah Ekstra.</item>
+        <item>Buka Nomor, ketuk nomornya, lalu ketuk “Buka blokir”.</item>
+        <item>Buka Ekstra dan nyalakan “Semua yang bukan kontakku”. Mereka berdering tanpa suara, kecuali kamu memilih “Tolak”.</item>
+        <item>Blokir orang itu di dalam WhatsApp. Panggilannya tidak melewati sistem telepon ponselmu, jadi aplikasi ini tidak pernah melihatnya.</item>
+        <item>Buka Setelan dan matikan “Pemblokiran”. Daftarmu disimpan sampai kamu menyalakannya lagi.</item>
+        <item>Buka Ekstra, nyalakan jenis panggilan itu, lalu ketuk “Kapan berlaku” dan pilih jamnya.</item>
+        <item>Buka Setelan, lalu “Cadangan dan daftar”, dan ketuk “Buat cadangan”. Di ponsel baru, pilih “Pulihkan cadangan” setelah panduan selesai.</item>
+        <item>Simpan daftar dari aplikasi lain, lalu buka Setelan, “Cadangan dan daftar”, dan ketuk “Ambil daftar”. Kamu melihat nomornya sebelum ada yang diblokir.</item>
+        <item>Buka Setelan dan nyalakan “Mode sederhana”. Tulisan dan tombolnya lebih besar, dan setelannya disembunyikan.</item>
+        <item>Buka Setelan dan nyalakan “Kunci aplikasi”. Ini memakai sidik jari atau PIN ponselmu.</item>
+    </string-array>
+    <string-array name="help_simple_q">
+        <item>memblokir orang yang baru saja menelepon?</item>
+        <item>membuka blokir nomor?</item>
+        <item>menjeda pemblokiran?</item>
+        <item>menghentikan panggilan di WhatsApp?</item>
+        <item>menemukan setelan lainnya?</item>
+    </string-array>
+    <string-array name="help_simple_a">
+        <item>Ketuk “Blokir” di kartu yang muncul setelah panggilan. Jika sudah kamu tutup, buka “Panggilan terbaru” dan ketuk “Blokir” di bawah nomornya.</item>
+        <item>Buka “Nomor yang diblokir”, lalu ketuk “Buka blokir” di bawahnya.</item>
+        <item>Buka “Bantuan dan setelan” dan matikan “Pemblokiran”. Nomormu disimpan sampai kamu menyalakannya lagi.</item>
+        <item>Blokir orang itu di dalam WhatsApp. Panggilannya tidak melewati sistem telepon ponselmu, jadi aplikasi ini tidak pernah melihatnya.</item>
+        <item>Buka “Bantuan dan setelan”, lalu ketuk “Kembali ke aplikasi lengkap”. Kamu bisa kembali ke mode sederhana dari Setelan.</item>
+    </string-array>
+</resources>

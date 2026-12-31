@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- Made from tools/lang/tr.txt by tools/lang/build.py. Change the text there. -->
+<resources>
+    <string name="locale_tag">tr</string>
+    <string name="tagline">Senin telefonun. Senin kuralların.</string>
+    <string name="opening_footer">TORUS APPS  ·  İNTERNETSİZ</string>
+    <string name="opening_description">%s açılıyor</string>
+    <string name="share_label">Bu numarayı engelle</string>
+    <string name="back">Geri</string>
+    <string name="next">İleri</string>
+    <string name="done">Bitti</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="close">Kapat</string>
+    <string name="clear">Temizle</string>
+    <string name="undo">Geri al</string>
+    <string name="paste">Yapıştır</string>
+    <string name="contacts">Kişiler</string>
+    <string name="more">Daha fazla</string>
+    <string name="got_it">Anladım</string>
+    <string name="today">Bugün</string>
+    <string name="yesterday">Dün</string>
+    <string name="day_time">%1$s, %2$s</string>
+    <string name="dot">%1$s · %2$s</string>
+    <string name="block">Engelle</string>
+    <string name="always_allow">Hep izin ver</string>
+    <string name="withheld">Gizli numara</string>
+    <string name="withheld_sub">Arayan numarasını gizledi</string>
+    <string name="tab_home">Ana sayfa</string>
+    <string name="tab_blocked">Numaralar</string>
+    <string name="tab_calls">Aramalar</string>
+    <string name="tab_rules">Ekler</string>
+    <string name="tab_settings">Ayarlar</string>
+    <string name="pane_empty">Burada görmek için bir şey seç</string>
+    <string name="t_mobile">Cep</string>
+    <string name="t_landline">Sabit hat</string>
+    <string name="t_phone">Telefon numarası</string>
+    <string name="t_free">Ücretsiz hat</string>
+    <string name="t_premium">Ücretli hat</string>
+    <string name="t_personal">Kişisel numara, genelde pahalı</string>
+    <string name="t_shared">Hizmet numarası</string>
+    <string name="t_internet">İnternet telefonu</string>
+    <string name="t_company">Şirket numarası</string>
+    <string name="t_short">Kısa numara</string>
+    <string name="t_fake">Bu numara gerçek olamaz</string>
+    <string name="act_cut">Reddet</string>
+    <string name="act_silent">Sessiz</string>
+    <string name="act_cut_b">Arama, telefonun çalmadan sonlandırılır. Arayan genelde sesli mesajını duyar.</string>
+    <string name="act_silent_b">Arama sessizce gelir, yani görebilir ve istersen açabilirsin.</string>
+    <string name="why_ok">Normal çaldı</string>
+    <string name="why_own">Bu numarayı engelledin</string>
+    <string name="why_range">Bunun gibi numaraları engelledin</string>
+    <string name="why_allowed">Hep izin ver listende</string>
+    <string name="why_rang">Geçti: bu numarayı aramıştın</string>
+    <string name="why_waiting">Geçti: arama bekliyordun</string>
+    <string name="why_repeat">Geçti: 5 dakikada iki kez aradı</string>
+    <string name="why_emergency">Acil numaralar hep geçer</string>
+    <string name="why_off">Normal çaldı: engelleme kapalıydı</string>
+    <string name="why_withheld">Numarasını gizledi</string>
+    <string name="why_foreign">Yurt dışından</string>
+    <string name="why_premium">Ücretli hat</string>
+    <string name="why_fake">Gerçek numara değil</string>
+    <string name="why_unknown">Kişilerinde yok</string>
+    <string name="r_withheld">Gizli numaralar</string>
+    <string name="r_withheld_sub">Numarasını gizleyenler</string>
+    <string name="r_withheld_note">Hastaneler ve klinikler sık sık numara gizler. “Sessiz” daha güvenli seçimdir.</string>
+    <string name="r_foreign">Yurt dışı aramaları</string>
+    <string name="r_foreign_sub">Ülkenin dışından</string>
+    <string name="r_premium">Ücretli hatlar</string>
+    <string name="r_premium_sub">Pahalı, örneğin İngiltere’deki 09’lar</string>
+    <string name="r_fake">Gerçek olamayacak numaralar</string>
+    <string name="r_fake_sub">Arayanı gizlemek için uydurulmuş</string>
+    <string name="r_unknown">Kişilerimde olmayan herkes</string>
+    <string name="r_unknown_sub">Yalnızca kayıtlı kişiler çalar</string>
+    <string name="unknown_q">Kaydetmediğin herkes durdurulsun mu?</string>
+    <string name="unknown_b">Buna kuryeler, doktorun ve ilk kez arayan herkes dahil. “Reddet”i seçmedikçe sessiz çalarlar. Arama mı bekliyorsun? Önce ana sayfada “Arama mı bekliyorsun?” seçeneğine dokun.</string>
+    <string name="unknown_yes">Aç</string>
+    <string name="rules_b">Bunlar isteğe bağlıdır ve sen açana kadar kapalıdır. Kendi seçtiğin numaralar hep önce gelir.</string>
+    <string name="tip_rules">Eksiz başla</string>
+    <string name="tip_rules_b">Çoğu kişiye kendi listesi yeter. Yalnızca bir arama türü rahatsız etmeyi sürdürürse ek aç.</string>
+    <string name="never_miss">Önemli aramayı kaçırma</string>
+    <string name="repeat">Tekrar arayanları geçir</string>
+    <string name="repeat_b">5 dakikada iki kez aramak ekleri geçer, ama uydurma veya engellediğin bir numaradan geçmez</string>
+    <string name="rang">Aradığım numaraları geçir</string>
+    <string name="rang_b">Aramandan sonra 30 gün boyunca</string>
+    <string name="not_sure">Ne ayarladığından emin değil misin?</string>
+    <string name="test">Numara dene</string>
+    <string name="test_sub">Arasa ne olacağını gör</string>
+    <string name="test_b">Şimdi arasa ne olacağını ve nedenini görmek için bir numara yaz. Hiçbir şey kaydedilmez.</string>
+    <string name="test_cut">Reddedilirdi</string>
+    <string name="test_silent">Sessiz çalardı</string>
+    <string name="test_ring">Çalardı</string>
+    <string name="test_ring_b">Ayarladığın hiçbir şey onu durdurmaz</string>
+    <string name="test_off">Engelleme şu an kapalı, yani her arama çalar.</string>
+    <string name="countries">Arayabilecek ülkeler</string>
+    <string name="countries_none">Seçilmedi</string>
+    <string name="countries_b">Ailenin, arkadaşlarının veya işinin olduğu yerleri işaretle. Onların aramaları çalmaya devam eder.</string>
+    <string name="countries_find">Ülke ara</string>
+    <string name="add_title">Numara engelle</string>
+    <string name="add_one">Tek numara</string>
+    <string name="add_range">Şöyle başlayan</string>
+    <string name="add_hint">Telefon numarası</string>
+    <string name="add_hint_range">Nasıl başlıyorlar</string>
+    <string name="add_tip">Yaz, yapıştır veya aşağıdan seç</string>
+    <string name="add_tip_range">Örneğin 0203 812, böyle başlayan her numarayı engeller</string>
+    <string name="add_more">Numaranın kalanını yaz</string>
+    <string name="add_short">Birkaç rakam daha ekle</string>
+    <string name="add_nothing">Yapıştırılacak numara yok</string>
+    <string name="add_emergency">Acil numaralar engellenemez</string>
+    <string name="add_covers">%1$s, %2$s numarayı kapsar</string>
+    <string name="add_wide">%1$s, %2$s numarayı kapsar. Emin misin?</string>
+    <string name="add_already">Zaten engelli</string>
+    <string name="add_was_allowed">Hep izin ver listende. Engellersen oradan çıkar.</string>
+    <string name="add_contact">Kişilerinde %s olarak kayıtlı</string>
+    <string name="add_name">Ad</string>
+    <string name="add_name_hint">İsteğe bağlı, örneğin “Reklam”</string>
+    <string name="add_recent">Son arayanlar</string>
+    <string name="add_found">Bulunan numaralar</string>
+    <string name="add_found_b">Dokunmak istemediklerinin işaretini kaldır.</string>
+    <string name="add_another">Bir tane daha ekle</string>
+    <string name="block_this">Bu numarayı engelle</string>
+    <string name="block_these">Bu numaraları engelle</string>
+    <string name="allow_this">Bu numaraya hep izin ver</string>
+    <string name="allow_these">Bu numaralara hep izin ver</string>
+    <string name="allow_title">Numaraya hep izin ver</string>
+    <string name="near_title">Benzer numaralardan mı arıyorlar?</string>
+    <string name="near_sub">Yalnızca bunu değil, tüm diziyi engelle</string>
+    <string name="near_count">%s numara</string>
+    <string name="near_less">Daha az numara</string>
+    <string name="near_more">Daha çok numara</string>
+    <string name="near_block">%s numarayı engelle</string>
+    <string name="contacts_q">%s engellensin mi?</string>
+    <string name="contacts_b">Android, kişilerinden gelen aramaları kendine saklar, bu yüzden hep çalarlar. Kayıtlı birini engellemek için uygulamanın kişilerini görmesine izin ver. Yalnızca kimin aradığına bakar ve telefonundan hiçbir şey çıkmaz.</string>
+    <string name="contacts_yes">Kişilere izin ver</string>
+    <string name="blocked_b">Bu telefonda bir daha çalmayacak.</string>
+    <string name="blocked_range_b">Hiçbiri bir daha çalmayacak.</string>
+    <string name="blocked_many_b">Bu telefonda bir daha çalmayacaklar.</string>
+    <string name="allowed_b">Ne açarsan aç, bu hep çalar.</string>
+    <string name="not_on">Kaydedildi, ama engelleme henüz kapalı</string>
+    <string name="not_on_b">Bir şeyi durdurabilmesi için Android’in bunun arama engelleyicin olduğunu bilmesi gerekir.</string>
+    <string name="side_blocked">Engelli</string>
+    <string name="tip_blocked">Bu liste uygulamanın kalbidir</string>
+    <string name="tip_blocked_b">Buradaki her numara telefonun çalmadan durdurulur. Adlandırmak, engeli kaldırmak veya sessize almak için birine dokun.</string>
+    <string name="blocked_none">Henüz engelli numara yok</string>
+    <string name="blocked_none_b">Kendin ekle veya rahatsız edici bir aramadan sonra “Engelle”ye dokun.</string>
+    <string name="allowed_none">Bu listede henüz kimse yok</string>
+    <string name="allowed_none_b">Doktorunu, bakıcını veya çocuğunun okulunu ekle. Ne açarsan aç, hep çalarlar.</string>
+    <string name="any_of">%s numaradan herhangi biri</string>
+    <string name="find">Numara veya ad ara</string>
+    <string name="find_none">Eşleşen yok</string>
+    <string name="number">Numara</string>
+    <string name="range">Bunun gibi numaralar</string>
+    <string name="is_blocked">Engelli</string>
+    <string name="is_allowed">Hep izinli</string>
+    <string name="is_covered">Daha geniş bir diziyle engelli</string>
+    <string name="is_neither">Listelerinde değil</string>
+    <string name="covered_by">Engelleme nedeni</string>
+    <string name="block_number">Bu numarayı engelle</string>
+    <string name="unblock">Engeli kaldır</string>
+    <string name="stop_allowing">Hep izin vermeyi bırak</string>
+    <string name="on_ring">Aradığında</string>
+    <string name="saved_q">Bu kişi rehberinde mi?</string>
+    <string name="saved_b">Uygulamanın görmesine izin vermedikçe Android kayıtlı kişilerin çalmasına izin verir.</string>
+    <string name="save_contact">Kişilere kaydet</string>
+    <string name="save_contact_sub">Telefonunun kişiler uygulamasını açar</string>
+    <string name="history">Geçmiş</string>
+    <string name="history_none">Buradan henüz arama yok</string>
+    <string name="tip_calls">Engellemek için sola kaydır</string>
+    <string name="tip_calls_b">Veya “Engelle”ye dokun. Her aramada neden durdurulduğu veya geçtiği yazar. Kişilerinden gelen aramalar burada asla tutulmaz.</string>
+    <string name="calls_all">Tümü</string>
+    <string name="calls_stopped">Durdurulan</string>
+    <string name="calls_through">Geçen</string>
+    <string name="calls_none">Henüz arama yok</string>
+    <string name="calls_none_stopped">Henüz durdurulan yok</string>
+    <string name="calls_none_b">Kaydetmediğin numaralardan gelen aramalar artık burada görünür.</string>
+    <string name="h_on">Korunuyorsun</string>
+    <string name="h_on_none">Bir daha duymak istemediğin ilk numarayı ekle</string>
+    <string name="h_on_both">Listen ve eklerin nöbette</string>
+    <string name="h_off">Engelleme duraklatıldı</string>
+    <string name="h_off_b">Yeniden açana kadar her arama çalar</string>
+    <string name="h_not">Engelleme henüz açık değil</string>
+    <string name="h_not_b">Tek dokunuşla arama engelleyicin olsun</string>
+    <string name="h_turn_on">Engellemeyi aç</string>
+    <string name="h_last">Bu rahatsız edici miydi?</string>
+    <string name="h_stopped">Son durdurulanlar</string>
+    <string name="wait_title">Arama mı bekliyorsun?</string>
+    <string name="wait_sub">Bilinmeyenleri bir süre geçir</string>
+    <string name="wait_on">Arayanlar geçiyor</string>
+    <string name="wait_until">Bitiş: %s. Engellediklerin engelli kalır.</string>
+    <string name="wait_stop">Durdur</string>
+    <string name="wait_hour">1 saat</string>
+    <string name="wait_day">Bugün boyunca</string>
+    <string name="no_calls">Bu cihaz arama engelleyemez</string>
+    <string name="no_calls_b">Arama yapıp alabilen bir telefon gerekir</string>
+    <string name="after_title">Kimdi bu?</string>
+    <string name="after_more">Daha fazla</string>
+    <string name="after_blocked">Engellendi</string>
+    <string name="after_allowed">Hep izinli</string>
+    <string name="set_guard">Engelleme</string>
+    <string name="set_protect">Engelleme</string>
+    <string name="set_protect_on">Açık</string>
+    <string name="set_protect_off">Duraklatıldı, her arama çalar</string>
+    <string name="set_contacts">Kayıtlı kişileri engelleme</string>
+    <string name="set_contacts_on">İzin verildi. Telefon ayarlarından değiştirmek için dokun.</string>
+    <string name="set_contacts_off">Kişiler hep çalar. Engelleyebilmek için dokun.</string>
+    <string name="set_after">Aramadan sonra</string>
+    <string name="set_after_q">Bilinmeyen bir numaradan gelen arama bitince</string>
+    <string name="after_card">Kartı göster</string>
+    <string name="after_note">Sessiz bildirim</string>
+    <string name="after_off">Hiçbir şey</string>
+    <string name="after_card_b">Arayanı tek dokunuşla engelleyebilmen için bir kart çıkar.</string>
+    <string name="after_note_b">“Engelle” düğmeli sessiz bir bildirim.</string>
+    <string name="after_off_b">Aramalar sayfasından yine engelleyebilirsin.</string>
+    <string name="set_notes">Bildirimler</string>
+    <string name="set_tell">Arama durdurulunca haber ver</string>
+    <string name="set_tell_b">Sessizdir, kilitli ekranda numara gizlenir</string>
+    <string name="notes_off">Bildirimler kapalı</string>
+    <string name="notes_off_b">İzin vermek için dokun</string>
+    <string name="set_history">Geçmiş</string>
+    <string name="set_keep">Aramaları sakla</string>
+    <string name="set_keep_b">Eski aramalar kalıcı olarak silinir. Listen değişmez.</string>
+    <string name="keep_0">Saklama</string>
+    <string name="keep_30">30 gün</string>
+    <string name="keep_90">90 gün</string>
+    <string name="keep_365">1 yıl</string>
+    <string name="set_look">Görünüm</string>
+    <string name="theme_system">Telefonla aynı</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_black">Siyah</string>
+    <string name="set_lang">Dil</string>
+    <string name="set_opening">Açılış animasyonu</string>
+    <string name="set_more">Daha fazla</string>
+    <string name="callguard_sub">Dolandırıcı aramaları kanıt olarak kaydet</string>
+    <string name="update">Güncellemeleri denetle</string>
+    <string name="update_sub">Bu uygulamanın torusapps.com sayfasını açar</string>
+    <string name="source">Kaynak kodu</string>
+    <string name="more_apps">Diğer uygulamalar</string>
+    <string name="privacy">Gizliliğin</string>
+    <string name="privacy_sub">Ne, nerede tutuluyor</string>
+    <string name="about">%s hakkında</string>
+    <string name="version">Sürüm %s</string>
+    <string name="about_dev">Geliştiren: Jonathan Jackson</string>
+    <string name="about_b">Kendi listeni öne koyan, gizli bir arama engelleyici. Reklam, hesap ve internet izni yok.</string>
+    <string name="limits">Bilmekte fayda var</string>
+    <string name="limits_b">Normal telefon aramalarında çalışır, WhatsApp gibi uygulamalardaki aramalarda çalışmaz. Yeniden başlatınca, engelleme telefonunun kilidini ilk kez açtığında başlar. Aynı anda yalnızca bir uygulama telefonunun arama engelleyicisi olabilir.</string>
+    <string name="licences">Lisanslar</string>
+    <string name="licences_b">Bu uygulama GPL-3.0 lisanslı özgür yazılımdır. Numara bilgileri Google’ın libphonenumber kitaplığından gelir. Android bileşenleri Android Open Source Project’e aittir. İkisi de Apache 2.0 lisanslıdır. Kullanımdaki İngiltere numaralarının listesi Ofcom’un numaralandırma verilerindendir, %1$s. © Ofcom. Manrope yazı tipi SIL Open Font License 1.1 lisanslıdır.</string>
+    <string name="erase">Her şeyi sil</string>
+    <string name="erase_sub">Listelerin, geçmişin ve ayarların</string>
+    <string name="erase_b">Bu, listelerini, geçmişini ve ayarlarını bu telefondan siler. Geri alınamaz.</string>
+    <string name="erase_yes">Sil</string>
+    <string name="bad">Listen okunamıyor</string>
+    <string name="bad_b">Bu telefonun onun için oluşturduğu güvenli anahtar kaybolmuş; bu, sıfırlama veya onarım sonrası olabilir. Aramalar normal çalar. Boş bir listeyle yeniden başlayabilirsin.</string>
+    <string name="bad_reset">Yeniden başla</string>
+    <string name="full">Bu kaydedilmedi</string>
+    <string name="full_b">Telefonunda yer kalmamış olabilir. Biraz yer aç ve değişikliği yeniden yap.</string>
+    <string name="pr_b">Seni kimin aradığı seni ilgilendirir. İşte böyle korunuyor.</string>
+    <string name="pr_1">İnternete bağlanamaz</string>
+    <string name="pr_1b">Uygulamanın internet izni yok, bu yüzden bir şey göndermesini Android’in kendisi engeller</string>
+    <string name="pr_2">Listelerin şifreli</string>
+    <string name="pr_2b">Anahtar telefonunun güvenli donanımında durur ve oradan hiç çıkmaz</string>
+    <string name="pr_3">Kişilerin gizli kalır</string>
+    <string name="pr_3b">Kayıtlı kişilerin aramaları asla kaydedilmez; uygulama kişilerini ancak izin verirsen görür</string>
+    <string name="pr_4">Geçmiş sana ait</string>
+    <string name="pr_4b">Seçtiğin süre sonunda kendiliğinden, istersen hemen silinir</string>
+    <string name="pr_5">Takip yok</string>
+    <string name="pr_5b">Reklam yok, hesap yok, yaptıklarını sayan hiçbir şey yok</string>
+    <string name="ch_stopped">Durdurulan aramalar</string>
+    <string name="ch_recent">Engelleyebileceğin aramalar</string>
+    <string name="n_stopped">Durduruldu: %s</string>
+    <string name="n_silenced">Sessiz çaldı: %s</string>
+    <string name="n_hidden">Bir arama durduruldu</string>
+    <string name="n_call">Arayan: %s</string>
+    <string name="n_call_sub">Rahatsız mı etti? “Engelle”ye dokun, bir daha çalmasın.</string>
+    <string name="n_call_hidden">Bilinmeyen numaradan arama</string>
+    <string name="n_blocked">%s engellendi</string>
+    <string name="n_allowed">%s hep çalacak</string>
+    <string name="step_of">Adım %1$d / %2$d</string>
+    <string name="g_skip">Geç</string>
+    <string name="g_start">Kuruluma başla</string>
+    <string name="g_welcome">Huzur ve sessizlik, istediğin gibi</string>
+    <string name="g_welcome_b">Seni kimin arayamayacağını sen seçersin. O aramalar telefonun ses çıkarmadan durdurulur.</string>
+    <string name="g_add">Saniyeler içinde numara engelle</string>
+    <string name="g_add_b">Yaz, yapıştır veya son arayanlardan seç. Aynı şekilde başlayan tüm numaraları da engelleyebilirsin.</string>
+    <string name="g_add_done">Kalıcı olarak engellendi</string>
+    <string name="g_after">Az önce rahatsız mı edildin?</string>
+    <string name="g_after_b">Bilinmeyen bir numaranın araması bitince bir kart çıkar. Tek dokunuşla bir daha çalmaz.</string>
+    <string name="g_after_ended">Arama bitti</string>
+    <string name="g_after_place">Manchester · Sabit hat</string>
+    <string name="g_after_done">Bir daha çalmayacak</string>
+    <string name="g_extra">İstersen daha ileri git</string>
+    <string name="g_extra_b">Gizli, yurt dışı, ücretli veya uydurma numaraları durdur. Bunlar ektir, sen açana kadar hepsi kapalıdır.</string>
+    <string name="g_safe">Önemli aramalar geçer</string>
+    <string name="g_safe_1">Doktor kliniği</string>
+    <string name="g_safe_2">Okul sekreterliği</string>
+    <string name="g_safe_b">İstediğini “Hep izin ver”e ekle. Arama mı bekliyorsun? Tek dokunuş bilinmeyenleri bir süre geçirir.</string>
+    <string name="g_private">Telefonundan hiçbir şey çıkmaz</string>
+    <string name="g_private_b">Hesap yok, internet izni yok. Listelerin şifreli ve seninle kalır.</string>
+    <string name="su_role">Engellemeyi aç</string>
+    <string name="su_role_b">Android, arayan kimliği ve spam uygulamanı soracak. %s seç ve “Varsayılan olarak ayarla”ya dokun.</string>
+    <string name="su_role_1">Normal telefon uygulaman aynı kalır</string>
+    <string name="su_role_2">Kişilerin her zamanki gibi çalar</string>
+    <string name="su_role_3">İstediğin zaman fikrini değiştirebilirsin</string>
+    <string name="su_role_yes">Engellemeyi aç</string>
+    <string name="su_later">Bunu sonra yaparım</string>
+    <string name="su_note">Çalıştığında sessiz bir haber</string>
+    <string name="su_note_b">Bir arama durdurulduğunda gör; tanıdığın biriyse düzeltebilirsin.</string>
+    <string name="su_note_1">Asla ses çıkarmaz</string>
+    <string name="su_note_2">Kilitli ekranda asla numara göstermez</string>
+    <string name="su_note_yes">Bildirimlere izin ver</string>
+    <string name="su_note_no">Hayır, teşekkürler</string>
+    <string name="ready">Korunuyorsun</string>
+    <string name="ready_b">Aklında bir numara var mı? Şimdi ekle, bir daha seni rahatsız etmesin.</string>
+    <string name="ready_not">Az kaldı</string>
+    <string name="ready_not_b">Listeni şimdi başlatabilirsin. Ana sayfadan engellemeyi açınca aramalar durdurulur.</string>
+    <string name="ready_add">İlk numaramı engelle</string>
+    <string name="ready_home">Ana sayfaya git</string>
+    <string name="help">Yardım</string>
+    <string name="help_sub">Rehber ve sık sorulan sorular</string>
+    <string name="help_guide">Rehberi göster</string>
+    <string name="help_guide_sub">Uygulamayı ilk açtığında gördüğün resimler</string>
+    <string name="help_how">Nasıl yaparım?</string>
+    <string name="blocked_paused">Listende. Engelleme açılır açılmaz durdurulacak.</string>
+    <string name="still_rings">Listende, ama uygulamanın görmesine izin verene kadar Android kayıtlı kişilerin çalmasına izin verir.</string>
+    <string name="set_keep_0b">İki kez arayanı fark etmek için yalnızca son 5 dakika tutulur.</string>
+    <string name="why_unissued">Ofcom’un vermediği numara</string>
+    <string name="t_unissued">Ofcom bu numarayı kimseye vermemiş, yani büyük olasılıkla sahte</string>
+    <string name="r_fake_note">İngiltere numaraları Ofcom’un %s tarihli listesiyle karşılaştırılır</string>
+    <string name="r_fake_old">Bu liste altı aydan eski, bu yüzden uygulamayı güncelleyene kadar eşleşenler sessiz çalar.</string>
+    <string name="hours">Ne zaman çalışır</string>
+    <string name="hours_all">Her zaman</string>
+    <string name="hours_some">Belirli saatler</string>
+    <string name="hours_span">%1$s - %2$s</string>
+    <string name="hours_b">Bu saatlerin dışında böyle aramalar normal çalar.</string>
+    <string name="hours_b_all">Gece gündüz çalışır.</string>
+    <string name="hours_night">%1$s - ertesi sabah %2$s</string>
+    <string name="from">Başlangıç</string>
+    <string name="to">Bitiş</string>
+    <string name="hours_dial">%1$s ile %2$s arasında çalışır</string>
+    <string name="ok">Tamam</string>
+    <string name="pat_title">Bir düzen fark edildi</string>
+    <string name="pat_yes">Engelle: %s</string>
+    <string name="pat_no">Hayır, teşekkürler</string>
+    <string name="set_lock">Uygulama kilidi</string>
+    <string name="lk_on">Uygulamayı kilitle</string>
+    <string name="lk_on_sub">Açmak için parmak izini veya telefon PIN’ini iste</string>
+    <string name="lk_when">Uygulamadan çıkınca kilitle</string>
+    <string name="lk_now">Hemen</string>
+    <string name="lk_none">Telefonunda ekran kilidi yok. Önce telefon ayarlarından bir tane belirle.</string>
+    <string name="lk_note">Kilitliyken de aramalar durdurulur. Uygulama son uygulamalarda da gizlenir.</string>
+    <string name="lk_prompt">%s kilidini aç</string>
+    <string name="lk_prompt_sub">Parmak izini veya telefon PIN’ini kullan</string>
+    <string name="lk_title">%s kilitli</string>
+    <string name="lk_title_b">Aramaların hâlâ korunuyor</string>
+    <string name="lk_open">Kilidi aç</string>
+    <string name="set_files">Yedek ve listeler</string>
+    <string name="set_files_sub">Yeni telefona geç veya numara listesi al</string>
+    <string name="fl_all">Her şey</string>
+    <string name="fl_make">Yedek oluştur</string>
+    <string name="fl_make_sub">Parolayla kilitli tek dosya</string>
+    <string name="fl_list">Yalnızca numaralar</string>
+    <string name="fl_out">Numaralarımı liste olarak kaydet</string>
+    <string name="fl_out_sub">Hesap tablosu için. Açan herkes okuyabilir.</string>
+    <string name="fl_in">Liste al</string>
+    <string name="fl_in_sub">Başka bir engelleyiciden, tablodan veya metin dosyasından</string>
+    <string name="fl_saved">Kaydedildi</string>
+    <string name="fl_failed">Oraya kaydedilemedi. Başka bir yer dene.</string>
+    <string name="fl_empty">Henüz kaydedilecek numara yok</string>
+    <string name="bk_body">Listelerini, eklerini, geçmişini ve ayarlarını kilitli tek dosyaya kaydet; yeni telefon için veya bunu kaybedersen diye.</string>
+    <string name="bk_go">Nereye kaydedileceğini seç</string>
+    <string name="bk_saved">Yedek kaydedildi</string>
+    <string name="bk_warn">Parolayı iyi sakla</string>
+    <string name="bk_warn_sub">Dosyayı onsuz kimse açamaz, biz bile</string>
+    <string name="bk_restore">Yedeği geri yükle</string>
+    <string name="bk_restore_sub">Her şeyi bir dosyadan geri getir</string>
+    <string name="bk_restore_body">Yedek dosyanı seç, sonra verdiğin parolayı yaz.</string>
+    <string name="bk_replaces">Bu, uygulamadaki her şeyin yerine geçer. Saklamak istiyorsan önce yedek oluştur.</string>
+    <string name="bk_choose">Dosyayı seç</string>
+    <string name="bk_replace">Değiştir ve geri yükle</string>
+    <string name="bk_got">Dosya seçildi</string>
+    <string name="bk_got_sub">Şimdi parolasını yaz</string>
+    <string name="bk_password">Yedek parolası</string>
+    <string name="bk_wrong">Bu parola bu yedeği açmıyor.</string>
+    <string name="bk_not">Bu, bu uygulamanın yedeği değil veya bozuk. Başka bir dosya seç.</string>
+    <string name="bk_unread">Bu dosya okunamadı. Başka birini dene.</string>
+    <string name="pw_new">Yeni parola</string>
+    <string name="pw_hint">En az 8 karakter</string>
+    <string name="pw_again">Yeniden yaz</string>
+    <string name="pw_differ">İki parola aynı değil</string>
+    <string name="pw_show">Parolayı göster</string>
+    <string name="pw_hide">Parolayı gizle</string>
+    <string name="pw_0">Tahmini çok kolay. Daha uzun bir şey dene.</string>
+    <string name="pw_1">Daha güçlü olabilir. Bir kelime daha ekle.</string>
+    <string name="pw_2">İyi</string>
+    <string name="pw_3">Çok güçlü</string>
+    <string name="pw_memory">Telefonunun belleği yetmedi. Başka uygulamaları kapatıp yeniden dene.</string>
+    <string name="im_title">Liste al</string>
+    <string name="im_b">Bir dosya seç, uygulama telefon numaralarını bulsun. Bir şey engellenmeden önce hepsini görürsün.</string>
+    <string name="im_none">Bu dosyada telefon numarası bulunamadı.</string>
+    <string name="im_more">Yalnızca ilk %s numara gösteriliyor. Kalanını ikinci bir dosyayla al.</string>
+    <string name="im_new">İstemediklerinin işaretini kaldır.</string>
+    <string name="im_have">Zaten listelerinde</string>
+    <string name="set_quick">Kısayollar</string>
+    <string name="qk_widget">Ana ekran widget’ı</string>
+    <string name="qk_widget_sub">Korunduğunu ve kaç aramanın durdurulduğunu gösterir</string>
+    <string name="qk_widget_no">Ana ekrana basılı tut, sonra Widget’ları seç</string>
+    <string name="qk_tile">Hızlı ayar kutusu</string>
+    <string name="qk_tile_sub">Engellemeyi ekranın üstündeki panelden duraklat</string>
+    <string name="qk_tile_no">İki kez aşağı kaydır, kaleme dokun, “Arama engelleme”yi yukarı sürükle</string>
+    <string name="tile">Arama engelleme</string>
+    <string name="tile_off">Duraklatıldı</string>
+    <string name="tile_not">Kurmak için dokun</string>
+    <string name="w_on">Korunuyor</string>
+    <string name="w_none">Henüz kapalı</string>
+    <string name="w_off">Her arama çalacak</string>
+    <string name="w_not">Açmak için dokun</string>
+    <string name="w_pause_short">Duraklat</string>
+    <string name="w_play_short">Aç</string>
+    <string name="w_pause">Engellemeyi duraklat</string>
+    <string name="w_play">Engellemeyi yeniden aç</string>
+    <string name="w_preview">Bu hafta 12 arama durduruldu</string>
+    <string name="w_about">Korunduğunu gör, numara engelle veya engellemeyi duraklat</string>
+    <string name="simple">Basit mod</string>
+    <string name="simple_sub">Daha büyük yazı ve düğmeler, yalnızca gerekenler</string>
+    <string name="simple_calls">Son aramalar</string>
+    <string name="simple_numbers">Engellediklerim</string>
+    <string name="simple_more">Yardım ve ayarlar</string>
+    <string name="simple_leave">Tam uygulamaya dön</string>
+    <string name="simple_leave_sub">Tüm ayarları yeniden gösterir</string>
+    <string name="simple_yes">Evet, engelle</string>
+    <string name="simple_unblock_q">Bu numaranın engeli kaldırılsın mı?</string>
+    <string name="simple_unblock_b">Seni yeniden arayabilecek.</string>
+    <string name="simple_extras">Ek koruma açık</string>
+    <string name="simple_extras_b">Tam uygulamada ayarlandı</string>
+    <string name="ready_simple">Daha büyük yazı ve düğme ister misin?</string>
+    <string name="ready_simple_sub">Basit moda geç</string>
+    <string name="ready_move">Başka telefondan mı geçiyorsun?</string>
+    <string name="ready_move_sub">Yedeği geri yükle</string>
+    <plurals name="numbers_blocked">
+        <item quantity="one">numara engelli</item>
+        <item quantity="other">numara engelli</item>
+    </plurals>
+    <plurals name="extras_on">
+        <item quantity="one">ek açık</item>
+        <item quantity="other">ek açık</item>
+    </plurals>
+    <plurals name="times">
+        <item quantity="one">%s arama</item>
+        <item quantity="other">%s arama</item>
+    </plurals>
+    <plurals name="stopped_week">
+        <item quantity="one">Bu hafta %s arama durduruldu</item>
+        <item quantity="other">Bu hafta %s arama durduruldu</item>
+    </plurals>
+    <plurals name="stopped_week_short">
+        <item quantity="one">bu hafta durduruldu</item>
+        <item quantity="other">bu hafta durduruldu</item>
+    </plurals>
+    <plurals name="h_on_numbers">
+        <item quantity="one">%s numara seni arayamaz</item>
+        <item quantity="other">%s numara seni arayamaz</item>
+    </plurals>
+    <plurals name="block_n">
+        <item quantity="one">%s numarayı engelle</item>
+        <item quantity="other">%s numarayı engelle</item>
+    </plurals>
+    <plurals name="allow_n">
+        <item quantity="one">%s numaraya hep izin ver</item>
+        <item quantity="other">%s numaraya hep izin ver</item>
+    </plurals>
+    <plurals name="blocked_n">
+        <item quantity="one">%s numara engellendi</item>
+        <item quantity="other">%s numara engellendi</item>
+    </plurals>
+    <plurals name="allowed_n">
+        <item quantity="one">%s numaraya hep izin verildi</item>
+        <item quantity="other">%s numaraya hep izin verildi</item>
+    </plurals>
+    <plurals name="block_span">
+        <item quantity="one">%s numarayı engelle</item>
+        <item quantity="other">%s numarayı engelle</item>
+    </plurals>
+    <plurals name="pat_b">
+        <item quantity="one">Engellediğin %1$s numara şöyle başlıyor: %2$s</item>
+        <item quantity="other">Engellediğin %1$s numara şöyle başlıyor: %2$s</item>
+    </plurals>
+    <plurals name="lk_mins">
+        <item quantity="one">%s dakika</item>
+        <item quantity="other">%s dakika</item>
+    </plurals>
+    <plurals name="im_found">
+        <item quantity="one">%s numara bulundu</item>
+        <item quantity="other">%s numara bulundu</item>
+    </plurals>
+    <plurals name="im_skipped">
+        <item quantity="one">%s satır, tam bir telefon numarası olmadığı için atlandı.</item>
+        <item quantity="other">%s satır, tam bir telefon numarası olmadığı için atlandı.</item>
+    </plurals>
+    <plurals name="im_go">
+        <item quantity="one">%s numara ekle</item>
+        <item quantity="other">%s numara ekle</item>
+    </plurals>
+    <plurals name="im_done">
+        <item quantity="one">%s numara eklendi</item>
+        <item quantity="other">%s numara eklendi</item>
+    </plurals>
+    <string-array name="help_q">
+        <item>Az önce arayanı engellemek</item>
+        <item>Bir numara dizisini engellemek</item>
+        <item>Kişilerimden birini engellemek</item>
+        <item>Birinin hep geçmesini sağlamak</item>
+        <item>Bilinmeyen arayanı bir süre geçirmek</item>
+        <item>Aramanın neden durdurulduğunu öğrenmek</item>
+        <item>Numaranın engelini kaldırmak</item>
+        <item>Tanımadığım herkesi durdurmak</item>
+        <item>WhatsApp aramalarını durdurmak</item>
+        <item>Engellemeyi duraklatmak</item>
+        <item>Bir arama türünü yalnızca gece engellemek</item>
+        <item>Her şeyi yeni telefona taşımak</item>
+        <item>Başka engelleyiciden numara almak</item>
+        <item>Uygulamayı biri için kolaylaştırmak</item>
+        <item>Başkalarını uygulamadan uzak tutmak</item>
+    </string-array>
+    <string-array name="help_a">
+        <item>Aramadan sonra çıkan kartta “Engelle”ye dokun. Kapattıysan Aramalar’ı aç ve o aramayı sola kaydır.</item>
+        <item>“Numara engelle”ye, sonra “Şöyle başlayan”a dokun ve nasıl başladıklarını yaz. Veya birini yazıp “Benzer numaralardan mı arıyorlar?” seçeneğine dokun.</item>
+        <item>“Numara engelle”ye, sonra “Kişiler”e dokun ve kişiyi seç. Android, uygulamanın kişilerini görüp göremeyeceğini sorar. İzin vermezsen kayıtlı kişiler hep çalar.</item>
+        <item>Numaralar’ı aç, “Hep izin ver”i seç ve kişiyi ekle. Hiçbir ek onu durduramaz.</item>
+        <item>Ana sayfada “Arama mı bekliyorsun?” seçeneğine dokun ve süreyi seç. Engellediğin numaralar engelli kalır.</item>
+        <item>Aramalar’ı aç. Her aramada nedeni yazar. Bir numarayı aramadan önce denetlemek için Ekler’in altındaki “Numara dene”yi kullan.</item>
+        <item>Numaralar’ı aç, numaraya dokun, sonra “Engeli kaldır”a dokun.</item>
+        <item>Ekler’i aç ve “Kişilerimde olmayan herkes”i aç. “Reddet”i seçmedikçe sessiz çalarlar.</item>
+        <item>Kişiyi WhatsApp içinde engelle. O aramalar telefonunun arama sisteminden geçmez, bu yüzden bu uygulama onları hiç görmez.</item>
+        <item>Ayarlar’ı aç ve “Engelleme”yi kapat. Listelerin yeniden açana kadar saklanır.</item>
+        <item>Ekler’i aç, o arama türünü aç, “Ne zaman çalışır”a dokun ve saatleri seç.</item>
+        <item>Ayarlar’ı, sonra “Yedek ve listeler”i aç ve “Yedek oluştur”a dokun. Yeni telefonda rehber bitince “Yedeği geri yükle”yi seç.</item>
+        <item>Diğer uygulamadan bir liste kaydet, sonra Ayarlar, “Yedek ve listeler”i aç ve “Liste al”a dokun. Bir şey engellenmeden önce numaraları görürsün.</item>
+        <item>Ayarlar’ı aç ve “Basit mod”u aç. Yazılar ve düğmeler büyür, ayarlar gizlenir.</item>
+        <item>Ayarlar’ı aç ve “Uygulamayı kilitle”yi aç. Telefonundaki parmak izini veya PIN’i kullanır.</item>
+    </string-array>
+    <string-array name="help_simple_q">
+        <item>Az önce arayanı engellemek</item>
+        <item>Numaranın engelini kaldırmak</item>
+        <item>Engellemeyi duraklatmak</item>
+        <item>WhatsApp aramalarını durdurmak</item>
+        <item>Diğer ayarları bulmak</item>
+    </string-array>
+    <string-array name="help_simple_a">
+        <item>Aramadan sonra çıkan kartta “Engelle”ye dokun. Kapattıysan “Son aramalar”ı aç ve numaranın altındaki “Engelle”ye dokun.</item>
+        <item>“Engellediklerim”i aç, sonra altındaki “Engeli kaldır”a dokun.</item>
+        <item>“Yardım ve ayarlar”ı aç ve “Engelleme”yi kapat. Numaraların yeniden açana kadar saklanır.</item>
+        <item>Kişiyi WhatsApp içinde engelle. O aramalar telefonunun arama sisteminden geçmez, bu yüzden bu uygulama onları hiç görmez.</item>
+        <item>“Yardım ve ayarlar”ı aç, sonra “Tam uygulamaya dön”e dokun. Basit moda Ayarlar’dan dönebilirsin.</item>
+    </string-array>
+</resources>

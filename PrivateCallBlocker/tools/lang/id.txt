@@ -1,0 +1,497 @@
+locale_tag|id
+tagline|Ponselmu. Aturanmu.
+opening_footer|TORUS APPS  ·  TANPA INTERNET
+opening_description|%s sedang dibuka
+share_label|Blokir nomor ini
+back|Kembali
+next|Lanjut
+done|Selesai
+save|Simpan
+cancel|Batal
+close|Tutup
+clear|Hapus
+undo|Urungkan
+paste|Tempel
+contacts|Kontak
+more|Lainnya
+got_it|Mengerti
+today|Hari ini
+yesterday|Kemarin
+day_time|%1$s, %2$s
+dot|%1$s · %2$s
+block|Blokir
+always_allow|Selalu izinkan
+withheld|Nomor tersembunyi
+withheld_sub|Penelepon menyembunyikan nomornya
+tab_home|Beranda
+tab_blocked|Nomor
+tab_calls|Panggilan
+tab_rules|Ekstra
+tab_settings|Setelan
+pane_empty|Pilih sesuatu untuk melihatnya di sini
+t_mobile|Seluler
+t_landline|Telepon rumah
+t_phone|Nomor telepon
+t_free|Bebas pulsa
+t_premium|Tarif premium
+t_personal|Nomor pribadi, sering mahal
+t_shared|Nomor layanan
+t_internet|Telepon internet
+t_company|Nomor perusahaan
+t_short|Nomor pendek
+t_fake|Nomor ini tidak mungkin asli
+act_cut|Tolak
+act_silent|Tanpa suara
+act_cut_b|Panggilan diakhiri sebelum ponselmu berdering. Penelepon biasanya mendengar pesan suaramu.
+act_silent_b|Panggilan masuk tanpa suara, jadi kamu tetap bisa melihat dan menjawabnya.
+why_ok|Berdering seperti biasa
+why_own|Kamu memblokir nomor ini
+why_range|Kamu memblokir nomor seperti ini
+why_allowed|Ada di daftar selalu izinkan
+why_rang|Lolos: kamu pernah menelepon nomor ini
+why_waiting|Lolos: kamu menunggu panggilan
+why_repeat|Lolos: menelepon dua kali dalam 5 menit
+why_emergency|Nomor darurat selalu lolos
+why_off|Berdering biasa: pemblokiran mati
+why_withheld|Nomor disembunyikan
+why_foreign|Dari luar negeri
+why_premium|Nomor tarif premium
+why_fake|Bukan nomor asli
+why_unknown|Tidak ada di kontakmu
+r_withheld|Nomor tersembunyi
+r_withheld_sub|Penelepon yang menyembunyikan nomor
+r_withheld_note|Rumah sakit dan klinik sering menyembunyikan nomornya. “Tanpa suara” adalah pilihan yang lebih aman.
+r_foreign|Panggilan luar negeri
+r_foreign_sub|Dari luar negaramu
+r_premium|Nomor tarif premium
+r_premium_sub|Mahal, seperti nomor 09 di Inggris
+r_fake|Nomor yang tidak mungkin asli
+r_fake_sub|Dikarang untuk menyembunyikan penelepon
+r_unknown|Semua yang bukan kontakku
+r_unknown_sub|Hanya orang tersimpan yang berdering
+unknown_q|Hentikan semua yang belum kamu simpan?
+unknown_b|Ini termasuk kurir, doktermu, dan siapa pun yang baru pertama menelepon. Mereka berdering tanpa suara kecuali kamu memilih “Tolak”. Menunggu panggilan? Ketuk dulu “Menunggu panggilan?” di beranda.
+unknown_yes|Nyalakan
+rules_b|Semuanya opsional dan mati sampai kamu nyalakan. Nomor pilihanmu sendiri selalu didahulukan.
+tip_rules|Mulai tanpa ekstra
+tip_rules_b|Daftarmu sendiri cukup bagi kebanyakan orang. Tambah ekstra hanya jika satu jenis panggilan terus mengganggu.
+never_miss|Jangan lewatkan panggilan penting
+repeat|Loloskan yang menelepon lagi
+repeat_b|Menelepon dua kali dalam 5 menit melewati ekstra, kecuali dari nomor karangan atau yang kamu blokir
+rang|Loloskan nomor yang pernah kutelepon
+rang_b|Selama 30 hari setelah kamu menelepon
+not_sure|Lupa apa yang kamu atur?
+test|Uji nomor
+test_sub|Lihat apa yang terjadi jika ia menelepon
+test_b|Ketik nomor untuk melihat apa yang terjadi jika ia meneleponmu sekarang, dan alasannya. Tidak ada yang disimpan.
+test_cut|Akan ditolak
+test_silent|Akan berdering tanpa suara
+test_ring|Akan berdering
+test_ring_b|Tidak ada setelanmu yang menghentikannya
+test_off|Pemblokiran sedang mati, jadi semua panggilan akan berdering.
+countries|Negara yang boleh menelepon
+countries_none|Belum ada yang dipilih
+countries_b|Centang tempat keluarga, teman, atau pekerjaanmu. Panggilan mereka tetap berdering.
+countries_find|Cari negara
+add_title|Blokir nomor
+add_one|Satu nomor
+add_range|Diawali
+add_hint|Nomor telepon
+add_hint_range|Awal nomornya
+add_tip|Ketik, tempel, atau pilih di bawah
+add_tip_range|Misalnya 0203 812 memblokir semua nomor yang diawali begitu
+add_more|Ketik sisa nomornya
+add_short|Tambah beberapa angka lagi
+add_nothing|Tidak ada nomor telepon untuk ditempel
+add_emergency|Nomor darurat tidak bisa diblokir
+add_covers|%1$s mencakup %2$s nomor
+add_wide|%1$s mencakup %2$s nomor. Kamu yakin?
+add_already|Sudah diblokir
+add_was_allowed|Ada di daftar selalu izinkan. Memblokirnya akan mengeluarkannya.
+add_contact|Tersimpan di kontak sebagai %s
+add_name|Nama
+add_name_hint|Opsional, misalnya “Sales”
+add_recent|Penelepon terbaru
+add_found|Nomor ditemukan
+add_found_b|Hapus centang yang ingin kamu biarkan.
+add_another|Tambah lagi
+block_this|Blokir nomor ini
+block_these|Blokir nomor-nomor ini
+allow_this|Selalu izinkan nomor ini
+allow_these|Selalu izinkan nomor-nomor ini
+allow_title|Selalu izinkan nomor
+near_title|Menelepon dari nomor mirip?
+near_sub|Blokir seluruh deretnya, bukan hanya ini
+near_count|%s nomor
+near_less|Lebih sedikit nomor
+near_more|Lebih banyak nomor
+near_block|Blokir semua %s
+contacts_q|Blokir %s?
+contacts_b|Android tidak meneruskan panggilan dari kontakmu, jadi mereka selalu berdering. Untuk memblokir orang tersimpan, izinkan aplikasi melihat kontakmu. Aplikasi hanya memeriksa siapa yang menelepon, dan tidak ada yang keluar dari ponselmu.
+contacts_yes|Izinkan kontak
+blocked_b|Tidak akan berdering lagi di ponsel ini.
+blocked_range_b|Semuanya tidak akan berdering lagi.
+blocked_many_b|Mereka tidak akan berdering lagi di ponsel ini.
+allowed_b|Ini selalu berdering, apa pun yang kamu nyalakan.
+not_on|Tersimpan, tetapi pemblokiran belum aktif
+not_on_b|Android perlu tahu ini pemblokir panggilanmu sebelum bisa menghentikan apa pun.
+side_blocked|Diblokir
+tip_blocked|Daftar ini adalah inti aplikasi
+tip_blocked_b|Setiap nomor di sini dihentikan sebelum ponselmu berdering. Ketuk satu untuk memberi nama, membuka blokir, atau membuatnya tanpa suara.
+blocked_none|Belum ada nomor yang diblokir
+blocked_none_b|Tambahkan sendiri, atau ketuk “Blokir” setelah panggilan yang mengganggu.
+allowed_none|Belum ada siapa pun di daftar ini
+allowed_none_b|Tambahkan doktermu, perawat, atau sekolah anakmu. Mereka selalu berdering, apa pun yang kamu nyalakan.
+any_of|Salah satu dari %s nomor
+find|Cari nomor atau nama
+find_none|Tidak ada yang cocok
+number|Nomor
+range|Nomor seperti ini
+is_blocked|Diblokir
+is_allowed|Selalu diizinkan
+is_covered|Diblokir oleh deret yang lebih luas
+is_neither|Tidak ada di daftarmu
+covered_by|Diblokir karena
+block_number|Blokir nomor ini
+unblock|Buka blokir
+stop_allowing|Berhenti selalu izinkan
+on_ring|Saat menelepon
+saved_q|Apakah orang ini ada di kontakmu?
+saved_b|Android membiarkan kontak tersimpan berdering kecuali kamu mengizinkan aplikasi melihatnya.
+save_contact|Simpan ke kontak
+save_contact_sub|Membuka aplikasi kontak ponselmu
+history|Riwayat
+history_none|Belum ada panggilan dari sini
+tip_calls|Geser ke kiri untuk memblokir
+tip_calls_b|Atau ketuk “Blokir”. Setiap panggilan menunjukkan alasannya dihentikan atau lolos. Panggilan dari kontakmu tidak pernah disimpan di sini.
+calls_all|Semua
+calls_stopped|Dihentikan
+calls_through|Lolos
+calls_none|Belum ada panggilan
+calls_none_stopped|Belum ada yang dihentikan
+calls_none_b|Mulai sekarang, panggilan dari nomor yang belum kamu simpan muncul di sini.
+h_on|Kamu terlindungi
+h_on_none|Tambahkan nomor pertama yang tak ingin kamu dengar lagi
+h_on_both|Daftar dan ekstramu sedang berjaga
+h_off|Pemblokiran dijeda
+h_off_b|Semua panggilan berdering sampai kamu nyalakan lagi
+h_not|Pemblokiran belum aktif
+h_not_b|Satu ketukan menjadikannya pemblokir panggilanmu
+h_turn_on|Nyalakan pemblokiran
+h_last|Apakah ini mengganggu?
+h_stopped|Terakhir dihentikan
+wait_title|Menunggu panggilan?
+wait_sub|Loloskan penelepon tak dikenal sementara
+wait_on|Penelepon diloloskan
+wait_until|Sampai %s. Nomor yang diblokir tetap diblokir.
+wait_stop|Berhenti
+wait_hour|1 jam
+wait_day|Sisa hari ini
+no_calls|Perangkat ini tidak bisa memblokir panggilan
+no_calls_b|Butuh ponsel yang bisa menelepon dan menerima panggilan
+after_title|Siapa itu tadi?
+after_more|Lainnya
+after_blocked|Diblokir
+after_allowed|Selalu diizinkan
+set_guard|Pemblokiran
+set_protect|Pemblokiran
+set_protect_on|Aktif
+set_protect_off|Dijeda, jadi semua panggilan berdering
+set_contacts|Memblokir orang tersimpan
+set_contacts_on|Diizinkan. Ketuk untuk mengubahnya di setelan ponsel.
+set_contacts_off|Kontak selalu berdering. Ketuk agar bisa memblokirnya.
+set_after|Setelah panggilan
+set_after_q|Saat panggilan dari nomor tak dikenal berakhir
+after_card|Tampilkan kartu
+after_note|Notifikasi senyap
+after_off|Tidak ada
+after_card_b|Kartu muncul agar kamu bisa memblokir penelepon dengan satu ketukan.
+after_note_b|Notifikasi senyap dengan tombol “Blokir”.
+after_off_b|Kamu tetap bisa memblokir dari halaman Panggilan.
+set_notes|Notifikasi
+set_tell|Beri tahu saat panggilan dihentikan
+set_tell_b|Senyap, dan nomor disembunyikan di layar terkunci
+notes_off|Notifikasi dimatikan
+notes_off_b|Ketuk untuk mengizinkan
+set_history|Riwayat
+set_keep|Simpan panggilan selama
+set_keep_b|Yang lebih lama dihapus selamanya. Daftarmu tidak berubah.
+keep_0|Jangan simpan
+keep_30|30 hari
+keep_90|90 hari
+keep_365|1 tahun
+set_look|Tampilan
+theme_system|Ikuti ponsel
+theme_light|Terang
+theme_dark|Gelap
+theme_black|Hitam
+set_lang|Bahasa
+set_opening|Animasi pembuka
+set_more|Lainnya
+callguard_sub|Rekam panggilan penipuan sebagai bukti
+update|Periksa pembaruan
+update_sub|Membuka halaman aplikasi ini di torusapps.com
+source|Kode sumber
+more_apps|Aplikasi lainnya
+privacy|Privasimu
+privacy_sub|Apa yang disimpan, dan di mana
+about|Tentang %s
+version|Versi %s
+about_dev|Dikembangkan oleh Jonathan Jackson
+about_b|Pemblokir panggilan pribadi yang mengutamakan daftarmu. Tanpa iklan, tanpa akun, dan tanpa akses internet.
+limits|Perlu diketahui
+limits_b|Aplikasi ini bekerja pada panggilan telepon biasa, bukan panggilan di aplikasi seperti WhatsApp. Setelah dimulai ulang, pemblokiran berjalan begitu kamu membuka kunci ponsel pertama kali. Hanya satu aplikasi yang bisa menjadi pemblokir panggilan ponselmu.
+licences|Lisensi
+licences_b|Aplikasi ini perangkat lunak bebas di bawah GPL-3.0. Data nomor telepon berasal dari libphonenumber milik Google. Komponen Android berasal dari Android Open Source Project. Keduanya di bawah Lisensi Apache 2.0. Daftar nomor Inggris yang dipakai berasal dari data penomoran Ofcom, %1$s. © Ofcom. Huruf Manrope di bawah SIL Open Font License 1.1.
+erase|Hapus semuanya
+erase_sub|Daftar, riwayat, dan setelanmu
+erase_b|Ini menghapus daftar, riwayat, dan setelanmu dari ponsel ini. Tidak bisa diurungkan.
+erase_yes|Hapus
+bad|Daftarmu tidak bisa dibaca
+bad_b|Kunci aman yang dibuat ponsel ini untuknya sudah hilang, yang bisa terjadi setelah ponsel direset atau diperbaiki. Panggilan akan berdering seperti biasa. Kamu bisa mulai lagi dengan daftar kosong.
+bad_reset|Mulai lagi
+full|Itu tidak tersimpan
+full_b|Ponselmu mungkin kehabisan ruang. Kosongkan sedikit, lalu ulangi perubahannya.
+pr_b|Siapa yang meneleponmu adalah urusanmu. Begini cara menjaganya.
+pr_1|Tidak bisa online
+pr_1b|Aplikasi ini tidak punya akses internet, jadi Android sendiri mencegahnya mengirim apa pun
+pr_2|Daftarmu dienkripsi
+pr_2b|Kuncinya ada di perangkat keras aman ponselmu dan tidak pernah keluar
+pr_3|Kontak tetap pribadi
+pr_3b|Panggilan dari orang tersimpan tidak pernah dicatat, dan aplikasi hanya melihat kontakmu jika kamu izinkan
+pr_4|Riwayat milikmu
+pr_4b|Terhapus sendiri setelah waktu yang kamu pilih, atau langsung jika kamu mau
+pr_5|Tanpa pelacakan
+pr_5b|Tanpa iklan, tanpa akun, dan tidak ada yang menghitung kegiatanmu
+ch_stopped|Panggilan yang dihentikan
+ch_recent|Panggilan yang bisa diblokir
+n_stopped|%s dihentikan
+n_silenced|Tanpa suara: %s
+n_hidden|Sebuah panggilan dihentikan
+n_call|Panggilan dari %s
+n_call_sub|Mengganggu? Ketuk “Blokir” dan ia tak akan berdering lagi.
+n_call_hidden|Panggilan dari nomor tak dikenal
+n_blocked|%s diblokir
+n_allowed|%s akan selalu berdering
+step_of|Langkah %1$d dari %2$d
+g_skip|Lewati
+g_start|Siapkan
+g_welcome|Tenang, dengan caramu
+g_welcome_b|Kamu yang memilih siapa yang tak bisa meneleponmu. Panggilan itu dihentikan sebelum ponselmu bersuara.
+g_add|Blokir nomor dalam hitungan detik
+g_add_b|Ketik, tempel, atau pilih penelepon terbaru. Kamu juga bisa memblokir semua nomor dengan awalan sama.
+g_add_done|Diblokir selamanya
+g_after|Baru dapat panggilan mengganggu?
+g_after_b|Saat panggilan dari nomor tak dikenal berakhir, sebuah kartu muncul. Satu ketukan dan ia tak berdering lagi.
+g_after_ended|Panggilan berakhir
+g_after_place|Manchester · Telepon rumah
+g_after_done|Tidak akan berdering lagi
+g_extra|Lebih jauh jika kamu mau
+g_extra_b|Hentikan nomor tersembunyi, luar negeri, premium, atau karangan. Ini ekstra, jadi semuanya mati sampai kamu memutuskan.
+g_safe|Panggilan penting tetap lolos
+g_safe_1|Klinik dokter
+g_safe_2|Kantor sekolah
+g_safe_b|Tambahkan siapa saja ke “Selalu izinkan”. Menunggu panggilan? Satu ketukan meloloskan yang tak dikenal sementara.
+g_private|Tidak ada yang keluar dari ponselmu
+g_private_b|Tanpa akun dan tanpa akses internet. Daftarmu dienkripsi dan tetap bersamamu.
+su_role|Nyalakan pemblokiran
+su_role_b|Android akan menanyakan aplikasi ID penelepon dan spam. Pilih %s, lalu ketuk “Setel sebagai default”.
+su_role_1|Aplikasi telepon biasamu tetap sama
+su_role_2|Kontakmu tetap berdering seperti biasa
+su_role_3|Kamu bisa berubah pikiran kapan saja
+su_role_yes|Nyalakan pemblokiran
+su_later|Nanti saja
+su_note|Kabar senyap saat bekerja
+su_note_b|Lihat kapan panggilan dihentikan, agar bisa kamu perbaiki jika itu orang yang kamu kenal.
+su_note_1|Tidak pernah bersuara
+su_note_2|Tidak menampilkan nomor di layar terkunci
+su_note_yes|Izinkan notifikasi
+su_note_no|Tidak, terima kasih
+ready|Kamu terlindungi
+ready_b|Sudah ada nomor di pikiranmu? Tambahkan sekarang dan ia tak akan mengganggu lagi.
+ready_not|Hampir selesai
+ready_not_b|Kamu bisa mulai membuat daftar sekarang. Panggilan dihentikan setelah kamu menyalakan pemblokiran di beranda.
+ready_add|Blokir nomor pertamaku
+ready_home|Ke beranda
+help|Bantuan
+help_sub|Panduan dan jawaban pertanyaan umum
+help_guide|Tampilkan panduan
+help_guide_sub|Gambar yang kamu lihat saat pertama membuka aplikasi
+help_how|Bagaimana cara…
+blocked_paused|Ada di daftarmu. Akan dihentikan begitu pemblokiran aktif.
+still_rings|Ada di daftarmu, tetapi Android membiarkan kontak tersimpan berdering sampai kamu mengizinkan aplikasi melihatnya.
+set_keep_0b|Hanya 5 menit terakhir yang disimpan, untuk mengenali yang menelepon dua kali.
+why_unissued|Nomor yang tidak diberikan Ofcom
+t_unissued|Ofcom tidak memberikan nomor ini, jadi mungkin palsu
+r_fake_note|Nomor Inggris dicocokkan dengan daftar Ofcom tanggal %s
+r_fake_old|Daftar itu berusia lebih dari enam bulan, jadi yang cocok berdering tanpa suara sampai kamu memperbarui aplikasi.
+hours|Kapan berlaku
+hours_all|Setiap saat
+hours_some|Jam tertentu
+hours_span|%1$s sampai %2$s
+hours_b|Di luar jam ini, panggilan seperti ini berdering biasa.
+hours_b_all|Berlaku siang dan malam.
+hours_night|%1$s sampai %2$s esok paginya
+from|Dari
+to|Sampai
+hours_dial|Berlaku dari %1$s sampai %2$s
+ok|OK
+pat_title|Pola ditemukan
+pat_yes|Blokir semua %s
+pat_no|Tidak, terima kasih
+set_lock|Kunci aplikasi
+lk_on|Kunci aplikasi
+lk_on_sub|Minta sidik jari atau PIN ponsel untuk membukanya
+lk_when|Kunci setelah keluar dari aplikasi
+lk_now|Langsung
+lk_none|Ponselmu tidak punya kunci layar. Atur dulu di setelan ponsel.
+lk_note|Panggilan tetap dihentikan saat aplikasi terkunci. Aplikasi juga tersembunyi dari daftar aplikasi terbaru.
+lk_prompt|Buka %s
+lk_prompt_sub|Gunakan sidik jari atau PIN ponsel
+lk_title|%s terkunci
+lk_title_b|Panggilanmu tetap dijaga
+lk_open|Buka kunci
+set_files|Cadangan dan daftar
+set_files_sub|Pindah ke ponsel baru atau ambil daftar nomor
+fl_all|Semuanya
+fl_make|Buat cadangan
+fl_make_sub|Satu file, dikunci dengan kata sandi
+fl_list|Hanya nomornya
+fl_out|Simpan nomorku sebagai daftar
+fl_out_sub|Untuk spreadsheet. Siapa pun yang membukanya bisa membacanya.
+fl_in|Ambil daftar
+fl_in_sub|Dari pemblokir lain, spreadsheet, atau file teks
+fl_saved|Tersimpan
+fl_failed|Tidak bisa disimpan di sana. Coba tempat lain.
+fl_empty|Belum ada nomor untuk disimpan
+bk_body|Simpan daftar, ekstra, riwayat, dan setelan dalam satu file terkunci, untuk ponsel baru atau jika ponsel ini hilang.
+bk_go|Pilih tempat menyimpan
+bk_saved|Cadangan tersimpan
+bk_warn|Jaga kata sandinya baik-baik
+bk_warn_sub|Tak ada yang bisa membuka file tanpanya, termasuk kami
+bk_restore|Pulihkan cadangan
+bk_restore_sub|Kembalikan semuanya dari file
+bk_restore_body|Pilih file cadanganmu, lalu ketik kata sandinya.
+bk_replaces|Ini mengganti semua yang ada di aplikasi sekarang. Buat cadangan dulu jika ingin menyimpannya.
+bk_choose|Pilih file
+bk_replace|Ganti dan pulihkan
+bk_got|File dipilih
+bk_got_sub|Sekarang ketik kata sandinya
+bk_password|Kata sandi cadangan
+bk_wrong|Kata sandi itu tidak membuka cadangan ini.
+bk_not|Ini bukan cadangan dari aplikasi ini, atau sudah rusak. Pilih file lain.
+bk_unread|File itu tidak bisa dibaca. Coba yang lain.
+pw_new|Kata sandi baru
+pw_hint|Minimal 8 karakter
+pw_again|Ketik lagi
+pw_differ|Kedua kata sandi tidak sama
+pw_show|Tampilkan kata sandi
+pw_hide|Sembunyikan kata sandi
+pw_0|Terlalu mudah ditebak. Coba yang lebih panjang.
+pw_1|Bisa lebih kuat. Tambahkan satu kata lagi.
+pw_2|Bagus
+pw_3|Sangat kuat
+pw_memory|Ponselmu kekurangan memori. Tutup aplikasi lain dan coba lagi.
+im_title|Ambil daftar
+im_b|Pilih file dan aplikasi akan mencari nomor teleponnya. Kamu melihat semuanya sebelum ada yang diblokir.
+im_none|Tidak ada nomor telepon di file itu.
+im_more|Hanya %s pertama yang ditampilkan. Ambil sisanya dengan file kedua.
+im_new|Hapus centang yang tidak kamu mau.
+im_have|Sudah ada di daftarmu
+set_quick|Pintasan
+qk_widget|Widget layar utama
+qk_widget_sub|Menunjukkan kamu terlindungi dan berapa panggilan dihentikan
+qk_widget_no|Tekan lama layar utama, lalu pilih Widget
+qk_tile|Kotak setelan cepat
+qk_tile_sub|Jeda pemblokiran dari panel di atas layar
+qk_tile_no|Geser ke bawah dua kali, ketuk pensil, lalu seret “Blokir panggilan” ke atas
+tile|Blokir panggilan
+tile_off|Dijeda
+tile_not|Ketuk untuk menyiapkan
+w_on|Terlindungi
+w_none|Belum aktif
+w_off|Semua panggilan berdering
+w_not|Ketuk untuk menyalakan
+w_pause_short|Jeda
+w_play_short|Aktifkan
+w_pause|Jeda pemblokiran
+w_play|Nyalakan lagi pemblokiran
+w_preview|12 panggilan dihentikan minggu ini
+w_about|Lihat kamu terlindungi, blokir nomor, atau jeda pemblokiran
+simple|Mode sederhana
+simple_sub|Tulisan dan tombol besar, hanya yang perlu
+simple_calls|Panggilan terbaru
+simple_numbers|Nomor yang diblokir
+simple_more|Bantuan dan setelan
+simple_leave|Kembali ke aplikasi lengkap
+simple_leave_sub|Menampilkan semua setelan lagi
+simple_yes|Ya, blokir
+simple_unblock_q|Buka blokir nomor ini?
+simple_unblock_b|Nomor ini akan bisa meneleponmu lagi.
+simple_extras|Perlindungan ekstra aktif
+simple_extras_b|Diatur di aplikasi lengkap
+ready_simple|Lebih suka tulisan dan tombol besar?
+ready_simple_sub|Beralih ke mode sederhana
+ready_move|Pindah dari ponsel lain?
+ready_move_sub|Pulihkan cadangan
+P numbers_blocked|other=nomor diblokir
+P extras_on|other=ekstra aktif
+P times|other=%s panggilan
+P stopped_week|other=%s panggilan dihentikan minggu ini
+P stopped_week_short|other=dihentikan minggu ini
+P h_on_numbers|other=%s nomor tidak bisa meneleponmu
+P block_n|other=Blokir %s nomor
+P allow_n|other=Selalu izinkan %s nomor
+P blocked_n|other=%s nomor diblokir
+P allowed_n|other=%s nomor selalu diizinkan
+P block_span|other=Blokir %s nomor
+P pat_b|other=%1$s nomor yang kamu blokir diawali %2$s
+P lk_mins|other=%s menit
+P im_found|other=%s nomor ditemukan
+P im_skipped|other=%s baris dilewati karena bukan nomor telepon lengkap.
+P im_go|other=Tambahkan %s nomor
+P im_done|other=%s nomor ditambahkan
+A help_q
+- memblokir orang yang baru saja menelepon?
+- memblokir sederet nomor?
+- memblokir seseorang di kontakku?
+- memastikan seseorang selalu lolos?
+- meloloskan penelepon tak dikenal sementara?
+- mengetahui kenapa panggilan dihentikan?
+- membuka blokir nomor?
+- menghentikan semua yang tidak kukenal?
+- menghentikan panggilan di WhatsApp?
+- menjeda pemblokiran?
+- memblokir satu jenis panggilan hanya malam hari?
+- memindahkan semuanya ke ponsel baru?
+- mengambil nomor dari pemblokir lain?
+- membuatnya lebih mudah untuk seseorang?
+- mencegah orang lain membuka aplikasi?
+A help_a
+- Ketuk “Blokir” di kartu yang muncul setelah panggilan. Jika sudah kamu tutup, buka Panggilan dan geser panggilan itu ke kiri.
+- Ketuk “Blokir nomor”, lalu “Diawali”, dan ketik awalannya. Atau ketik salah satunya dan ketuk “Menelepon dari nomor mirip?”.
+- Ketuk “Blokir nomor”, lalu “Kontak”, dan pilih orangnya. Android akan bertanya apakah aplikasi boleh melihat kontakmu. Tanpa itu, orang tersimpan selalu berdering.
+- Buka Nomor, pilih “Selalu izinkan”, dan tambahkan orangnya. Tidak ada ekstra yang bisa menghentikannya.
+- Ketuk “Menunggu panggilan?” di beranda dan pilih berapa lama. Nomor yang kamu blokir tetap diblokir.
+- Buka Panggilan. Setiap panggilan menunjukkan alasannya. Untuk memeriksa nomor sebelum ia menelepon, pakai “Uji nomor” di bagian bawah Ekstra.
+- Buka Nomor, ketuk nomornya, lalu ketuk “Buka blokir”.
+- Buka Ekstra dan nyalakan “Semua yang bukan kontakku”. Mereka berdering tanpa suara, kecuali kamu memilih “Tolak”.
+- Blokir orang itu di dalam WhatsApp. Panggilannya tidak melewati sistem telepon ponselmu, jadi aplikasi ini tidak pernah melihatnya.
+- Buka Setelan dan matikan “Pemblokiran”. Daftarmu disimpan sampai kamu menyalakannya lagi.
+- Buka Ekstra, nyalakan jenis panggilan itu, lalu ketuk “Kapan berlaku” dan pilih jamnya.
+- Buka Setelan, lalu “Cadangan dan daftar”, dan ketuk “Buat cadangan”. Di ponsel baru, pilih “Pulihkan cadangan” setelah panduan selesai.
+- Simpan daftar dari aplikasi lain, lalu buka Setelan, “Cadangan dan daftar”, dan ketuk “Ambil daftar”. Kamu melihat nomornya sebelum ada yang diblokir.
+- Buka Setelan dan nyalakan “Mode sederhana”. Tulisan dan tombolnya lebih besar, dan setelannya disembunyikan.
+- Buka Setelan dan nyalakan “Kunci aplikasi”. Ini memakai sidik jari atau PIN ponselmu.
+A help_simple_q
+- memblokir orang yang baru saja menelepon?
+- membuka blokir nomor?
+- menjeda pemblokiran?
+- menghentikan panggilan di WhatsApp?
+- menemukan setelan lainnya?
+A help_simple_a
+- Ketuk “Blokir” di kartu yang muncul setelah panggilan. Jika sudah kamu tutup, buka “Panggilan terbaru” dan ketuk “Blokir” di bawah nomornya.
+- Buka “Nomor yang diblokir”, lalu ketuk “Buka blokir” di bawahnya.
+- Buka “Bantuan dan setelan” dan matikan “Pemblokiran”. Nomormu disimpan sampai kamu menyalakannya lagi.
+- Blokir orang itu di dalam WhatsApp. Panggilannya tidak melewati sistem telepon ponselmu, jadi aplikasi ini tidak pernah melihatnya.
+- Buka “Bantuan dan setelan”, lalu ketuk “Kembali ke aplikasi lengkap”. Kamu bisa kembali ke mode sederhana dari Setelan.

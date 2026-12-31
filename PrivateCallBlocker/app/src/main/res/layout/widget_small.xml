@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_bg" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="8dp" android:paddingEnd="8dp">
+    <ImageView android:id="@+id/w_ring" android:layout_width="38dp" android:layout_height="38dp" android:src="@drawable/widget_ring" android:contentDescription="@string/h_on" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:orientation="vertical">
+        <TextView android:id="@+id/w_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:ellipsize="end" android:text="@string/h_on" android:textColor="#EEF5FF" android:textSize="13sp" android:maxLines="1" />
+        <TextView android:id="@+id/w_sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:ellipsize="end" android:text="@string/w_preview" android:textColor="#A5B6D9" android:textSize="11sp" android:maxLines="2" />
+    </LinearLayout>
+</LinearLayout>

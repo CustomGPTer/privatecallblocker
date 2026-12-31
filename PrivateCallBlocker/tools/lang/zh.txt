@@ -1,0 +1,497 @@
+locale_tag|zh-Hans-CN
+tagline|你的手机，你做主。
+opening_footer|TORUS APPS  ·  无需联网
+opening_description|正在打开%s
+share_label|拦截此号码
+back|返回
+next|下一步
+done|完成
+save|保存
+cancel|取消
+close|关闭
+clear|清除
+undo|撤销
+paste|粘贴
+contacts|联系人
+more|更多
+got_it|知道了
+today|今天
+yesterday|昨天
+day_time|%1$s %2$s
+dot|%1$s · %2$s
+block|拦截
+always_allow|始终允许
+withheld|隐藏号码
+withheld_sub|来电者隐藏了号码
+tab_home|首页
+tab_blocked|号码
+tab_calls|通话
+tab_rules|更多拦截
+tab_settings|设置
+pane_empty|选择一项，在这里查看
+t_mobile|手机
+t_landline|固定电话
+t_phone|电话号码
+t_free|免费电话
+t_premium|高收费号码
+t_personal|个人号码，通常较贵
+t_shared|服务号码
+t_internet|网络电话
+t_company|公司号码
+t_short|短号码
+t_fake|这个号码不可能是真的
+act_cut|挂断
+act_silent|静音来电
+act_cut_b|手机响铃前就会挂断。对方通常会听到你的语音信箱。
+act_silent_b|来电没有声音，你仍能看到，也可以接听。
+why_ok|正常响铃
+why_own|你拦截了此号码
+why_range|你拦截了这类号码
+why_allowed|在你的始终允许名单中
+why_rang|已放行：你拨打过此号码
+why_waiting|已放行：你在等电话
+why_repeat|已放行：5 分钟内来电两次
+why_emergency|紧急号码始终放行
+why_off|正常响铃：当时拦截已关闭
+why_withheld|对方隐藏了号码
+why_foreign|来自国外
+why_premium|高收费号码
+why_fake|不是真实号码
+why_unknown|不在你的联系人中
+r_withheld|隐藏号码
+r_withheld_sub|隐藏号码的来电者
+r_withheld_note|医院和诊所常常隐藏号码，选择“静音来电”更稳妥。
+r_foreign|国外来电
+r_foreign_sub|来自你所在国家以外
+r_premium|高收费号码
+r_premium_sub|例如英国的 09 号码
+r_fake|不可能存在的号码
+r_fake_sub|为隐藏身份而编造
+r_unknown|不在联系人中的所有人
+r_unknown_sub|只有已保存的人能打进来
+unknown_q|拦下所有未保存的人？
+unknown_b|这包括快递员、你的医生和首次来电的人。除非你选择“挂断”，否则他们会静音来电。在等电话？请先在首页点按“在等电话？”。
+unknown_yes|开启
+rules_b|这些都是可选的，开启前一直关闭。你自己选的号码始终优先。
+tip_rules|先不要开启
+tip_rules_b|对多数人来说，自己的名单就够了。只有某类来电一直打扰你时，再开启一项。
+never_miss|不错过重要来电
+repeat|放行重复来电
+repeat_b|5 分钟内来电两次可以通过这些拦截，但编造的号码和你拦截的号码不行
+rang|放行我拨打过的号码
+rang_b|在你拨打后的 30 天内
+not_sure|不确定设置了什么？
+test|测试号码
+test_sub|看看它来电时会怎样
+test_b|输入任意号码，看看它现在来电会怎样，以及原因。不会保存任何内容。
+test_cut|会被挂断
+test_silent|会静音来电
+test_ring|会响铃
+test_ring_b|你的设置都不会拦下它
+test_off|拦截目前已关闭，所有来电都会响铃。
+countries|仍可来电的国家和地区
+countries_none|未选择
+countries_b|勾选你有家人、朋友或工作的地方，那里的来电仍会响铃。
+countries_find|查找国家或地区
+add_title|拦截号码
+add_one|单个号码
+add_range|开头是
+add_hint|电话号码
+add_hint_range|号码开头
+add_tip|输入、粘贴，或从下方选择
+add_tip_range|例如 0203 812 会拦截所有以此开头的号码
+add_more|继续输入完整号码
+add_short|再多输入几位
+add_nothing|没有可粘贴的电话号码
+add_emergency|紧急号码无法拦截
+add_covers|%1$s 包含 %2$s 个号码
+add_wide|%1$s 包含 %2$s 个号码，确定吗？
+add_already|已拦截
+add_was_allowed|在始终允许名单中，拦截后会移出。
+add_contact|联系人中保存为%s
+add_name|名称
+add_name_hint|可选，例如“推销”
+add_recent|最近来电
+add_found|找到的号码
+add_found_b|取消勾选不想处理的号码。
+add_another|再加一个
+block_this|拦截此号码
+block_these|拦截这些号码
+allow_this|始终允许此号码
+allow_these|始终允许这些号码
+allow_title|始终允许某个号码
+near_title|对方用相近号码来电？
+near_sub|拦截整段号码，不只是这一个
+near_count|%s 个号码
+near_less|减少号码
+near_more|增加号码
+near_block|拦截全部 %s 个
+contacts_q|拦截%s？
+contacts_b|Android 不会把联系人的来电交给应用，所以他们总会响铃。要拦截已保存的人，请允许应用查看联系人。它只核对来电者是谁，任何内容都不会离开手机。
+contacts_yes|允许访问联系人
+blocked_b|它不会再在这部手机上响铃。
+blocked_range_b|这些号码都不会再响铃。
+blocked_many_b|它们不会再在这部手机上响铃。
+allowed_b|无论你开启什么，它都会响铃。
+not_on|已保存，但拦截尚未开启
+not_on_b|需要先让 Android 知道这是你的来电拦截应用，它才能拦截。
+side_blocked|已拦截
+tip_blocked|这份名单是应用的核心
+tip_blocked_b|这里的每个号码都会在响铃前被拦下。点按号码可以命名、取消拦截或改为静音来电。
+blocked_none|还没有拦截号码
+blocked_none_b|自己添加一个，或在骚扰来电后点按“拦截”。
+allowed_none|名单中还没有人
+allowed_none_b|添加你的医生、护工或孩子的学校。无论你开启什么，他们都会响铃。
+any_of|%s 个号码中的任意一个
+find|查找号码或名称
+find_none|没有匹配项
+number|号码
+range|这类号码
+is_blocked|已拦截
+is_allowed|始终允许
+is_covered|被更大范围拦截
+is_neither|不在你的名单中
+covered_by|拦截原因
+block_number|拦截此号码
+unblock|取消拦截
+stop_allowing|不再始终允许
+on_ring|来电时
+saved_q|此人在你的联系人中吗？
+saved_b|除非你允许应用查看，否则 Android 会让已保存的联系人响铃。
+save_contact|保存到联系人
+save_contact_sub|打开手机的联系人应用
+history|记录
+history_none|此号码还没有来电
+tip_calls|向左滑动即可拦截
+tip_calls_b|也可以点按“拦截”。每个来电都会说明为何被拦下或放行。联系人的来电从不保存在这里。
+calls_all|全部
+calls_stopped|已拦下
+calls_through|已放行
+calls_none|还没有来电
+calls_none_stopped|还没有拦下任何来电
+calls_none_b|从现在起，未保存号码的来电会显示在这里。
+h_on|你已受到保护
+h_on_none|添加第一个你不想再听到的号码
+h_on_both|你的名单和规则正在守护
+h_off|拦截已暂停
+h_off_b|重新开启前，所有来电都会响铃
+h_not|拦截尚未开启
+h_not_b|点一下，让它成为你的来电拦截应用
+h_turn_on|开启拦截
+h_last|这是骚扰来电吗？
+h_stopped|最近拦下
+wait_title|在等电话？
+wait_sub|暂时放行陌生来电
+wait_on|正在放行来电
+wait_until|直到%s。你拦截的号码仍会被拦截。
+wait_stop|停止
+wait_hour|1 小时
+wait_day|今天剩余时间
+no_calls|此设备无法拦截来电
+no_calls_b|需要能拨打和接听电话的手机
+after_title|刚才是谁？
+after_more|更多
+after_blocked|已拦截
+after_allowed|始终允许
+set_guard|拦截
+set_protect|拦截
+set_protect_on|已开启
+set_protect_off|已暂停，所有来电都会响铃
+set_contacts|拦截已保存的人
+set_contacts_on|已允许。点按可在手机设置中更改。
+set_contacts_off|联系人总会响铃。点按后即可拦截他们。
+set_after|通话结束后
+set_after_q|陌生号码的来电结束时
+after_card|显示卡片
+after_note|静音通知
+after_off|不提示
+after_card_b|弹出卡片，点一下即可拦截来电者。
+after_note_b|带“拦截”按钮的静音通知。
+after_off_b|你仍可在“通话”页面拦截来电者。
+set_notes|通知
+set_tell|拦下来电时通知我
+set_tell_b|无声，锁屏时隐藏号码
+notes_off|通知已关闭
+notes_off_b|点按以允许
+set_history|记录
+set_keep|来电保留时间
+set_keep_b|更早的来电会被永久删除，名单不受影响。
+keep_0|不保留
+keep_30|30 天
+keep_90|90 天
+keep_365|1 年
+set_look|外观
+theme_system|跟随手机
+theme_light|浅色
+theme_dark|深色
+theme_black|纯黑
+set_lang|语言
+set_opening|开场动画
+set_more|更多
+callguard_sub|录下诈骗来电作为证据
+update|检查更新
+update_sub|打开本应用在 torusapps.com 的页面
+source|源代码
+more_apps|更多应用
+privacy|你的隐私
+privacy_sub|保存什么，保存在哪里
+about|关于 %s
+version|版本 %s
+about_dev|开发者：Jonathan Jackson
+about_b|以你自己的名单为先的私密来电拦截应用。没有广告，无需账号，也没有联网权限。
+limits|须知
+limits_b|它适用于普通电话，不适用于 WhatsApp 等应用内的通话。手机重启后，首次解锁才会开始拦截。同一时间只能有一个应用作为手机的来电拦截应用。
+licences|许可
+licences_b|本应用是采用 GPL-3.0 许可的自由软件。号码信息来自 Google 的 libphonenumber。Android 组件来自 Android 开源项目。两者均采用 Apache License 2.0。英国已启用号码的列表来自 Ofcom 号码数据，%1$s。© Ofcom。Manrope 字体采用 SIL Open Font License 1.1。
+erase|清除所有内容
+erase_sub|你的名单、记录和设置
+erase_b|这会从手机中删除你的名单、记录和设置，且无法撤销。
+erase_yes|清除
+bad|无法读取你的名单
+bad_b|手机为它生成的安全密钥已经丢失，重置或维修后可能会这样。来电会正常响铃。你可以从空名单重新开始。
+bad_reset|重新开始
+full|未能保存
+full_b|手机可能空间不足。请腾出一些空间，再重新更改。
+pr_b|谁给你打电话是你的私事。我们是这样保护的。
+pr_1|它无法联网
+pr_1b|应用没有联网权限，Android 会阻止它发送任何内容
+pr_2|你的名单已加密
+pr_2b|密钥保存在手机的安全硬件中，从不离开
+pr_3|联系人保持私密
+pr_3b|已保存的人来电从不记录，应用只有经你允许才能查看联系人
+pr_4|记录属于你
+pr_4b|到你选定的时间会自动删除，也可以立即删除
+pr_5|没有跟踪
+pr_5b|没有广告和账号，也不会统计你的操作
+ch_stopped|拦下的来电
+ch_recent|可以拦截的来电
+n_stopped|已拦下 %s
+n_silenced|静音来电：%s
+n_hidden|拦下了一个来电
+n_call|%s 来电
+n_call_sub|是骚扰吗？点按“拦截”，它就不会再响。
+n_call_hidden|陌生号码来电
+n_blocked|已拦截 %s
+n_allowed|%s 将始终响铃
+step_of|第 %1$d 步，共 %2$d 步
+g_skip|跳过
+g_start|开始设置
+g_welcome|清静，由你决定
+g_welcome_b|由你决定谁不能打给你。这些来电会在手机发出声音前被拦下。
+g_add|几秒钟拦截一个号码
+g_add_b|输入、粘贴，或选择最近来电。你也可以拦截开头相同的所有号码。
+g_add_done|已永久拦截
+g_after|刚接到骚扰来电？
+g_after_b|陌生号码的来电结束后，会弹出一张卡片。点一下，它就不会再响。
+g_after_ended|通话已结束
+g_after_place|曼彻斯特 · 固定电话
+g_after_done|不会再响铃
+g_extra|需要时可以更进一步
+g_extra_b|拦下隐藏、国外、高收费或编造的号码。这些都是额外选项，在你开启前全部关闭。
+g_safe|重要来电照常接通
+g_safe_1|医生诊所
+g_safe_2|学校办公室
+g_safe_b|把任何人加入“始终允许”。在等电话？点一下即可暂时放行陌生来电。
+g_private|任何内容都不会离开手机
+g_private_b|无需账号，也没有联网权限。你的名单已加密，只留在你身边。
+su_role|开启拦截
+su_role_b|Android 会询问你的来电显示和骚扰信息应用。请选择 %s，然后点按“设为默认应用”。
+su_role_1|你平时用的电话应用完全不变
+su_role_2|联系人照常响铃
+su_role_3|你随时可以改变主意
+su_role_yes|开启拦截
+su_later|以后再说
+su_note|生效时静静告诉你
+su_note_b|看到来电何时被拦下，如果是熟人，你可以及时更正。
+su_note_1|从不发出声音
+su_note_2|锁屏时从不显示号码
+su_note_yes|允许通知
+su_note_no|不用了
+ready|你已受到保护
+ready_b|想到某个号码了吗？现在就添加，它不会再打扰你。
+ready_not|快好了
+ready_not_b|你可以现在开始建立名单。在首页开启拦截后，来电就会被拦下。
+ready_add|拦截第一个号码
+ready_home|前往首页
+help|帮助
+help_sub|使用指南和常见问题
+help_guide|查看指南
+help_guide_sub|首次打开应用时看到的图示
+help_how|如何……
+blocked_paused|它已在你的名单中，拦截开启后就会被拦下。
+still_rings|它已在你的名单中，但在你允许应用查看联系人之前，Android 会让已保存的联系人响铃。
+set_keep_0b|只保留最近 5 分钟，用来识别重复来电。
+why_unissued|Ofcom 未发放的号码
+t_unissued|Ofcom 未发放过此号码，很可能是伪造的
+r_fake_note|英国号码会与 Ofcom %s 的列表核对
+r_fake_old|该列表已超过六个月，在你更新应用之前，匹配的号码会静音来电。
+hours|生效时间
+hours_all|全天
+hours_some|指定时段
+hours_span|%1$s 至 %2$s
+hours_b|在此时段以外，这类来电会正常响铃。
+hours_b_all|日夜都生效。
+hours_night|%1$s 至次日 %2$s
+from|开始
+to|结束
+hours_dial|%1$s 至 %2$s 生效
+ok|确定
+pat_title|发现规律
+pat_yes|拦截 %s 个
+pat_no|不用了
+set_lock|应用锁
+lk_on|锁定应用
+lk_on_sub|打开时需要指纹或手机 PIN 码
+lk_when|离开应用后锁定
+lk_now|立即
+lk_none|你的手机没有锁屏密码，请先在手机设置中添加。
+lk_note|锁定后仍会拦截来电，应用也不会出现在最近使用的应用中。
+lk_prompt|解锁 %s
+lk_prompt_sub|使用指纹或手机 PIN 码
+lk_title|%s 已锁定
+lk_title_b|你的来电仍受到守护
+lk_open|解锁
+set_files|备份和名单
+set_files_sub|换新手机，或导入号码名单
+fl_all|全部内容
+fl_make|创建备份
+fl_make_sub|一个用密码锁定的文件
+fl_list|仅号码
+fl_out|将我的号码保存为名单
+fl_out_sub|用于电子表格。打开的人都能看到。
+fl_in|导入名单
+fl_in_sub|来自其他拦截应用、电子表格或文本文件
+fl_saved|已保存
+fl_failed|无法保存到那里，请换个位置。
+fl_empty|还没有可保存的号码
+bk_body|将名单、规则、记录和设置保存在一个锁定的文件中，用于换新手机，或以防手机丢失。
+bk_go|选择保存位置
+bk_saved|备份已保存
+bk_warn|请妥善保管密码
+bk_warn_sub|没有密码谁也打不开文件，我们也不行
+bk_restore|恢复备份
+bk_restore_sub|从文件恢复所有内容
+bk_restore_body|选择备份文件，然后输入你设置的密码。
+bk_replaces|这会替换应用中现有的全部内容。如需保留，请先创建备份。
+bk_choose|选择文件
+bk_replace|替换并恢复
+bk_got|已选择文件
+bk_got_sub|现在输入它的密码
+bk_password|备份密码
+bk_wrong|此密码无法打开该备份。
+bk_not|这不是本应用的备份，或已损坏。请选择其他文件。
+bk_unread|无法读取该文件，请换一个。
+pw_new|新密码
+pw_hint|至少 8 个字符
+pw_again|再次输入
+pw_differ|两次输入的密码不一致
+pw_show|显示密码
+pw_hide|隐藏密码
+pw_0|太容易猜到，请用更长的密码。
+pw_1|还可以更强，再加一个词。
+pw_2|良好
+pw_3|非常强
+pw_memory|手机内存不足。请关闭其他应用后重试。
+im_title|导入名单
+im_b|选择一个文件，应用会找出其中的电话号码。拦截之前，你会先看到全部号码。
+im_none|该文件中没有找到电话号码。
+im_more|只显示前 %s 个，其余请用另一个文件导入。
+im_new|取消勾选不需要的号码。
+im_have|已在你的名单中
+set_quick|快捷方式
+qk_widget|主屏幕小部件
+qk_widget_sub|显示保护状态和拦下的来电数量
+qk_widget_no|长按主屏幕，然后选择“小部件”
+qk_tile|快捷设置开关
+qk_tile_sub|在屏幕顶部的面板中暂停拦截
+qk_tile_no|向下滑动两次，点按铅笔图标，再将“来电拦截”拖上去
+tile|来电拦截
+tile_off|已暂停
+tile_not|点按以设置
+w_on|已保护
+w_none|尚未开启
+w_off|所有来电都会响铃
+w_not|点按以开启
+w_pause_short|暂停
+w_play_short|开启
+w_pause|暂停拦截
+w_play|重新开启拦截
+w_preview|本周拦下 12 个来电
+w_about|查看保护状态、拦截号码或暂停拦截
+simple|简易模式
+simple_sub|更大的文字和按钮，只留必要内容
+simple_calls|最近来电
+simple_numbers|我拦截的号码
+simple_more|帮助和设置
+simple_leave|返回完整版
+simple_leave_sub|重新显示所有设置
+simple_yes|是，拦截它
+simple_unblock_q|取消拦截此号码？
+simple_unblock_b|它将可以再次打给你。
+simple_extras|额外保护已开启
+simple_extras_b|已在完整版中设置
+ready_simple|喜欢更大的文字和按钮？
+ready_simple_sub|切换到简易模式
+ready_move|从另一部手机换过来？
+ready_move_sub|恢复备份
+P numbers_blocked|other=个号码已拦截
+P extras_on|other=项规则已开启
+P times|other=%s 次来电
+P stopped_week|other=本周拦下 %s 个来电
+P stopped_week_short|other=本周拦下
+P h_on_numbers|other=%s 个号码无法打给你
+P block_n|other=拦截 %s 个号码
+P allow_n|other=始终允许 %s 个号码
+P blocked_n|other=已拦截 %s 个号码
+P allowed_n|other=已始终允许 %s 个号码
+P block_span|other=拦截 %s 个号码
+P pat_b|other=你拦截的 %1$s 个号码以 %2$s 开头
+P lk_mins|other=%s 分钟
+P im_found|other=找到 %s 个号码
+P im_skipped|other=跳过了 %s 行，因为不是完整的电话号码。
+P im_go|other=添加 %s 个号码
+P im_done|other=已添加 %s 个号码
+A help_q
+- 拦截刚刚来电的人？
+- 拦截一整段号码？
+- 拦截联系人中的某个人？
+- 确保某人始终能打进来？
+- 暂时放行陌生来电？
+- 了解来电为何被拦下？
+- 取消拦截号码？
+- 拦下所有不认识的人？
+- 拦下 WhatsApp 通话？
+- 暂停拦截？
+- 只在夜间拦截某类来电？
+- 把所有内容转到新手机？
+- 从其他拦截应用导入号码？
+- 让别人用起来更简单？
+- 不让别人打开应用？
+A help_a
+- 在通话后弹出的卡片上点按“拦截”。如果已经关闭，请打开“通话”，将该来电向左滑动。
+- 点按“拦截号码”，再点按“开头是”，输入号码开头。也可以输入其中一个号码，再点按“对方用相近号码来电？”。
+- 点按“拦截号码”，再点按“联系人”并选择此人。Android 会询问应用能否查看联系人。不允许的话，已保存的人总会响铃。
+- 打开“号码”，选择“始终允许”并添加此人。“更多拦截”中的任何一项都拦不住他们。
+- 在首页点按“在等电话？”，选择时长。你自己拦截的号码仍会被拦截。
+- 打开“通话”，每个来电都会显示原因。要在来电前检查号码，请使用“更多拦截”底部的“测试号码”。
+- 打开“号码”，点按该号码，再点按“取消拦截”。
+- 打开“更多拦截”，开启“不在联系人中的所有人”。除非你选择“挂断”，否则他们会静音来电。
+- 请在 WhatsApp 中拦截此人。它的通话不经过手机自带的电话系统，本应用看不到。
+- 打开“设置”，关闭“拦截”。名单会保留，直到你重新开启。
+- 打开“更多拦截”，开启该类来电，再点按“生效时间”并选择时段。
+- 打开“设置”中的“备份和名单”，点按“创建备份”。在新手机上看完指南后，选择“恢复备份”。
+- 在另一个应用中保存名单，再打开“设置”中的“备份和名单”，点按“导入名单”。拦截之前，你会先看到这些号码。
+- 打开“设置”，开启“简易模式”。文字和按钮会更大，设置会隐藏起来。
+- 打开“设置”，开启“锁定应用”。它使用手机已有的指纹或 PIN 码。
+A help_simple_q
+- 拦截刚刚来电的人？
+- 取消拦截号码？
+- 暂停拦截？
+- 拦下 WhatsApp 通话？
+- 找到其他设置？
+A help_simple_a
+- 在通话后弹出的卡片上点按“拦截”。如果已经关闭，请打开“最近来电”，点按号码下方的“拦截”。
+- 打开“我拦截的号码”，再点按下方的“取消拦截”。
+- 打开“帮助和设置”，关闭“拦截”。号码会保留，直到你重新开启。
+- 请在 WhatsApp 中拦截此人。它的通话不经过手机自带的电话系统，本应用看不到。
+- 打开“帮助和设置”，再点按“返回完整版”。以后可以在设置中回到简易模式。

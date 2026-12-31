@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- Made from tools/lang/hi.txt by tools/lang/build.py. Change the text there. -->
+<resources>
+    <string name="locale_tag">hi</string>
+    <string name="tagline">आपका फ़ोन। आपके नियम।</string>
+    <string name="opening_footer">TORUS APPS  ·  बिना इंटरनेट</string>
+    <string name="opening_description">%s खुल रहा है</string>
+    <string name="share_label">यह नंबर ब्लॉक करें</string>
+    <string name="back">वापस</string>
+    <string name="next">आगे</string>
+    <string name="done">हो गया</string>
+    <string name="save">सेव करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="close">बंद करें</string>
+    <string name="clear">मिटाएँ</string>
+    <string name="undo">पहले जैसा करें</string>
+    <string name="paste">पेस्ट करें</string>
+    <string name="contacts">संपर्क</string>
+    <string name="more">और</string>
+    <string name="got_it">समझ गए</string>
+    <string name="today">आज</string>
+    <string name="yesterday">कल</string>
+    <string name="day_time">%1$s, %2$s</string>
+    <string name="dot">%1$s · %2$s</string>
+    <string name="block">ब्लॉक करें</string>
+    <string name="always_allow">हमेशा आने दें</string>
+    <string name="withheld">छिपा हुआ नंबर</string>
+    <string name="withheld_sub">कॉल करने वाले ने नंबर छिपाया</string>
+    <string name="tab_home">होम</string>
+    <string name="tab_blocked">नंबर</string>
+    <string name="tab_calls">कॉल</string>
+    <string name="tab_rules">एक्स्ट्रा</string>
+    <string name="tab_settings">सेटिंग</string>
+    <string name="pane_empty">यहाँ देखने के लिए कुछ चुनें</string>
+    <string name="t_mobile">मोबाइल</string>
+    <string name="t_landline">लैंडलाइन</string>
+    <string name="t_phone">फ़ोन नंबर</string>
+    <string name="t_free">मुफ़्त नंबर</string>
+    <string name="t_premium">महँगा नंबर</string>
+    <string name="t_personal">निजी नंबर, अक्सर महँगा</string>
+    <string name="t_shared">सेवा नंबर</string>
+    <string name="t_internet">इंटरनेट फ़ोन</string>
+    <string name="t_company">कंपनी का नंबर</string>
+    <string name="t_short">छोटा नंबर</string>
+    <string name="t_fake">यह नंबर असली नहीं हो सकता</string>
+    <string name="act_cut">काट दें</string>
+    <string name="act_silent">बिना आवाज़</string>
+    <string name="act_cut_b">फ़ोन बजने से पहले कॉल काट दी जाती है। कॉल करने वाले को आम तौर पर आपका वॉइसमेल सुनाई देता है।</string>
+    <string name="act_silent_b">कॉल बिना आवाज़ के आती है, इसलिए आप उसे देख सकते हैं और चाहें तो उठा सकते हैं।</string>
+    <string name="why_ok">हमेशा की तरह बजी</string>
+    <string name="why_own">आपने यह नंबर ब्लॉक किया है</string>
+    <string name="why_range">आपने ऐसे नंबर ब्लॉक किए हैं</string>
+    <string name="why_allowed">आपकी “हमेशा आने दें” सूची में</string>
+    <string name="why_rang">आने दी: आपने इस नंबर पर कॉल की थी</string>
+    <string name="why_waiting">आने दी: आप कॉल का इंतज़ार कर रहे थे</string>
+    <string name="why_repeat">आने दी: 5 मिनट में दो बार आई</string>
+    <string name="why_emergency">आपातकालीन नंबर हमेशा आते हैं</string>
+    <string name="why_off">हमेशा की तरह बजी: ब्लॉक करना बंद था</string>
+    <string name="why_withheld">नंबर छिपाया गया</string>
+    <string name="why_foreign">विदेश से</string>
+    <string name="why_premium">महँगा नंबर</string>
+    <string name="why_fake">असली नंबर नहीं</string>
+    <string name="why_unknown">आपके संपर्कों में नहीं</string>
+    <string name="r_withheld">छिपे हुए नंबर</string>
+    <string name="r_withheld_sub">जो अपना नंबर छिपाते हैं</string>
+    <string name="r_withheld_note">अस्पताल और क्लिनिक अक्सर अपना नंबर छिपाते हैं। “बिना आवाज़” ज़्यादा सुरक्षित विकल्प है।</string>
+    <string name="r_foreign">विदेश से कॉल</string>
+    <string name="r_foreign_sub">आपके देश के बाहर से</string>
+    <string name="r_premium">महँगे नंबर</string>
+    <string name="r_premium_sub">जैसे ब्रिटेन के 09 नंबर</string>
+    <string name="r_fake">नंबर जो असली नहीं हो सकते</string>
+    <string name="r_fake_sub">पहचान छिपाने के लिए बनाए गए</string>
+    <string name="r_unknown">जो मेरे संपर्कों में नहीं हैं</string>
+    <string name="r_unknown_sub">सिर्फ़ सेव किए लोग कॉल कर सकते हैं</string>
+    <string name="unknown_q">जिन्हें सेव नहीं किया, उन सबको रोकें?</string>
+    <string name="unknown_b">इसमें कूरियर, आपके डॉक्टर और पहली बार कॉल करने वाले भी शामिल हैं। “काट दें” न चुनने पर उनकी कॉल बिना आवाज़ आएगी। कॉल का इंतज़ार है? पहले होम पर “कॉल का इंतज़ार है?” दबाएँ।</string>
+    <string name="unknown_yes">चालू करें</string>
+    <string name="rules_b">ये वैकल्पिक हैं और आपके चालू करने तक बंद रहते हैं। आपके चुने नंबर हमेशा पहले आते हैं।</string>
+    <string name="tip_rules">बिना एक्स्ट्रा के शुरू करें</string>
+    <string name="tip_rules_b">ज़्यादातर लोगों के लिए अपनी सूची काफ़ी है। एक्स्ट्रा तभी जोड़ें जब किसी तरह की कॉल बार-बार परेशान करे।</string>
+    <string name="never_miss">ज़रूरी कॉल न छूटे</string>
+    <string name="repeat">दोबारा कॉल करने वालों को आने दें</string>
+    <string name="repeat_b">5 मिनट में दो बार आई कॉल एक्स्ट्रा से निकल जाती है, पर नकली या आपके ब्लॉक किए नंबर से नहीं</string>
+    <string name="rang">जिन नंबरों पर मैंने कॉल की, उन्हें आने दें</string>
+    <string name="rang_b">आपकी कॉल के बाद 30 दिन तक</string>
+    <string name="not_sure">याद नहीं क्या सेट किया है?</string>
+    <string name="test">नंबर जाँचें</string>
+    <string name="test_sub">देखें, इससे कॉल आने पर क्या होगा</string>
+    <string name="test_b">कोई भी नंबर लिखें और देखें कि अभी उससे कॉल आए तो क्या होगा, और क्यों। कुछ भी सेव नहीं होता।</string>
+    <string name="test_cut">कॉल काट दी जाएगी</string>
+    <string name="test_silent">बिना आवाज़ आएगी</string>
+    <string name="test_ring">फ़ोन बजेगा</string>
+    <string name="test_ring_b">आपकी कोई सेटिंग इसे नहीं रोकेगी</string>
+    <string name="test_off">ब्लॉक करना अभी बंद है, इसलिए हर कॉल बजेगी।</string>
+    <string name="countries">जिन देशों से कॉल आ सकती है</string>
+    <string name="countries_none">कोई नहीं चुना</string>
+    <string name="countries_b">जहाँ आपका परिवार, दोस्त या काम है, उन देशों पर निशान लगाएँ। वहाँ की कॉल बजती रहेगी।</string>
+    <string name="countries_find">देश खोजें</string>
+    <string name="add_title">नंबर ब्लॉक करें</string>
+    <string name="add_one">एक नंबर</string>
+    <string name="add_range">शुरुआत से</string>
+    <string name="add_hint">फ़ोन नंबर</string>
+    <string name="add_hint_range">शुरू के अंक</string>
+    <string name="add_tip">लिखें, पेस्ट करें या नीचे से चुनें</string>
+    <string name="add_tip_range">जैसे 0203 812 से शुरू होने वाला हर नंबर ब्लॉक हो जाता है</string>
+    <string name="add_more">बाकी नंबर लिखें</string>
+    <string name="add_short">कुछ और अंक जोड़ें</string>
+    <string name="add_nothing">पेस्ट करने के लिए कोई नंबर नहीं है</string>
+    <string name="add_emergency">आपातकालीन नंबर ब्लॉक नहीं हो सकते</string>
+    <string name="add_covers">%1$s में %2$s नंबर आते हैं</string>
+    <string name="add_wide">%1$s में %2$s नंबर आते हैं। पक्का?</string>
+    <string name="add_already">पहले से ब्लॉक है</string>
+    <string name="add_was_allowed">“हमेशा आने दें” सूची में है। ब्लॉक करने पर वहाँ से हट जाएगा।</string>
+    <string name="add_contact">आपके संपर्कों में %s नाम से सेव है</string>
+    <string name="add_name">नाम</string>
+    <string name="add_name_hint">वैकल्पिक, जैसे “विज्ञापन”</string>
+    <string name="add_recent">हाल के कॉलर</string>
+    <string name="add_found">मिले हुए नंबर</string>
+    <string name="add_found_b">जिन्हें छोड़ना है, उनसे निशान हटाएँ।</string>
+    <string name="add_another">एक और जोड़ें</string>
+    <string name="block_this">यह नंबर ब्लॉक करें</string>
+    <string name="block_these">ये नंबर ब्लॉक करें</string>
+    <string name="allow_this">इस नंबर को हमेशा आने दें</string>
+    <string name="allow_these">इन नंबरों को हमेशा आने दें</string>
+    <string name="allow_title">नंबर को हमेशा आने दें</string>
+    <string name="near_title">मिलते-जुलते नंबरों से कॉल आती है?</string>
+    <string name="near_sub">सिर्फ़ यही नहीं, पूरी श्रृंखला ब्लॉक करें</string>
+    <string name="near_count">%s नंबर</string>
+    <string name="near_less">कम नंबर</string>
+    <string name="near_more">ज़्यादा नंबर</string>
+    <string name="near_block">सभी %s ब्लॉक करें</string>
+    <string name="contacts_q">%s को ब्लॉक करें?</string>
+    <string name="contacts_b">Android आपके संपर्कों की कॉल अपने पास रखता है, इसलिए वे हमेशा बजती हैं। सेव किए व्यक्ति को ब्लॉक करने के लिए ऐप को संपर्क देखने दें। यह सिर्फ़ देखता है कि कौन कॉल कर रहा है, और कुछ भी फ़ोन से बाहर नहीं जाता।</string>
+    <string name="contacts_yes">संपर्क देखने दें</string>
+    <string name="blocked_b">इस फ़ोन पर यह फिर नहीं बजेगा।</string>
+    <string name="blocked_range_b">इनमें से कोई फिर नहीं बजेगा।</string>
+    <string name="blocked_many_b">इस फ़ोन पर ये फिर नहीं बजेंगे।</string>
+    <string name="allowed_b">आप कुछ भी चालू करें, यह हमेशा बजेगा।</string>
+    <string name="not_on">सेव हो गया, पर ब्लॉक करना अभी चालू नहीं है</string>
+    <string name="not_on_b">कुछ भी रोकने से पहले Android को बताना होगा कि यही आपका कॉल ब्लॉकर है।</string>
+    <string name="side_blocked">ब्लॉक</string>
+    <string name="tip_blocked">यह सूची ही ऐप का दिल है</string>
+    <string name="tip_blocked_b">यहाँ का हर नंबर फ़ोन बजने से पहले रोका जाता है। नाम देने, अनब्लॉक करने या बिना आवाज़ करने के लिए उस पर दबाएँ।</string>
+    <string name="blocked_none">अभी कोई नंबर ब्लॉक नहीं है</string>
+    <string name="blocked_none_b">खुद एक जोड़ें, या परेशान करने वाली कॉल के बाद “ब्लॉक करें” दबाएँ।</string>
+    <string name="allowed_none">इस सूची में अभी कोई नहीं</string>
+    <string name="allowed_none_b">अपने डॉक्टर, देखभाल करने वाले या बच्चों के स्कूल को जोड़ें। आप कुछ भी चालू करें, वे हमेशा बजेंगे।</string>
+    <string name="any_of">%s नंबरों में से कोई भी</string>
+    <string name="find">नंबर या नाम खोजें</string>
+    <string name="find_none">कुछ नहीं मिला</string>
+    <string name="number">नंबर</string>
+    <string name="range">ऐसे नंबर</string>
+    <string name="is_blocked">ब्लॉक है</string>
+    <string name="is_allowed">हमेशा आने दें</string>
+    <string name="is_covered">बड़ी श्रृंखला के साथ ब्लॉक है</string>
+    <string name="is_neither">आपकी सूचियों में नहीं</string>
+    <string name="covered_by">इसकी वजह से ब्लॉक</string>
+    <string name="block_number">यह नंबर ब्लॉक करें</string>
+    <string name="unblock">अनब्लॉक करें</string>
+    <string name="stop_allowing">हमेशा आने देना बंद करें</string>
+    <string name="on_ring">जब इससे कॉल आए</string>
+    <string name="saved_q">क्या यह व्यक्ति आपके संपर्कों में है?</string>
+    <string name="saved_b">जब तक आप ऐप को संपर्क देखने नहीं देते, Android सेव किए लोगों की कॉल बजने देता है।</string>
+    <string name="save_contact">संपर्कों में सेव करें</string>
+    <string name="save_contact_sub">फ़ोन का संपर्क ऐप खुलेगा</string>
+    <string name="history">इतिहास</string>
+    <string name="history_none">यहाँ से अभी कोई कॉल नहीं</string>
+    <string name="tip_calls">ब्लॉक करने के लिए बाएँ खिसकाएँ</string>
+    <string name="tip_calls_b">या “ब्लॉक करें” दबाएँ। हर कॉल पर लिखा होता है कि वह क्यों रोकी गई या आने दी गई। आपके संपर्कों की कॉल यहाँ कभी नहीं रखी जातीं।</string>
+    <string name="calls_all">सभी</string>
+    <string name="calls_stopped">रोकी गईं</string>
+    <string name="calls_through">आने दीं</string>
+    <string name="calls_none">अभी कोई कॉल नहीं</string>
+    <string name="calls_none_stopped">अभी कुछ नहीं रोका गया</string>
+    <string name="calls_none_b">जो नंबर आपने सेव नहीं किए, उनकी कॉल अब से यहाँ दिखेंगी।</string>
+    <string name="h_on">आप सुरक्षित हैं</string>
+    <string name="h_on_none">वह पहला नंबर जोड़ें जिसे आप फिर नहीं सुनना चाहते</string>
+    <string name="h_on_both">आपकी सूची और एक्स्ट्रा पहरा दे रहे हैं</string>
+    <string name="h_off">ब्लॉक करना रुका हुआ है</string>
+    <string name="h_off_b">फिर चालू करने तक हर कॉल बजेगी</string>
+    <string name="h_not">ब्लॉक करना अभी चालू नहीं है</string>
+    <string name="h_not_b">एक बार दबाकर इसे अपना कॉल ब्लॉकर बनाएँ</string>
+    <string name="h_turn_on">ब्लॉक करना चालू करें</string>
+    <string name="h_last">क्या यह परेशान करने वाली कॉल थी?</string>
+    <string name="h_stopped">हाल में रोकी गईं</string>
+    <string name="wait_title">कॉल का इंतज़ार है?</string>
+    <string name="wait_sub">कुछ देर अनजान कॉल आने दें</string>
+    <string name="wait_on">कॉल आने दी जा रही हैं</string>
+    <string name="wait_until">%s तक। आपके ब्लॉक किए नंबर ब्लॉक रहेंगे।</string>
+    <string name="wait_stop">रोकें</string>
+    <string name="wait_hour">1 घंटा</string>
+    <string name="wait_day">आज दिन भर</string>
+    <string name="no_calls">यह डिवाइस कॉल ब्लॉक नहीं कर सकता</string>
+    <string name="no_calls_b">इसके लिए ऐसा फ़ोन चाहिए जिससे कॉल हो सके</string>
+    <string name="after_title">वह कौन था?</string>
+    <string name="after_more">और</string>
+    <string name="after_blocked">ब्लॉक हो गया</string>
+    <string name="after_allowed">हमेशा आने दें</string>
+    <string name="set_guard">ब्लॉक करना</string>
+    <string name="set_protect">ब्लॉक करना</string>
+    <string name="set_protect_on">चालू</string>
+    <string name="set_protect_off">रुका है, इसलिए हर कॉल बजेगी</string>
+    <string name="set_contacts">सेव किए लोगों को ब्लॉक करना</string>
+    <string name="set_contacts_on">अनुमति है। फ़ोन की सेटिंग में बदलने के लिए दबाएँ।</string>
+    <string name="set_contacts_off">संपर्क हमेशा बजते हैं। उन्हें ब्लॉक कर पाने के लिए दबाएँ।</string>
+    <string name="set_after">कॉल के बाद</string>
+    <string name="set_after_q">जब अनजान नंबर की कॉल खत्म हो</string>
+    <string name="after_card">कार्ड दिखाएँ</string>
+    <string name="after_note">शांत सूचना</string>
+    <string name="after_off">कुछ नहीं</string>
+    <string name="after_card_b">एक कार्ड आता है, जिससे आप एक बार दबाकर कॉलर को ब्लॉक कर सकें।</string>
+    <string name="after_note_b">“ब्लॉक करें” बटन वाली बिना आवाज़ की सूचना।</string>
+    <string name="after_off_b">आप “कॉल” पेज से फिर भी ब्लॉक कर सकते हैं।</string>
+    <string name="set_notes">सूचनाएँ</string>
+    <string name="set_tell">कॉल रोके जाने पर बताएँ</string>
+    <string name="set_tell_b">बिना आवाज़, और लॉक स्क्रीन पर नंबर छिपा रहता है</string>
+    <string name="notes_off">सूचनाएँ बंद हैं</string>
+    <string name="notes_off_b">अनुमति देने के लिए दबाएँ</string>
+    <string name="set_history">इतिहास</string>
+    <string name="set_keep">कॉल कब तक रखें</string>
+    <string name="set_keep_b">पुरानी कॉल हमेशा के लिए मिटा दी जाती हैं। आपकी सूची नहीं बदलती।</string>
+    <string name="keep_0">न रखें</string>
+    <string name="keep_30">30 दिन</string>
+    <string name="keep_90">90 दिन</string>
+    <string name="keep_365">1 साल</string>
+    <string name="set_look">रूप</string>
+    <string name="theme_system">फ़ोन जैसा</string>
+    <string name="theme_light">हल्का</string>
+    <string name="theme_dark">गहरा</string>
+    <string name="theme_black">काला</string>
+    <string name="set_lang">भाषा</string>
+    <string name="set_opening">शुरुआती ऐनिमेशन</string>
+    <string name="set_more">और</string>
+    <string name="callguard_sub">ठगी वाली कॉल सबूत के लिए रिकॉर्ड करें</string>
+    <string name="update">अपडेट देखें</string>
+    <string name="update_sub">torusapps.com पर इस ऐप का पेज खुलेगा</string>
+    <string name="source">सोर्स कोड</string>
+    <string name="more_apps">और ऐप</string>
+    <string name="privacy">आपकी निजता</string>
+    <string name="privacy_sub">क्या और कहाँ रखा जाता है</string>
+    <string name="about">%s के बारे में</string>
+    <string name="version">वर्शन %s</string>
+    <string name="about_dev">Jonathan Jackson ने बनाया</string>
+    <string name="about_b">एक निजी कॉल ब्लॉकर जो आपकी सूची को सबसे पहले रखता है। कोई विज्ञापन, खाता या इंटरनेट अनुमति नहीं।</string>
+    <string name="limits">जानने लायक बातें</string>
+    <string name="limits_b">यह सामान्य फ़ोन कॉल पर काम करता है, WhatsApp जैसे ऐप की कॉल पर नहीं। फ़ोन दोबारा चालू होने पर, पहली बार अनलॉक करने के बाद ब्लॉक करना शुरू होता है। एक समय में एक ही ऐप फ़ोन का कॉल ब्लॉकर हो सकता है।</string>
+    <string name="licences">लाइसेंस</string>
+    <string name="licences_b">यह ऐप GPL-3.0 के तहत मुक्त सॉफ़्टवेयर है। नंबरों की जानकारी Google के libphonenumber से आती है। Android के हिस्से Android Open Source Project से हैं। दोनों Apache License 2.0 के तहत हैं। ब्रिटेन के जारी नंबरों की सूची Ofcom के नंबरिंग डेटा से है, %1$s। © Ofcom. Manrope फ़ॉन्ट SIL Open Font License 1.1 के तहत है।</string>
+    <string name="erase">सब कुछ मिटाएँ</string>
+    <string name="erase_sub">आपकी सूचियाँ, इतिहास और सेटिंग</string>
+    <string name="erase_b">इससे आपकी सूचियाँ, इतिहास और सेटिंग इस फ़ोन से मिट जाएँगी। इसे वापस नहीं लाया जा सकता।</string>
+    <string name="erase_yes">मिटाएँ</string>
+    <string name="bad">आपकी सूची पढ़ी नहीं जा सकती</string>
+    <string name="bad_b">इसके लिए फ़ोन ने जो सुरक्षित चाबी बनाई थी, वह अब नहीं है। फ़ोन रीसेट या मरम्मत होने पर ऐसा हो सकता है। कॉल हमेशा की तरह बजेंगी। आप खाली सूची से फिर शुरू कर सकते हैं।</string>
+    <string name="bad_reset">फिर से शुरू करें</string>
+    <string name="full">यह सेव नहीं हुआ</string>
+    <string name="full_b">शायद फ़ोन में जगह नहीं बची। थोड़ी जगह खाली करें, फिर बदलाव दोबारा करें।</string>
+    <string name="pr_b">आपको कौन कॉल करता है, यह आपका निजी मामला है। इसकी सुरक्षा ऐसे होती है।</string>
+    <string name="pr_1">यह ऑनलाइन नहीं जा सकता</string>
+    <string name="pr_1b">ऐप के पास इंटरनेट की अनुमति नहीं है, इसलिए Android खुद इसे कुछ भी भेजने से रोकता है</string>
+    <string name="pr_2">आपकी सूचियाँ एन्क्रिप्टेड हैं</string>
+    <string name="pr_2b">चाबी फ़ोन के सुरक्षित हार्डवेयर में रहती है और वहाँ से कभी नहीं निकलती</string>
+    <string name="pr_3">संपर्क निजी रहते हैं</string>
+    <string name="pr_3b">सेव किए लोगों की कॉल कभी दर्ज नहीं होतीं, और ऐप आपकी अनुमति से ही संपर्क देखता है</string>
+    <string name="pr_4">इतिहास आपका है</string>
+    <string name="pr_4b">यह आपके चुने समय के बाद खुद मिट जाता है, या चाहें तो तुरंत</string>
+    <string name="pr_5">कोई ट्रैकिंग नहीं</string>
+    <string name="pr_5b">न विज्ञापन, न खाते, न ही आपके काम की कोई गिनती</string>
+    <string name="ch_stopped">रोकी गई कॉल</string>
+    <string name="ch_recent">कॉल जिन्हें आप ब्लॉक कर सकते हैं</string>
+    <string name="n_stopped">%s को रोका गया</string>
+    <string name="n_silenced">बिना आवाज़ आई: %s</string>
+    <string name="n_hidden">एक कॉल रोकी गई</string>
+    <string name="n_call">%s से कॉल</string>
+    <string name="n_call_sub">परेशान किया? “ब्लॉक करें” दबाएँ, यह फिर नहीं बजेगा।</string>
+    <string name="n_call_hidden">अनजान नंबर से कॉल</string>
+    <string name="n_blocked">%s ब्लॉक है</string>
+    <string name="n_allowed">%s हमेशा बजेगा</string>
+    <string name="step_of">चरण %1$d / %2$d</string>
+    <string name="g_skip">छोड़ें</string>
+    <string name="g_start">सेट करें</string>
+    <string name="g_welcome">सुकून, आपके तरीके से</string>
+    <string name="g_welcome_b">आप तय करते हैं कि कौन कॉल नहीं कर सकता। ऐसी कॉल फ़ोन की आवाज़ आने से पहले रोक दी जाती हैं।</string>
+    <string name="g_add">कुछ सेकंड में नंबर ब्लॉक करें</string>
+    <string name="g_add_b">लिखें, पेस्ट करें या हाल का कॉलर चुनें। एक जैसी शुरुआत वाले सभी नंबर भी ब्लॉक कर सकते हैं।</string>
+    <string name="g_add_done">हमेशा के लिए ब्लॉक</string>
+    <string name="g_after">अभी परेशान करने वाली कॉल आई?</string>
+    <string name="g_after_b">अनजान नंबर की कॉल खत्म होने पर एक कार्ड आता है। एक बार दबाएँ और वह फिर नहीं बजेगा।</string>
+    <string name="g_after_ended">कॉल खत्म</string>
+    <string name="g_after_place">मैनचेस्टर · लैंडलाइन</string>
+    <string name="g_after_done">यह फिर नहीं बजेगा</string>
+    <string name="g_extra">चाहें तो और आगे बढ़ें</string>
+    <string name="g_extra_b">छिपे, विदेशी, महँगे या नकली नंबर रोकें। ये एक्स्ट्रा हैं, इसलिए आपके कहने तक सब बंद रहते हैं।</string>
+    <string name="g_safe">ज़रूरी कॉल आती रहती हैं</string>
+    <string name="g_safe_1">डॉक्टर का क्लिनिक</string>
+    <string name="g_safe_2">स्कूल का दफ़्तर</string>
+    <string name="g_safe_b">किसी को भी “हमेशा आने दें” में जोड़ें। कॉल का इंतज़ार है? एक बार दबाने से कुछ देर अनजान कॉल आ सकेंगी।</string>
+    <string name="g_private">आपके फ़ोन से कुछ बाहर नहीं जाता</string>
+    <string name="g_private_b">न खाता, न इंटरनेट की अनुमति। आपकी सूचियाँ एन्क्रिप्टेड हैं और आपके पास रहती हैं।</string>
+    <string name="su_role">ब्लॉक करना चालू करें</string>
+    <string name="su_role_b">Android कॉलर आईडी और स्पैम ऐप के बारे में पूछेगा। %s चुनें, फिर “डिफ़ॉल्ट के रूप में सेट करें” दबाएँ।</string>
+    <string name="su_role_1">आपका सामान्य फ़ोन ऐप वैसा ही रहेगा</string>
+    <string name="su_role_2">आपके संपर्क पहले की तरह बजेंगे</string>
+    <string name="su_role_3">आप कभी भी मन बदल सकते हैं</string>
+    <string name="su_role_yes">ब्लॉक करना चालू करें</string>
+    <string name="su_later">यह बाद में करूँगा</string>
+    <string name="su_note">काम होने पर एक शांत सूचना</string>
+    <string name="su_note_b">देखें कि कॉल कब रोकी गई, ताकि कोई जानने वाला हो तो आप उसे ठीक कर सकें।</string>
+    <string name="su_note_1">कभी आवाज़ नहीं करती</string>
+    <string name="su_note_2">लॉक स्क्रीन पर कभी नंबर नहीं दिखाती</string>
+    <string name="su_note_yes">सूचनाओं की अनुमति दें</string>
+    <string name="su_note_no">नहीं, धन्यवाद</string>
+    <string name="ready">आप सुरक्षित हैं</string>
+    <string name="ready_b">कोई नंबर याद आ रहा है? अभी जोड़ें, वह फिर परेशान नहीं करेगा।</string>
+    <string name="ready_not">बस हो ही गया</string>
+    <string name="ready_not_b">आप अभी सूची शुरू कर सकते हैं। होम से ब्लॉक करना चालू करते ही कॉल रुकने लगेंगी।</string>
+    <string name="ready_add">मेरा पहला नंबर ब्लॉक करें</string>
+    <string name="ready_home">होम पर जाएँ</string>
+    <string name="help">मदद</string>
+    <string name="help_sub">गाइड और आम सवालों के जवाब</string>
+    <string name="help_guide">गाइड दिखाएँ</string>
+    <string name="help_guide_sub">वे तस्वीरें जो पहली बार ऐप खोलने पर दिखी थीं</string>
+    <string name="help_how">मैं कैसे…</string>
+    <string name="blocked_paused">यह आपकी सूची में है। ब्लॉक करना चालू होते ही रोका जाएगा।</string>
+    <string name="still_rings">यह आपकी सूची में है, पर जब तक आप ऐप को संपर्क देखने नहीं देते, Android सेव किए लोगों की कॉल बजने देता है।</string>
+    <string name="set_keep_0b">दोबारा कॉल पहचानने के लिए सिर्फ़ पिछले 5 मिनट रखे जाते हैं।</string>
+    <string name="why_unissued">Ofcom ने यह नंबर जारी नहीं किया</string>
+    <string name="t_unissued">Ofcom ने यह नंबर किसी को नहीं दिया, इसलिए यह शायद नकली है</string>
+    <string name="r_fake_note">ब्रिटेन के नंबर Ofcom की %s की सूची से मिलाए जाते हैं</string>
+    <string name="r_fake_old">वह सूची छह महीने से पुरानी है, इसलिए ऐप अपडेट करने तक मिलने वाले नंबर बिना आवाज़ बजेंगे।</string>
+    <string name="hours">कब काम करे</string>
+    <string name="hours_all">हर समय</string>
+    <string name="hours_some">तय समय पर</string>
+    <string name="hours_span">%1$s से %2$s</string>
+    <string name="hours_b">इस समय के बाहर ऐसी कॉल हमेशा की तरह बजती हैं।</string>
+    <string name="hours_b_all">यह दिन-रात काम करता है।</string>
+    <string name="hours_night">%1$s से अगली सुबह %2$s</string>
+    <string name="from">से</string>
+    <string name="to">तक</string>
+    <string name="hours_dial">%1$s से %2$s तक काम करता है</string>
+    <string name="ok">ठीक है</string>
+    <string name="pat_title">एक पैटर्न दिखा</string>
+    <string name="pat_yes">सभी %s ब्लॉक करें</string>
+    <string name="pat_no">नहीं, धन्यवाद</string>
+    <string name="set_lock">ऐप लॉक</string>
+    <string name="lk_on">ऐप लॉक करें</string>
+    <string name="lk_on_sub">खोलने के लिए फ़िंगरप्रिंट या फ़ोन का पिन माँगें</string>
+    <string name="lk_when">ऐप छोड़ने के बाद लॉक करें</string>
+    <string name="lk_now">तुरंत</string>
+    <string name="lk_none">आपके फ़ोन में स्क्रीन लॉक नहीं है। पहले फ़ोन की सेटिंग में एक लगाएँ।</string>
+    <string name="lk_note">ऐप लॉक होने पर भी कॉल रोकी जाती हैं। यह हाल के ऐप में भी नहीं दिखता।</string>
+    <string name="lk_prompt">%s अनलॉक करें</string>
+    <string name="lk_prompt_sub">फ़िंगरप्रिंट या फ़ोन का पिन इस्तेमाल करें</string>
+    <string name="lk_title">%s लॉक है</string>
+    <string name="lk_title_b">आपकी कॉल पर अब भी नज़र है</string>
+    <string name="lk_open">अनलॉक करें</string>
+    <string name="set_files">बैकअप और सूचियाँ</string>
+    <string name="set_files_sub">नए फ़ोन पर जाएँ या नंबरों की सूची लाएँ</string>
+    <string name="fl_all">सब कुछ</string>
+    <string name="fl_make">बैकअप बनाएँ</string>
+    <string name="fl_make_sub">पासवर्ड से लॉक एक फ़ाइल</string>
+    <string name="fl_list">सिर्फ़ नंबर</string>
+    <string name="fl_out">मेरे नंबर सूची के रूप में सेव करें</string>
+    <string name="fl_out_sub">स्प्रेडशीट के लिए। जो भी खोलेगा, पढ़ सकेगा।</string>
+    <string name="fl_in">सूची लाएँ</string>
+    <string name="fl_in_sub">दूसरे ब्लॉकर, स्प्रेडशीट या टेक्स्ट फ़ाइल से</string>
+    <string name="fl_saved">सेव हो गया</string>
+    <string name="fl_failed">वहाँ सेव नहीं हो सका। कोई और जगह आज़माएँ।</string>
+    <string name="fl_empty">अभी सेव करने के लिए कोई नंबर नहीं है</string>
+    <string name="bk_body">अपनी सूचियाँ, एक्स्ट्रा, इतिहास और सेटिंग एक लॉक फ़ाइल में सेव करें, नए फ़ोन के लिए या यह खो जाए तो।</string>
+    <string name="bk_go">सेव करने की जगह चुनें</string>
+    <string name="bk_saved">बैकअप सेव हो गया</string>
+    <string name="bk_warn">पासवर्ड संभालकर रखें</string>
+    <string name="bk_warn_sub">इसके बिना फ़ाइल कोई नहीं खोल सकता, हम भी नहीं</string>
+    <string name="bk_restore">बैकअप वापस लाएँ</string>
+    <string name="bk_restore_sub">फ़ाइल से सब कुछ वापस लाएँ</string>
+    <string name="bk_restore_body">अपनी बैकअप फ़ाइल चुनें, फिर उसका पासवर्ड लिखें।</string>
+    <string name="bk_replaces">इससे ऐप में अभी मौजूद सब कुछ बदल जाएगा। रखना चाहते हैं तो पहले बैकअप बनाएँ।</string>
+    <string name="bk_choose">फ़ाइल चुनें</string>
+    <string name="bk_replace">बदलें और वापस लाएँ</string>
+    <string name="bk_got">फ़ाइल चुनी गई</string>
+    <string name="bk_got_sub">अब इसका पासवर्ड लिखें</string>
+    <string name="bk_password">बैकअप पासवर्ड</string>
+    <string name="bk_wrong">इस पासवर्ड से यह बैकअप नहीं खुलता।</string>
+    <string name="bk_not">यह इस ऐप का बैकअप नहीं है, या खराब है। दूसरी फ़ाइल चुनें।</string>
+    <string name="bk_unread">वह फ़ाइल पढ़ी नहीं जा सकी। दूसरी आज़माएँ।</string>
+    <string name="pw_new">नया पासवर्ड</string>
+    <string name="pw_hint">कम से कम 8 अक्षर</string>
+    <string name="pw_again">फिर से लिखें</string>
+    <string name="pw_differ">दोनों पासवर्ड एक जैसे नहीं हैं</string>
+    <string name="pw_show">पासवर्ड दिखाएँ</string>
+    <string name="pw_hide">पासवर्ड छिपाएँ</string>
+    <string name="pw_0">बहुत आसान है। कुछ लंबा आज़माएँ।</string>
+    <string name="pw_1">और मज़बूत हो सकता है। एक शब्द और जोड़ें।</string>
+    <string name="pw_2">अच्छा</string>
+    <string name="pw_3">बहुत मज़बूत</string>
+    <string name="pw_memory">फ़ोन की मेमोरी कम पड़ गई। दूसरे ऐप बंद करके फिर कोशिश करें।</string>
+    <string name="im_title">सूची लाएँ</string>
+    <string name="im_b">फ़ाइल चुनें और ऐप उसमें से फ़ोन नंबर निकाल लेगा। कुछ भी ब्लॉक होने से पहले आप सब देख पाएँगे।</string>
+    <string name="im_none">उस फ़ाइल में कोई फ़ोन नंबर नहीं मिला।</string>
+    <string name="im_more">सिर्फ़ पहले %s दिखाए गए हैं। बाकी दूसरी फ़ाइल से लाएँ।</string>
+    <string name="im_new">जो नहीं चाहिए, उनसे निशान हटाएँ।</string>
+    <string name="im_have">पहले से आपकी सूचियों में</string>
+    <string name="set_quick">शॉर्टकट</string>
+    <string name="qk_widget">होम स्क्रीन विजेट</string>
+    <string name="qk_widget_sub">दिखाता है कि आप सुरक्षित हैं और कितनी कॉल रोकी गईं</string>
+    <string name="qk_widget_no">होम स्क्रीन दबाकर रखें, फिर विजेट चुनें</string>
+    <string name="qk_tile">क्विक सेटिंग टाइल</string>
+    <string name="qk_tile_sub">स्क्रीन के ऊपर वाले पैनल से ब्लॉक करना रोकें</string>
+    <string name="qk_tile_no">दो बार नीचे खिसकाएँ, पेंसिल दबाएँ, फिर “कॉल ब्लॉक करना” ऊपर खींचें</string>
+    <string name="tile">कॉल ब्लॉक करना</string>
+    <string name="tile_off">रुका है</string>
+    <string name="tile_not">सेट करने के लिए दबाएँ</string>
+    <string name="w_on">सुरक्षित</string>
+    <string name="w_none">चालू नहीं</string>
+    <string name="w_off">हर कॉल बजेगी</string>
+    <string name="w_not">चालू करने के लिए दबाएँ</string>
+    <string name="w_pause_short">रोकें</string>
+    <string name="w_play_short">चालू करें</string>
+    <string name="w_pause">ब्लॉक करना रोकें</string>
+    <string name="w_play">ब्लॉक करना फिर चालू करें</string>
+    <string name="w_preview">इस हफ़्ते 12 कॉल रोकी गईं</string>
+    <string name="w_about">देखें कि आप सुरक्षित हैं, नंबर ब्लॉक करें या ब्लॉक करना रोकें</string>
+    <string name="simple">आसान मोड</string>
+    <string name="simple_sub">बड़े अक्षर और बटन, सिर्फ़ ज़रूरी चीज़ें</string>
+    <string name="simple_calls">हाल की कॉल</string>
+    <string name="simple_numbers">मेरे ब्लॉक किए नंबर</string>
+    <string name="simple_more">मदद और सेटिंग</string>
+    <string name="simple_leave">पूरे ऐप पर लौटें</string>
+    <string name="simple_leave_sub">सभी सेटिंग फिर दिखाता है</string>
+    <string name="simple_yes">हाँ, ब्लॉक करें</string>
+    <string name="simple_unblock_q">यह नंबर अनब्लॉक करें?</string>
+    <string name="simple_unblock_b">यह फिर से आपको कॉल कर सकेगा।</string>
+    <string name="simple_extras">अतिरिक्त सुरक्षा चालू है</string>
+    <string name="simple_extras_b">इसे पूरे ऐप में सेट किया गया था</string>
+    <string name="ready_simple">बड़े अक्षर और बटन पसंद हैं?</string>
+    <string name="ready_simple_sub">आसान मोड पर जाएँ</string>
+    <string name="ready_move">दूसरे फ़ोन से आ रहे हैं?</string>
+    <string name="ready_move_sub">बैकअप वापस लाएँ</string>
+    <plurals name="numbers_blocked">
+        <item quantity="one">नंबर ब्लॉक है</item>
+        <item quantity="other">नंबर ब्लॉक हैं</item>
+    </plurals>
+    <plurals name="extras_on">
+        <item quantity="one">एक्स्ट्रा चालू है</item>
+        <item quantity="other">एक्स्ट्रा चालू हैं</item>
+    </plurals>
+    <plurals name="times">
+        <item quantity="one">%s कॉल</item>
+        <item quantity="other">%s कॉल</item>
+    </plurals>
+    <plurals name="stopped_week">
+        <item quantity="one">इस हफ़्ते %s कॉल रोकी गई</item>
+        <item quantity="other">इस हफ़्ते %s कॉल रोकी गईं</item>
+    </plurals>
+    <plurals name="stopped_week_short">
+        <item quantity="one">इस हफ़्ते रोकी गई</item>
+        <item quantity="other">इस हफ़्ते रोकी गईं</item>
+    </plurals>
+    <plurals name="h_on_numbers">
+        <item quantity="one">%s नंबर आपको कॉल नहीं कर सकता</item>
+        <item quantity="other">%s नंबर आपको कॉल नहीं कर सकते</item>
+    </plurals>
+    <plurals name="block_n">
+        <item quantity="one">%s नंबर ब्लॉक करें</item>
+        <item quantity="other">%s नंबर ब्लॉक करें</item>
+    </plurals>
+    <plurals name="allow_n">
+        <item quantity="one">%s नंबर को हमेशा आने दें</item>
+        <item quantity="other">%s नंबरों को हमेशा आने दें</item>
+    </plurals>
+    <plurals name="blocked_n">
+        <item quantity="one">%s नंबर ब्लॉक हुआ</item>
+        <item quantity="other">%s नंबर ब्लॉक हुए</item>
+    </plurals>
+    <plurals name="allowed_n">
+        <item quantity="one">%s नंबर हमेशा आएगा</item>
+        <item quantity="other">%s नंबर हमेशा आएँगे</item>
+    </plurals>
+    <plurals name="block_span">
+        <item quantity="one">%s नंबर ब्लॉक करें</item>
+        <item quantity="other">%s नंबर ब्लॉक करें</item>
+    </plurals>
+    <plurals name="pat_b">
+        <item quantity="one">आपका ब्लॉक किया %1$s नंबर %2$s से शुरू होता है</item>
+        <item quantity="other">आपके ब्लॉक किए %1$s नंबर %2$s से शुरू होते हैं</item>
+    </plurals>
+    <plurals name="lk_mins">
+        <item quantity="one">%s मिनट</item>
+        <item quantity="other">%s मिनट</item>
+    </plurals>
+    <plurals name="im_found">
+        <item quantity="one">%s नंबर मिला</item>
+        <item quantity="other">%s नंबर मिले</item>
+    </plurals>
+    <plurals name="im_skipped">
+        <item quantity="one">%s लाइन छोड़ी गई क्योंकि वह पूरा फ़ोन नंबर नहीं है।</item>
+        <item quantity="other">%s लाइनें छोड़ी गईं क्योंकि वे पूरे फ़ोन नंबर नहीं हैं।</item>
+    </plurals>
+    <plurals name="im_go">
+        <item quantity="one">%s नंबर जोड़ें</item>
+        <item quantity="other">%s नंबर जोड़ें</item>
+    </plurals>
+    <plurals name="im_done">
+        <item quantity="one">%s नंबर जोड़ा गया</item>
+        <item quantity="other">%s नंबर जोड़े गए</item>
+    </plurals>
+    <string-array name="help_q">
+        <item>अभी कॉल करने वाले को ब्लॉक करूँ?</item>
+        <item>नंबरों की पूरी श्रृंखला ब्लॉक करूँ?</item>
+        <item>अपने संपर्कों में से किसी को ब्लॉक करूँ?</item>
+        <item>पक्का करूँ कि किसी की कॉल हमेशा आए?</item>
+        <item>अनजान कॉलर को कुछ देर आने दूँ?</item>
+        <item>जानूँ कि कॉल क्यों रोकी गई?</item>
+        <item>नंबर अनब्लॉक करूँ?</item>
+        <item>जिन्हें नहीं जानता, उन सबको रोकूँ?</item>
+        <item>WhatsApp की कॉल रोकूँ?</item>
+        <item>ब्लॉक करना कुछ देर रोकूँ?</item>
+        <item>किसी तरह की कॉल सिर्फ़ रात में रोकूँ?</item>
+        <item>सब कुछ नए फ़ोन पर ले जाऊँ?</item>
+        <item>दूसरे कॉल ब्लॉकर से नंबर लाऊँ?</item>
+        <item>किसी के लिए ऐप आसान बनाऊँ?</item>
+        <item>दूसरों को ऐप से दूर रखूँ?</item>
+    </string-array>
+    <string-array name="help_a">
+        <item>कॉल के बाद आने वाले कार्ड पर “ब्लॉक करें” दबाएँ। अगर उसे बंद कर दिया है, तो “कॉल” खोलें और उस कॉल को बाएँ खिसकाएँ।</item>
+        <item>“नंबर ब्लॉक करें”, फिर “शुरुआत से” दबाएँ और शुरू के अंक लिखें। या उनमें से एक लिखें और “मिलते-जुलते नंबरों से कॉल आती है?” दबाएँ।</item>
+        <item>“नंबर ब्लॉक करें”, फिर “संपर्क” दबाएँ और व्यक्ति चुनें। Android पूछेगा कि क्या ऐप आपके संपर्क देख सकता है। इसके बिना सेव किए लोगों की कॉल हमेशा बजती है।</item>
+        <item>“नंबर” खोलें, “हमेशा आने दें” चुनें और उन्हें जोड़ें। कोई एक्स्ट्रा उन्हें नहीं रोक सकता।</item>
+        <item>होम पर “कॉल का इंतज़ार है?” दबाएँ और समय चुनें। आपके ब्लॉक किए नंबर ब्लॉक रहेंगे।</item>
+        <item>“कॉल” खोलें। हर कॉल पर उसकी वजह लिखी है। कॉल आने से पहले नंबर जाँचने के लिए “एक्स्ट्रा” में सबसे नीचे “नंबर जाँचें” इस्तेमाल करें।</item>
+        <item>“नंबर” खोलें, उस पर दबाएँ, फिर “अनब्लॉक करें” दबाएँ।</item>
+        <item>“एक्स्ट्रा” खोलें और “जो मेरे संपर्कों में नहीं हैं” चालू करें। “काट दें” न चुनने पर उनकी कॉल बिना आवाज़ आएगी।</item>
+        <item>उस व्यक्ति को WhatsApp में ही ब्लॉक करें। उसकी कॉल फ़ोन के अपने सिस्टम से नहीं गुज़रतीं, इसलिए यह ऐप उन्हें नहीं देख पाता।</item>
+        <item>“सेटिंग” खोलें और “ब्लॉक करना” बंद करें। फिर चालू करने तक आपकी सूचियाँ सुरक्षित रहेंगी।</item>
+        <item>“एक्स्ट्रा” खोलें, उस तरह की कॉल चालू करें, फिर “कब काम करे” दबाएँ और समय चुनें।</item>
+        <item>“सेटिंग”, फिर “बैकअप और सूचियाँ” खोलें और “बैकअप बनाएँ” दबाएँ। नए फ़ोन पर गाइड खत्म होने के बाद “बैकअप वापस लाएँ” चुनें।</item>
+        <item>दूसरे ऐप से सूची सेव करें, फिर “सेटिंग”, “बैकअप और सूचियाँ” खोलें और “सूची लाएँ” दबाएँ। कुछ भी ब्लॉक होने से पहले आप नंबर देख पाएँगे।</item>
+        <item>“सेटिंग” खोलें और “आसान मोड” चालू करें। इसमें अक्षर और बटन बड़े हैं और सेटिंग छिपी रहती हैं।</item>
+        <item>“सेटिंग” खोलें और “ऐप लॉक करें” चालू करें। यह आपके फ़ोन का फ़िंगरप्रिंट या पिन इस्तेमाल करता है।</item>
+    </string-array>
+    <string-array name="help_simple_q">
+        <item>अभी कॉल करने वाले को ब्लॉक करूँ?</item>
+        <item>नंबर अनब्लॉक करूँ?</item>
+        <item>ब्लॉक करना कुछ देर रोकूँ?</item>
+        <item>WhatsApp की कॉल रोकूँ?</item>
+        <item>बाकी सेटिंग ढूँढूँ?</item>
+    </string-array>
+    <string-array name="help_simple_a">
+        <item>कॉल के बाद आने वाले कार्ड पर “ब्लॉक करें” दबाएँ। अगर उसे बंद कर दिया है, तो “हाल की कॉल” खोलें और नंबर के नीचे “ब्लॉक करें” दबाएँ।</item>
+        <item>“मेरे ब्लॉक किए नंबर” खोलें, फिर उसके नीचे “अनब्लॉक करें” दबाएँ।</item>
+        <item>“मदद और सेटिंग” खोलें और “ब्लॉक करना” बंद करें। फिर चालू करने तक आपके नंबर सुरक्षित रहेंगे।</item>
+        <item>उस व्यक्ति को WhatsApp में ही ब्लॉक करें। उसकी कॉल फ़ोन के अपने सिस्टम से नहीं गुज़रतीं, इसलिए यह ऐप उन्हें नहीं देख पाता।</item>
+        <item>“मदद और सेटिंग” खोलें, फिर “पूरे ऐप पर लौटें” दबाएँ। आसान मोड पर सेटिंग से वापस आ सकते हैं।</item>
+    </string-array>
+</resources>

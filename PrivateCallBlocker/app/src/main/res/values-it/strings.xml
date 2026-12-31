@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- Made from tools/lang/it.txt by tools/lang/build.py. Change the text there. -->
+<resources>
+    <string name="locale_tag">it</string>
+    <string name="tagline">Il tuo telefono. Le tue regole.</string>
+    <string name="opening_footer">TORUS APPS  ·  SENZA INTERNET</string>
+    <string name="opening_description">%s si sta aprendo</string>
+    <string name="share_label">Blocca questo numero</string>
+    <string name="back">Indietro</string>
+    <string name="next">Avanti</string>
+    <string name="done">Fine</string>
+    <string name="save">Salva</string>
+    <string name="cancel">Annulla</string>
+    <string name="close">Chiudi</string>
+    <string name="clear">Cancella</string>
+    <string name="undo">Annulla</string>
+    <string name="paste">Incolla</string>
+    <string name="contacts">Contatti</string>
+    <string name="more">Altro</string>
+    <string name="got_it">Ho capito</string>
+    <string name="today">Oggi</string>
+    <string name="yesterday">Ieri</string>
+    <string name="day_time">%1$s, %2$s</string>
+    <string name="dot">%1$s · %2$s</string>
+    <string name="block">Blocca</string>
+    <string name="always_allow">Consenti sempre</string>
+    <string name="withheld">Numero nascosto</string>
+    <string name="withheld_sub">Chi ha chiamato ha nascosto il numero</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_blocked">Numeri</string>
+    <string name="tab_calls">Chiamate</string>
+    <string name="tab_rules">Extra</string>
+    <string name="tab_settings">Opzioni</string>
+    <string name="pane_empty">Scegli qualcosa per vederlo qui</string>
+    <string name="t_mobile">Cellulare</string>
+    <string name="t_landline">Fisso</string>
+    <string name="t_phone">Numero di telefono</string>
+    <string name="t_free">Numero verde</string>
+    <string name="t_premium">Numero a pagamento</string>
+    <string name="t_personal">Numero personale, spesso caro</string>
+    <string name="t_shared">Numero di servizio</string>
+    <string name="t_internet">Telefono via internet</string>
+    <string name="t_company">Numero aziendale</string>
+    <string name="t_short">Numero breve</string>
+    <string name="t_fake">Questo numero non può essere vero</string>
+    <string name="act_cut">Rifiuta</string>
+    <string name="act_silent">In silenzio</string>
+    <string name="act_cut_b">La chiamata viene chiusa prima che il telefono squilli. Di solito chi chiama sente la segreteria.</string>
+    <string name="act_silent_b">La chiamata arriva senza suono, così puoi vederla e rispondere se vuoi.</string>
+    <string name="why_ok">Ha squillato normalmente</string>
+    <string name="why_own">Hai bloccato questo numero</string>
+    <string name="why_range">Hai bloccato numeri come questo</string>
+    <string name="why_allowed">Nella tua lista «Consenti sempre»</string>
+    <string name="why_rang">Passata: avevi chiamato questo numero</string>
+    <string name="why_waiting">Passata: aspettavi una chiamata</string>
+    <string name="why_repeat">Passata: due chiamate in 5 minuti</string>
+    <string name="why_emergency">I numeri di emergenza passano sempre</string>
+    <string name="why_off">Ha squillato normalmente: blocco spento</string>
+    <string name="why_withheld">Numero nascosto</string>
+    <string name="why_foreign">Dall’estero</string>
+    <string name="why_premium">Numero a pagamento</string>
+    <string name="why_fake">Non è un numero vero</string>
+    <string name="why_unknown">Non è nei tuoi contatti</string>
+    <string name="r_withheld">Numeri nascosti</string>
+    <string name="r_withheld_sub">Chi nasconde il proprio numero</string>
+    <string name="r_withheld_note">Ospedali e studi medici nascondono spesso il numero. «In silenzio» è la scelta più sicura.</string>
+    <string name="r_foreign">Chiamate dall’estero</string>
+    <string name="r_foreign_sub">Da fuori del tuo Paese</string>
+    <string name="r_premium">Numeri a pagamento</string>
+    <string name="r_premium_sub">Cari, come gli 09 nel Regno Unito</string>
+    <string name="r_fake">Numeri che non possono essere veri</string>
+    <string name="r_fake_sub">Inventati per nascondere chi chiama</string>
+    <string name="r_unknown">Chi non è nei miei contatti</string>
+    <string name="r_unknown_sub">Squillano solo le persone salvate</string>
+    <string name="unknown_q">Fermare chiunque non hai salvato?</string>
+    <string name="unknown_b">Questo vale anche per i corrieri, il medico e chi chiama per la prima volta. Squilleranno in silenzio, a meno che tu scelga «Rifiuta». Aspetti una chiamata? Tocca prima «Aspetti una chiamata?» nella Home.</string>
+    <string name="unknown_yes">Attiva</string>
+    <string name="rules_b">Sono facoltativi e spenti finché non li attivi. I numeri scelti da te vengono sempre prima.</string>
+    <string name="tip_rules">Parti senza extra</string>
+    <string name="tip_rules_b">A quasi tutti basta la propria lista. Aggiungi un extra solo se un tipo di chiamata continua a disturbarti.</string>
+    <string name="never_miss">Non perdere le chiamate importanti</string>
+    <string name="repeat">Fai passare chi richiama</string>
+    <string name="repeat_b">Chiamare due volte in 5 minuti supera gli extra, ma non da un numero inventato o bloccato da te</string>
+    <string name="rang">Fai passare i numeri che ho chiamato</string>
+    <string name="rang_b">Per 30 giorni dopo la tua chiamata</string>
+    <string name="not_sure">Non ricordi cosa hai impostato?</string>
+    <string name="test">Prova un numero</string>
+    <string name="test_sub">Guarda cosa succederebbe se chiamasse</string>
+    <string name="test_b">Scrivi un numero per vedere cosa succederebbe se ti chiamasse ora, e perché. Non viene salvato nulla.</string>
+    <string name="test_cut">Verrebbe rifiutato</string>
+    <string name="test_silent">Squillerebbe in silenzio</string>
+    <string name="test_ring">Squillerebbe</string>
+    <string name="test_ring_b">Niente di ciò che hai impostato lo fermerebbe</string>
+    <string name="test_off">Il blocco è spento, quindi squillerà ogni chiamata.</string>
+    <string name="countries">Paesi che possono chiamare</string>
+    <string name="countries_none">Nessuno scelto</string>
+    <string name="countries_b">Seleziona i Paesi dove hai famiglia, amici o lavoro. Le loro chiamate squilleranno ancora.</string>
+    <string name="countries_find">Cerca un Paese</string>
+    <string name="add_title">Blocca un numero</string>
+    <string name="add_one">Un numero</string>
+    <string name="add_range">Inizia con</string>
+    <string name="add_hint">Numero di telefono</string>
+    <string name="add_hint_range">Come iniziano</string>
+    <string name="add_tip">Scrivilo, incollalo o sceglilo qui sotto</string>
+    <string name="add_tip_range">Per esempio 0203 812 blocca tutti i numeri che iniziano così</string>
+    <string name="add_more">Scrivi il resto del numero</string>
+    <string name="add_short">Aggiungi qualche cifra</string>
+    <string name="add_nothing">Non c’è nessun numero da incollare</string>
+    <string name="add_emergency">I numeri di emergenza non si possono bloccare</string>
+    <string name="add_covers">%1$s comprende %2$s numeri</string>
+    <string name="add_wide">%1$s comprende %2$s numeri. Confermi?</string>
+    <string name="add_already">Già bloccato</string>
+    <string name="add_was_allowed">È nella lista «Consenti sempre». Bloccandolo ne esce.</string>
+    <string name="add_contact">Nei tuoi contatti come %s</string>
+    <string name="add_name">Nome</string>
+    <string name="add_name_hint">Facoltativo, come «Venditore»</string>
+    <string name="add_recent">Chiamate recenti</string>
+    <string name="add_found">Numeri trovati</string>
+    <string name="add_found_b">Deseleziona quelli da lasciare stare.</string>
+    <string name="add_another">Aggiungi un altro</string>
+    <string name="block_this">Blocca questo numero</string>
+    <string name="block_these">Blocca questi numeri</string>
+    <string name="allow_this">Consenti sempre questo numero</string>
+    <string name="allow_these">Consenti sempre questi numeri</string>
+    <string name="allow_title">Consenti sempre un numero</string>
+    <string name="near_title">Chiamano da numeri simili?</string>
+    <string name="near_sub">Blocca tutta la serie, non solo questo</string>
+    <string name="near_count">%s numeri</string>
+    <string name="near_less">Meno numeri</string>
+    <string name="near_more">Più numeri</string>
+    <string name="near_block">Blocca tutti i %s</string>
+    <string name="contacts_q">Bloccare %s?</string>
+    <string name="contacts_b">Android tiene per sé le chiamate dei tuoi contatti, quindi squillano sempre. Per bloccare qualcuno che hai salvato, permetti all’app di vedere i contatti. Controlla solo chi chiama e nulla lascia il telefono.</string>
+    <string name="contacts_yes">Consenti contatti</string>
+    <string name="blocked_b">Non squillerà più su questo telefono.</string>
+    <string name="blocked_range_b">Nessuno di questi squillerà più.</string>
+    <string name="blocked_many_b">Non squilleranno più su questo telefono.</string>
+    <string name="allowed_b">Squillerà sempre, qualunque cosa attivi.</string>
+    <string name="not_on">Salvato, ma il blocco è ancora spento</string>
+    <string name="not_on_b">Android deve sapere che questa è la tua app per bloccare le chiamate prima che possa fermarle.</string>
+    <string name="side_blocked">Bloccati</string>
+    <string name="tip_blocked">Questa lista è il cuore dell’app</string>
+    <string name="tip_blocked_b">Ogni numero qui viene fermato prima che il telefono squilli. Toccane uno per dargli un nome, sbloccarlo o farlo squillare in silenzio.</string>
+    <string name="blocked_none">Nessun numero bloccato</string>
+    <string name="blocked_none_b">Aggiungine uno o tocca «Blocca» dopo una chiamata molesta.</string>
+    <string name="allowed_none">Ancora nessuno in questa lista</string>
+    <string name="allowed_none_b">Aggiungi il medico, chi ti assiste o la scuola dei figli. Squilleranno sempre, qualunque cosa attivi.</string>
+    <string name="any_of">Uno qualsiasi di %s numeri</string>
+    <string name="find">Cerca un numero o un nome</string>
+    <string name="find_none">Nessun risultato</string>
+    <string name="number">Numero</string>
+    <string name="range">Numeri come questo</string>
+    <string name="is_blocked">Bloccato</string>
+    <string name="is_allowed">Sempre consentito</string>
+    <string name="is_covered">Bloccato da una serie più ampia</string>
+    <string name="is_neither">Non è nelle tue liste</string>
+    <string name="covered_by">Bloccato per via di</string>
+    <string name="block_number">Blocca questo numero</string>
+    <string name="unblock">Sblocca</string>
+    <string name="stop_allowing">Non consentire più sempre</string>
+    <string name="on_ring">Quando chiama</string>
+    <string name="saved_q">Questa persona è nei tuoi contatti?</string>
+    <string name="saved_b">Android fa squillare i contatti salvati, a meno che tu permetta all’app di vederli.</string>
+    <string name="save_contact">Salva nei contatti</string>
+    <string name="save_contact_sub">Apre l’app Contatti del telefono</string>
+    <string name="history">Cronologia</string>
+    <string name="history_none">Ancora nessuna chiamata da qui</string>
+    <string name="tip_calls">Scorri a sinistra per bloccare</string>
+    <string name="tip_calls_b">Oppure tocca «Blocca». Ogni chiamata mostra perché è stata fermata o è passata. Quelle dei contatti non vengono mai salvate qui.</string>
+    <string name="calls_all">Tutte</string>
+    <string name="calls_stopped">Fermate</string>
+    <string name="calls_through">Passate</string>
+    <string name="calls_none">Ancora nessuna chiamata</string>
+    <string name="calls_none_stopped">Ancora niente di fermato</string>
+    <string name="calls_none_b">Da ora qui compaiono le chiamate dei numeri che non hai salvato.</string>
+    <string name="h_on">Sei protetto</string>
+    <string name="h_on_none">Aggiungi il primo numero che non vuoi più sentire</string>
+    <string name="h_on_both">La tua lista e i tuoi extra fanno la guardia</string>
+    <string name="h_off">Blocco in pausa</string>
+    <string name="h_off_b">Squillerà ogni chiamata finché non lo riattivi</string>
+    <string name="h_not">Il blocco non è ancora attivo</string>
+    <string name="h_not_b">Un tocco la rende la tua app di blocco</string>
+    <string name="h_turn_on">Attiva il blocco</string>
+    <string name="h_last">Era una chiamata molesta?</string>
+    <string name="h_stopped">Ultime fermate</string>
+    <string name="wait_title">Aspetti una chiamata?</string>
+    <string name="wait_sub">Fai passare gli sconosciuti per un po’</string>
+    <string name="wait_on">Le chiamate passano</string>
+    <string name="wait_until">Fino a: %s. I tuoi numeri bloccati restano bloccati.</string>
+    <string name="wait_stop">Ferma</string>
+    <string name="wait_hour">1 ora</string>
+    <string name="wait_day">Resto di oggi</string>
+    <string name="no_calls">Questo dispositivo non può bloccare chiamate</string>
+    <string name="no_calls_b">Serve un telefono che faccia e riceva chiamate</string>
+    <string name="after_title">Chi era?</string>
+    <string name="after_more">Altro</string>
+    <string name="after_blocked">Bloccato</string>
+    <string name="after_allowed">Sempre consentito</string>
+    <string name="set_guard">Blocco</string>
+    <string name="set_protect">Blocco</string>
+    <string name="set_protect_on">Attivo</string>
+    <string name="set_protect_off">In pausa: squilla ogni chiamata</string>
+    <string name="set_contacts">Bloccare persone salvate</string>
+    <string name="set_contacts_on">Consentito. Tocca per cambiarlo nelle impostazioni del telefono.</string>
+    <string name="set_contacts_off">I contatti squillano sempre. Tocca per poterli bloccare.</string>
+    <string name="set_after">Dopo una chiamata</string>
+    <string name="set_after_q">Quando finisce la chiamata di un numero sconosciuto</string>
+    <string name="after_card">Mostra la scheda</string>
+    <string name="after_note">Notifica silenziosa</string>
+    <string name="after_off">Niente</string>
+    <string name="after_card_b">Appare una scheda per bloccare chi ha chiamato con un tocco.</string>
+    <string name="after_note_b">Una notifica silenziosa con il pulsante «Blocca».</string>
+    <string name="after_off_b">Puoi sempre bloccare dalla pagina Chiamate.</string>
+    <string name="set_notes">Notifiche</string>
+    <string name="set_tell">Avvisami quando una chiamata viene fermata</string>
+    <string name="set_tell_b">In silenzio, senza numero a schermo bloccato</string>
+    <string name="notes_off">Le notifiche sono disattivate</string>
+    <string name="notes_off_b">Tocca per consentirle</string>
+    <string name="set_history">Cronologia</string>
+    <string name="set_keep">Conserva le chiamate</string>
+    <string name="set_keep_b">Le più vecchie vengono eliminate per sempre. La lista non cambia.</string>
+    <string name="keep_0">Non salvare</string>
+    <string name="keep_30">30 giorni</string>
+    <string name="keep_90">90 giorni</string>
+    <string name="keep_365">1 anno</string>
+    <string name="set_look">Aspetto</string>
+    <string name="theme_system">Come il telefono</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="theme_black">Nero</string>
+    <string name="set_lang">Lingua</string>
+    <string name="set_opening">Animazione iniziale</string>
+    <string name="set_more">Altro</string>
+    <string name="callguard_sub">Registra le chiamate truffa come prova</string>
+    <string name="update">Cerca aggiornamenti</string>
+    <string name="update_sub">Apre la pagina di questa app su torusapps.com</string>
+    <string name="source">Codice sorgente</string>
+    <string name="more_apps">Altre app</string>
+    <string name="privacy">La tua privacy</string>
+    <string name="privacy_sub">Cosa viene salvato e dove</string>
+    <string name="about">Informazioni su %s</string>
+    <string name="version">Versione %s</string>
+    <string name="about_dev">Sviluppata da Jonathan Jackson</string>
+    <string name="about_b">Un blocco chiamate privato che mette al primo posto la tua lista. Niente pubblicità, account o accesso a internet.</string>
+    <string name="limits">Buono a sapersi</string>
+    <string name="limits_b">Funziona con le normali chiamate, non con quelle di app come WhatsApp. Dopo un riavvio, il blocco parte quando sblocchi il telefono per la prima volta. Solo un’app alla volta può bloccare le chiamate del telefono.</string>
+    <string name="licences">Licenze</string>
+    <string name="licences_b">Questa app è software libero con licenza GPL-3.0. I dati sui numeri vengono da libphonenumber di Google. I componenti Android sono dell’Android Open Source Project. Entrambi hanno licenza Apache 2.0. L’elenco dei numeri britannici in uso viene dai dati di numerazione di Ofcom, %1$s. © Ofcom. Il carattere Manrope ha licenza SIL Open Font License 1.1.</string>
+    <string name="erase">Cancella tutto</string>
+    <string name="erase_sub">Liste, cronologia e impostazioni</string>
+    <string name="erase_b">Questo elimina liste, cronologia e impostazioni da questo telefono. Non si può annullare.</string>
+    <string name="erase_yes">Cancella</string>
+    <string name="bad">La tua lista non è leggibile</string>
+    <string name="bad_b">La chiave sicura creata da questo telefono non c’è più, cosa che può succedere dopo un ripristino o una riparazione. Le chiamate squilleranno normalmente. Puoi ricominciare con una lista vuota.</string>
+    <string name="bad_reset">Ricomincia</string>
+    <string name="full">Non è stato salvato</string>
+    <string name="full_b">Forse il telefono non ha più spazio. Liberane un po’ e rifai la modifica.</string>
+    <string name="pr_b">Chi ti chiama riguarda solo te. Ecco come viene protetto.</string>
+    <string name="pr_1">Non può andare online</string>
+    <string name="pr_1b">L’app non ha accesso a internet, quindi è Android stesso a impedirle di inviare qualsiasi cosa</string>
+    <string name="pr_2">Le tue liste sono cifrate</string>
+    <string name="pr_2b">La chiave è nell’hardware sicuro del telefono e non ne esce mai</string>
+    <string name="pr_3">I contatti restano privati</string>
+    <string name="pr_3b">Le chiamate di chi hai salvato non vengono mai registrate, e l’app vede i contatti solo se lo permetti</string>
+    <string name="pr_4">La cronologia è tua</string>
+    <string name="pr_4b">Si elimina da sola dopo il tempo che scegli, o subito se preferisci</string>
+    <string name="pr_5">Nessun tracciamento</string>
+    <string name="pr_5b">Niente pubblicità, niente account e nulla che conti ciò che fai</string>
+    <string name="ch_stopped">Chiamate fermate</string>
+    <string name="ch_recent">Chiamate che puoi bloccare</string>
+    <string name="n_stopped">%s fermato</string>
+    <string name="n_silenced">In silenzio: %s</string>
+    <string name="n_hidden">Una chiamata è stata fermata</string>
+    <string name="n_call">Chiamata da %s</string>
+    <string name="n_call_sub">Molesta? Tocca «Blocca» e non squillerà più.</string>
+    <string name="n_call_hidden">Chiamata da un numero sconosciuto</string>
+    <string name="n_blocked">%s è bloccato</string>
+    <string name="n_allowed">%s squillerà sempre</string>
+    <string name="step_of">Passo %1$d di %2$d</string>
+    <string name="g_skip">Salta</string>
+    <string name="g_start">Configura</string>
+    <string name="g_welcome">Tranquillità, a modo tuo</string>
+    <string name="g_welcome_b">Decidi tu chi non può chiamarti. Quelle chiamate vengono fermate prima che il telefono faccia un suono.</string>
+    <string name="g_add">Blocca un numero in pochi secondi</string>
+    <string name="g_add_b">Scrivilo, incollalo o scegli una chiamata recente. Puoi anche bloccare tutti i numeri che iniziano allo stesso modo.</string>
+    <string name="g_add_done">Bloccato per sempre</string>
+    <string name="g_after">Appena ricevuta una chiamata molesta?</string>
+    <string name="g_after_b">Quando finisce la chiamata di un numero sconosciuto, appare una scheda. Un tocco e non squillerà più.</string>
+    <string name="g_after_ended">Chiamata terminata</string>
+    <string name="g_after_place">Manchester · Fisso</string>
+    <string name="g_after_done">Non squillerà più</string>
+    <string name="g_extra">Vai oltre, se vuoi</string>
+    <string name="g_extra_b">Ferma numeri nascosti, esteri, a pagamento o inventati. Sono extra, quindi restano spenti finché non lo decidi tu.</string>
+    <string name="g_safe">Le chiamate importanti passano</string>
+    <string name="g_safe_1">Studio medico</string>
+    <string name="g_safe_2">Segreteria scolastica</string>
+    <string name="g_safe_b">Aggiungi chi vuoi a «Consenti sempre». Aspetti una chiamata? Un tocco fa passare gli sconosciuti per un po’.</string>
+    <string name="g_private">Nulla lascia il tuo telefono</string>
+    <string name="g_private_b">Nessun account e nessun accesso a internet. Le tue liste sono cifrate e restano con te.</string>
+    <string name="su_role">Attiva il blocco</string>
+    <string name="su_role_b">Android ti chiederà l’app per ID chiamante e spam. Scegli %s, poi tocca «Imposta come predefinita».</string>
+    <string name="su_role_1">La tua app Telefono resta identica</string>
+    <string name="su_role_2">I tuoi contatti squillano come sempre</string>
+    <string name="su_role_3">Puoi cambiare idea in ogni momento</string>
+    <string name="su_role_yes">Attiva il blocco</string>
+    <string name="su_later">Lo farò più tardi</string>
+    <string name="su_note">Un avviso discreto quando funziona</string>
+    <string name="su_note_b">Scopri quando una chiamata è stata fermata, così puoi rimediare se era qualcuno che conosci.</string>
+    <string name="su_note_1">Non fa mai rumore</string>
+    <string name="su_note_2">Non mostra mai un numero a schermo bloccato</string>
+    <string name="su_note_yes">Consenti le notifiche</string>
+    <string name="su_note_no">No, grazie</string>
+    <string name="ready">Sei protetto</string>
+    <string name="ready_b">Hai già in mente un numero? Aggiungilo ora e non ti disturberà più.</string>
+    <string name="ready_not">Ci siamo quasi</string>
+    <string name="ready_not_b">Puoi iniziare la lista ora. Le chiamate verranno fermate quando attivi il blocco dalla Home.</string>
+    <string name="ready_add">Blocca il mio primo numero</string>
+    <string name="ready_home">Vai alla Home</string>
+    <string name="help">Aiuto</string>
+    <string name="help_sub">La guida e le risposte alle domande comuni</string>
+    <string name="help_guide">Mostrami la guida</string>
+    <string name="help_guide_sub">Le immagini viste alla prima apertura</string>
+    <string name="help_how">Come posso…</string>
+    <string name="blocked_paused">È nella tua lista. Verrà fermato appena il blocco è attivo.</string>
+    <string name="still_rings">È nella tua lista, ma Android fa squillare i contatti salvati finché non permetti all’app di vederli.</string>
+    <string name="set_keep_0b">Si conservano solo gli ultimi 5 minuti, per notare chi richiama.</string>
+    <string name="why_unissued">Numero non assegnato da Ofcom</string>
+    <string name="t_unissued">Ofcom non ha assegnato questo numero, quindi è probabilmente falso</string>
+    <string name="r_fake_note">I numeri britannici vengono confrontati con l’elenco Ofcom del %s</string>
+    <string name="r_fake_old">L’elenco ha più di sei mesi, quindi i numeri trovati squillano in silenzio finché non aggiorni l’app.</string>
+    <string name="hours">Quando funziona</string>
+    <string name="hours_all">Sempre</string>
+    <string name="hours_some">Certi orari</string>
+    <string name="hours_span">%1$s - %2$s</string>
+    <string name="hours_b">Fuori da questi orari, queste chiamate squillano normalmente.</string>
+    <string name="hours_b_all">Funziona giorno e notte.</string>
+    <string name="hours_night">%1$s - %2$s del mattino dopo</string>
+    <string name="from">Dalle</string>
+    <string name="to">Alle</string>
+    <string name="hours_dial">Funziona dalle %1$s alle %2$s</string>
+    <string name="ok">OK</string>
+    <string name="pat_title">Notato uno schema</string>
+    <string name="pat_yes">Blocca tutti i %s</string>
+    <string name="pat_no">No, grazie</string>
+    <string name="set_lock">Blocco dell’app</string>
+    <string name="lk_on">Proteggi l’app</string>
+    <string name="lk_on_sub">Chiede l’impronta o il PIN del telefono per aprirla</string>
+    <string name="lk_when">Proteggi dopo l’uscita dall’app</string>
+    <string name="lk_now">Subito</string>
+    <string name="lk_none">Il telefono non ha un blocco schermo. Impostane prima uno nelle impostazioni del telefono.</string>
+    <string name="lk_note">Le chiamate vengono fermate anche ad app protetta. Inoltre l’app è nascosta tra quelle recenti.</string>
+    <string name="lk_prompt">Sblocca %s</string>
+    <string name="lk_prompt_sub">Usa l’impronta o il PIN del telefono</string>
+    <string name="lk_title">%s è protetta</string>
+    <string name="lk_title_b">Le tue chiamate sono ancora sorvegliate</string>
+    <string name="lk_open">Sblocca</string>
+    <string name="set_files">Backup e liste</string>
+    <string name="set_files_sub">Passa a un nuovo telefono o importa una lista di numeri</string>
+    <string name="fl_all">Tutto</string>
+    <string name="fl_make">Crea un backup</string>
+    <string name="fl_make_sub">Un file protetto da password</string>
+    <string name="fl_list">Solo i numeri</string>
+    <string name="fl_out">Salva i miei numeri in una lista</string>
+    <string name="fl_out_sub">Per un foglio di calcolo. Chi la apre può leggerla.</string>
+    <string name="fl_in">Importa una lista</string>
+    <string name="fl_in_sub">Da un’altra app, un foglio di calcolo o un file di testo</string>
+    <string name="fl_saved">Salvato</string>
+    <string name="fl_failed">Impossibile salvare lì. Prova un altro posto.</string>
+    <string name="fl_empty">Non ci sono ancora numeri da salvare</string>
+    <string name="bk_body">Salva liste, extra, cronologia e impostazioni in un file protetto, per un nuovo telefono o se perdi questo.</string>
+    <string name="bk_go">Scegli dove salvarlo</string>
+    <string name="bk_saved">Backup salvato</string>
+    <string name="bk_warn">Conserva bene la password</string>
+    <string name="bk_warn_sub">Nessuno può aprire il file senza, nemmeno noi</string>
+    <string name="bk_restore">Ripristina un backup</string>
+    <string name="bk_restore_sub">Recupera tutto da un file</string>
+    <string name="bk_restore_body">Scegli il file di backup, poi scrivi la sua password.</string>
+    <string name="bk_replaces">Questo sostituisce tutto ciò che c’è ora nell’app. Crea prima un backup se vuoi conservarlo.</string>
+    <string name="bk_choose">Scegli il file</string>
+    <string name="bk_replace">Sostituisci e ripristina</string>
+    <string name="bk_got">File scelto</string>
+    <string name="bk_got_sub">Ora scrivi la sua password</string>
+    <string name="bk_password">Password del backup</string>
+    <string name="bk_wrong">Questa password non apre il backup.</string>
+    <string name="bk_not">Non è un backup di questa app, o è danneggiato. Scegli un altro file.</string>
+    <string name="bk_unread">Impossibile leggere quel file. Provane un altro.</string>
+    <string name="pw_new">Nuova password</string>
+    <string name="pw_hint">Almeno 8 caratteri</string>
+    <string name="pw_again">Scrivila di nuovo</string>
+    <string name="pw_differ">Le due password non coincidono</string>
+    <string name="pw_show">Mostra password</string>
+    <string name="pw_hide">Nascondi password</string>
+    <string name="pw_0">Troppo facile. Prova qualcosa di più lungo.</string>
+    <string name="pw_1">Potrebbe essere più forte. Aggiungi una parola.</string>
+    <string name="pw_2">Buona</string>
+    <string name="pw_3">Molto forte</string>
+    <string name="pw_memory">Il telefono ha esaurito la memoria. Chiudi altre app e riprova.</string>
+    <string name="im_title">Importa una lista</string>
+    <string name="im_b">Scegli un file e l’app troverà i numeri di telefono. Li vedrai tutti prima di bloccare qualcosa.</string>
+    <string name="im_none">Nessun numero trovato in quel file.</string>
+    <string name="im_more">Vengono mostrati solo i primi %s. Importa gli altri con un secondo file.</string>
+    <string name="im_new">Deseleziona quelli che non vuoi.</string>
+    <string name="im_have">Già nelle tue liste</string>
+    <string name="set_quick">Scorciatoie</string>
+    <string name="qk_widget">Widget per la Home</string>
+    <string name="qk_widget_sub">Mostra che sei protetto e quante chiamate sono state fermate</string>
+    <string name="qk_widget_no">Tieni premuta la schermata Home, poi scegli Widget</string>
+    <string name="qk_tile">Riquadro rapido</string>
+    <string name="qk_tile_sub">Metti in pausa il blocco dal pannello in alto</string>
+    <string name="qk_tile_no">Scorri due volte in basso, tocca la matita e trascina «Blocco chiamate» in alto</string>
+    <string name="tile">Blocco chiamate</string>
+    <string name="tile_off">In pausa</string>
+    <string name="tile_not">Tocca per configurare</string>
+    <string name="w_on">Protetto</string>
+    <string name="w_none">Non attivo</string>
+    <string name="w_off">Squillerà ogni chiamata</string>
+    <string name="w_not">Tocca per attivarlo</string>
+    <string name="w_pause_short">Pausa</string>
+    <string name="w_play_short">Attiva</string>
+    <string name="w_pause">Metti in pausa il blocco</string>
+    <string name="w_play">Riattiva il blocco</string>
+    <string name="w_preview">12 chiamate fermate questa settimana</string>
+    <string name="w_about">Vedi che sei protetto, blocca un numero o metti in pausa il blocco</string>
+    <string name="simple">Modalità semplice</string>
+    <string name="simple_sub">Testi e pulsanti più grandi, solo l’essenziale</string>
+    <string name="simple_calls">Chiamate recenti</string>
+    <string name="simple_numbers">Numeri bloccati</string>
+    <string name="simple_more">Aiuto e opzioni</string>
+    <string name="simple_leave">Torna all’app completa</string>
+    <string name="simple_leave_sub">Mostra di nuovo tutte le opzioni</string>
+    <string name="simple_yes">Sì, blocca</string>
+    <string name="simple_unblock_q">Sbloccare questo numero?</string>
+    <string name="simple_unblock_b">Potrà chiamarti di nuovo.</string>
+    <string name="simple_extras">Protezione extra attiva</string>
+    <string name="simple_extras_b">È stata impostata nell’app completa</string>
+    <string name="ready_simple">Preferisci testi e pulsanti più grandi?</string>
+    <string name="ready_simple_sub">Passa alla modalità semplice</string>
+    <string name="ready_move">Arrivi da un altro telefono?</string>
+    <string name="ready_move_sub">Ripristina un backup</string>
+    <plurals name="numbers_blocked">
+        <item quantity="one">numero bloccato</item>
+        <item quantity="many">numeri bloccati</item>
+        <item quantity="other">numeri bloccati</item>
+    </plurals>
+    <plurals name="extras_on">
+        <item quantity="one">extra attivo</item>
+        <item quantity="many">extra attivi</item>
+        <item quantity="other">extra attivi</item>
+    </plurals>
+    <plurals name="times">
+        <item quantity="one">%s chiamata</item>
+        <item quantity="many">%s chiamate</item>
+        <item quantity="other">%s chiamate</item>
+    </plurals>
+    <plurals name="stopped_week">
+        <item quantity="one">%s chiamata fermata questa settimana</item>
+        <item quantity="many">%s chiamate fermate questa settimana</item>
+        <item quantity="other">%s chiamate fermate questa settimana</item>
+    </plurals>
+    <plurals name="stopped_week_short">
+        <item quantity="one">fermata questa settimana</item>
+        <item quantity="many">fermate questa settimana</item>
+        <item quantity="other">fermate questa settimana</item>
+    </plurals>
+    <plurals name="h_on_numbers">
+        <item quantity="one">%s numero non può chiamarti</item>
+        <item quantity="many">%s numeri non possono chiamarti</item>
+        <item quantity="other">%s numeri non possono chiamarti</item>
+    </plurals>
+    <plurals name="block_n">
+        <item quantity="one">Blocca %s numero</item>
+        <item quantity="many">Blocca %s numeri</item>
+        <item quantity="other">Blocca %s numeri</item>
+    </plurals>
+    <plurals name="allow_n">
+        <item quantity="one">Consenti sempre %s numero</item>
+        <item quantity="many">Consenti sempre %s numeri</item>
+        <item quantity="other">Consenti sempre %s numeri</item>
+    </plurals>
+    <plurals name="blocked_n">
+        <item quantity="one">%s numero bloccato</item>
+        <item quantity="many">%s numeri bloccati</item>
+        <item quantity="other">%s numeri bloccati</item>
+    </plurals>
+    <plurals name="allowed_n">
+        <item quantity="one">%s numero sempre consentito</item>
+        <item quantity="many">%s numeri sempre consentiti</item>
+        <item quantity="other">%s numeri sempre consentiti</item>
+    </plurals>
+    <plurals name="block_span">
+        <item quantity="one">Blocca %s numero</item>
+        <item quantity="many">Blocca %s numeri</item>
+        <item quantity="other">Blocca %s numeri</item>
+    </plurals>
+    <plurals name="pat_b">
+        <item quantity="one">%1$s numero bloccato inizia con %2$s</item>
+        <item quantity="many">%1$s numeri bloccati iniziano con %2$s</item>
+        <item quantity="other">%1$s numeri bloccati iniziano con %2$s</item>
+    </plurals>
+    <plurals name="lk_mins">
+        <item quantity="one">%s minuto</item>
+        <item quantity="many">%s minuti</item>
+        <item quantity="other">%s minuti</item>
+    </plurals>
+    <plurals name="im_found">
+        <item quantity="one">%s numero trovato</item>
+        <item quantity="many">%s numeri trovati</item>
+        <item quantity="other">%s numeri trovati</item>
+    </plurals>
+    <plurals name="im_skipped">
+        <item quantity="one">%s riga ignorata perché non è un numero completo.</item>
+        <item quantity="many">%s righe ignorate perché non sono numeri completi.</item>
+        <item quantity="other">%s righe ignorate perché non sono numeri completi.</item>
+    </plurals>
+    <plurals name="im_go">
+        <item quantity="one">Aggiungi %s numero</item>
+        <item quantity="many">Aggiungi %s numeri</item>
+        <item quantity="other">Aggiungi %s numeri</item>
+    </plurals>
+    <plurals name="im_done">
+        <item quantity="one">%s numero aggiunto</item>
+        <item quantity="many">%s numeri aggiunti</item>
+        <item quantity="other">%s numeri aggiunti</item>
+    </plurals>
+    <string-array name="help_q">
+        <item>bloccare chi mi ha appena chiamato?</item>
+        <item>bloccare un’intera serie di numeri?</item>
+        <item>bloccare qualcuno nei miei contatti?</item>
+        <item>fare in modo che qualcuno passi sempre?</item>
+        <item>far passare uno sconosciuto per un po’?</item>
+        <item>sapere perché una chiamata è stata fermata?</item>
+        <item>sbloccare un numero?</item>
+        <item>fermare chiunque non conosco?</item>
+        <item>fermare le chiamate di WhatsApp?</item>
+        <item>mettere in pausa il blocco?</item>
+        <item>bloccare un tipo di chiamata solo di notte?</item>
+        <item>spostare tutto su un nuovo telefono?</item>
+        <item>importare i numeri da un’altra app?</item>
+        <item>rendere l’app più facile per qualcuno?</item>
+        <item>tenere gli altri fuori dall’app?</item>
+    </string-array>
+    <string-array name="help_a">
+        <item>Tocca «Blocca» sulla scheda che appare dopo la chiamata. Se l’hai chiusa, apri Chiamate e scorri quella chiamata a sinistra.</item>
+        <item>Tocca «Blocca un numero», poi «Inizia con», e scrivi come iniziano. Oppure scrivine uno e tocca «Chiamano da numeri simili?».</item>
+        <item>Tocca «Blocca un numero», poi «Contatti», e scegli la persona. Android chiederà se l’app può vedere i contatti. Senza, chi hai salvato squilla sempre.</item>
+        <item>Apri Numeri, scegli «Consenti sempre» e aggiungila. Nessun extra può fermarla.</item>
+        <item>Tocca «Aspetti una chiamata?» nella Home e scegli per quanto. I numeri bloccati da te restano bloccati.</item>
+        <item>Apri Chiamate. Ogni chiamata mostra il motivo. Per controllare un numero prima che chiami, usa «Prova un numero» in fondo agli Extra.</item>
+        <item>Apri Numeri, toccalo, poi tocca «Sblocca».</item>
+        <item>Apri Extra e attiva «Chi non è nei miei contatti». Squilleranno in silenzio, a meno che tu scelga «Rifiuta».</item>
+        <item>Blocca la persona dentro WhatsApp. Le sue chiamate non passano dal sistema del telefono, quindi questa app non le vede mai.</item>
+        <item>Apri Opzioni e spegni «Blocco». Le liste restano salvate per quando lo riattivi.</item>
+        <item>Apri Extra, attiva quel tipo di chiamata, poi tocca «Quando funziona» e scegli gli orari.</item>
+        <item>Apri Opzioni, poi «Backup e liste», e tocca «Crea un backup». Sul nuovo telefono, scegli «Ripristina un backup» alla fine della guida.</item>
+        <item>Salva una lista dall’altra app, poi apri Opzioni, «Backup e liste», e tocca «Importa una lista». Vedrai i numeri prima di bloccare qualcosa.</item>
+        <item>Apri Opzioni e attiva «Modalità semplice». Ha testi e pulsanti più grandi e nasconde le opzioni.</item>
+        <item>Apri Opzioni e attiva «Proteggi l’app». Usa l’impronta o il PIN del tuo telefono.</item>
+    </string-array>
+    <string-array name="help_simple_q">
+        <item>bloccare chi mi ha appena chiamato?</item>
+        <item>sbloccare un numero?</item>
+        <item>mettere in pausa il blocco?</item>
+        <item>fermare le chiamate di WhatsApp?</item>
+        <item>trovare le altre opzioni?</item>
+    </string-array>
+    <string-array name="help_simple_a">
+        <item>Tocca «Blocca» sulla scheda che appare dopo la chiamata. Se l’hai chiusa, apri «Chiamate recenti» e tocca «Blocca» sotto il numero.</item>
+        <item>Apri «Numeri bloccati», poi tocca «Sblocca» sotto il numero.</item>
+        <item>Apri «Aiuto e opzioni» e spegni «Blocco». I numeri restano salvati per quando lo riattivi.</item>
+        <item>Blocca la persona dentro WhatsApp. Le sue chiamate non passano dal sistema del telefono, quindi questa app non le vede mai.</item>
+        <item>Apri «Aiuto e opzioni», poi tocca «Torna all’app completa». Puoi tornare alla modalità semplice dalle Opzioni.</item>
+    </string-array>
+</resources>

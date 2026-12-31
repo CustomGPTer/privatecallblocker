@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!-- Made from tools/lang/ru.txt by tools/lang/build.py. Change the text there. -->
+<resources>
+    <string name="locale_tag">ru</string>
+    <string name="tagline">Ваш телефон. Ваши правила.</string>
+    <string name="opening_footer">TORUS APPS  ·  БЕЗ ИНТЕРНЕТА</string>
+    <string name="opening_description">%s открывается</string>
+    <string name="share_label">Заблокировать номер</string>
+    <string name="back">Назад</string>
+    <string name="next">Далее</string>
+    <string name="done">Готово</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="close">Закрыть</string>
+    <string name="clear">Очистить</string>
+    <string name="undo">Отменить</string>
+    <string name="paste">Вставить</string>
+    <string name="contacts">Контакты</string>
+    <string name="more">Ещё</string>
+    <string name="got_it">Понятно</string>
+    <string name="today">Сегодня</string>
+    <string name="yesterday">Вчера</string>
+    <string name="day_time">%1$s, %2$s</string>
+    <string name="dot">%1$s · %2$s</string>
+    <string name="block">Блокировать</string>
+    <string name="always_allow">Разрешать</string>
+    <string name="withheld">Скрытый номер</string>
+    <string name="withheld_sub">Звонивший скрыл свой номер</string>
+    <string name="tab_home">Главная</string>
+    <string name="tab_blocked">Номера</string>
+    <string name="tab_calls">Звонки</string>
+    <string name="tab_rules">Правила</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="pane_empty">Выберите что-нибудь, чтобы увидеть это здесь</string>
+    <string name="t_mobile">Мобильный</string>
+    <string name="t_landline">Городской</string>
+    <string name="t_phone">Номер телефона</string>
+    <string name="t_free">Бесплатный номер</string>
+    <string name="t_premium">Платный номер</string>
+    <string name="t_personal">Личный номер, часто дорогой</string>
+    <string name="t_shared">Сервисный номер</string>
+    <string name="t_internet">Интернет-телефон</string>
+    <string name="t_company">Номер компании</string>
+    <string name="t_short">Короткий номер</string>
+    <string name="t_fake">Такого номера не бывает</string>
+    <string name="act_cut">Сбросить</string>
+    <string name="act_silent">Без звука</string>
+    <string name="act_cut_b">Звонок завершается до того, как телефон зазвонит. Звонящий обычно попадает на автоответчик.</string>
+    <string name="act_silent_b">Звонок приходит без звука: вы увидите его и сможете ответить.</string>
+    <string name="why_ok">Обычный звонок</string>
+    <string name="why_own">Вы заблокировали этот номер</string>
+    <string name="why_range">Вы заблокировали такие номера</string>
+    <string name="why_allowed">В списке «Разрешать»</string>
+    <string name="why_rang">Прошёл: вы звонили на этот номер</string>
+    <string name="why_waiting">Прошёл: вы ждали звонка</string>
+    <string name="why_repeat">Прошёл: два звонка за 5 минут</string>
+    <string name="why_emergency">Экстренные номера проходят всегда</string>
+    <string name="why_off">Прозвонил: блокировка была выключена</string>
+    <string name="why_withheld">Номер скрыт</string>
+    <string name="why_foreign">Из-за границы</string>
+    <string name="why_premium">Платный номер</string>
+    <string name="why_fake">Ненастоящий номер</string>
+    <string name="why_unknown">Нет в контактах</string>
+    <string name="r_withheld">Скрытые номера</string>
+    <string name="r_withheld_sub">Те, кто скрывает свой номер</string>
+    <string name="r_withheld_note">Больницы и поликлиники часто скрывают номер. «Без звука» — более безопасный выбор.</string>
+    <string name="r_foreign">Звонки из-за границы</string>
+    <string name="r_foreign_sub">Не из вашей страны</string>
+    <string name="r_premium">Платные номера</string>
+    <string name="r_premium_sub">Дорогие, например 09 в Великобритании</string>
+    <string name="r_fake">Несуществующие номера</string>
+    <string name="r_fake_sub">Придуманы, чтобы скрыть звонящего</string>
+    <string name="r_unknown">Все, кого нет в контактах</string>
+    <string name="r_unknown_sub">Звонят только сохранённые люди</string>
+    <string name="unknown_q">Остановить всех, кого вы не сохранили?</string>
+    <string name="unknown_b">Это и курьеры, и врач, и все, кто звонит впервые. Они будут звонить без звука, если не выбрать «Сбросить». Ждёте звонка? Сначала нажмите «Ждёте звонка?» на главной.</string>
+    <string name="unknown_yes">Включить</string>
+    <string name="rules_b">Всё это по желанию и выключено, пока вы не включите. Выбранные вами номера всегда важнее.</string>
+    <string name="tip_rules">Начните без них</string>
+    <string name="tip_rules_b">Большинству хватает своего списка. Включайте что-то ещё, только если какие-то звонки продолжают мешать.</string>
+    <string name="never_miss">Не пропустить важный звонок</string>
+    <string name="repeat">Разрешать повторные звонки</string>
+    <string name="repeat_b">Два звонка за 5 минут пройдут, но не с выдуманного или заблокированного вами номера</string>
+    <string name="rang">Разрешать номера, на которые я звонил</string>
+    <string name="rang_b">30 дней после вашего звонка</string>
+    <string name="not_sure">Не помните, что настроено?</string>
+    <string name="test">Проверить номер</string>
+    <string name="test_sub">Узнать, что будет, если он позвонит</string>
+    <string name="test_b">Введите номер и узнайте, что будет, если он позвонит сейчас, и почему. Ничего не сохраняется.</string>
+    <string name="test_cut">Будет сброшен</string>
+    <string name="test_silent">Прозвонит без звука</string>
+    <string name="test_ring">Зазвонит</string>
+    <string name="test_ring_b">Ваши настройки его не остановят</string>
+    <string name="test_off">Блокировка сейчас выключена, поэтому пройдут все звонки.</string>
+    <string name="countries">Страны, откуда можно звонить</string>
+    <string name="countries_none">Не выбраны</string>
+    <string name="countries_b">Отметьте страны, где у вас родные, друзья или работа. Звонки оттуда пройдут.</string>
+    <string name="countries_find">Найти страну</string>
+    <string name="add_title">Заблокировать номер</string>
+    <string name="add_one">Один номер</string>
+    <string name="add_range">Начинается с</string>
+    <string name="add_hint">Номер телефона</string>
+    <string name="add_hint_range">Начало номеров</string>
+    <string name="add_tip">Введите, вставьте или выберите ниже</string>
+    <string name="add_tip_range">Например, 0203 812 блокирует все номера с таким началом</string>
+    <string name="add_more">Введите номер до конца</string>
+    <string name="add_short">Добавьте ещё несколько цифр</string>
+    <string name="add_nothing">Нет номера для вставки</string>
+    <string name="add_emergency">Экстренные номера нельзя заблокировать</string>
+    <string name="add_covers">%1$s — это %2$s номеров</string>
+    <string name="add_wide">%1$s — это %2$s номеров. Точно?</string>
+    <string name="add_already">Уже заблокирован</string>
+    <string name="add_was_allowed">В списке «Разрешать». Блокировка уберёт его оттуда.</string>
+    <string name="add_contact">В контактах как %s</string>
+    <string name="add_name">Имя</string>
+    <string name="add_name_hint">По желанию, например «Реклама»</string>
+    <string name="add_recent">Недавние звонки</string>
+    <string name="add_found">Найденные номера</string>
+    <string name="add_found_b">Снимите отметку с тех, что не нужны.</string>
+    <string name="add_another">Добавить ещё</string>
+    <string name="block_this">Заблокировать номер</string>
+    <string name="block_these">Заблокировать номера</string>
+    <string name="allow_this">Всегда разрешать номер</string>
+    <string name="allow_these">Всегда разрешать номера</string>
+    <string name="allow_title">Всегда разрешать номер</string>
+    <string name="near_title">Звонят с похожих номеров?</string>
+    <string name="near_sub">Заблокируйте весь ряд, а не только этот</string>
+    <string name="near_count">Номеров: %s</string>
+    <string name="near_less">Меньше номеров</string>
+    <string name="near_more">Больше номеров</string>
+    <string name="near_block">Заблокировать все %s</string>
+    <string name="contacts_q">Заблокировать: %s?</string>
+    <string name="contacts_b">Android не передаёт звонки ваших контактов, поэтому они всегда проходят. Чтобы заблокировать сохранённого человека, дайте приложению доступ к контактам. Оно лишь проверяет, кто звонит, и ничего не покидает телефон.</string>
+    <string name="contacts_yes">Открыть доступ</string>
+    <string name="blocked_b">Больше не зазвонит на этом телефоне.</string>
+    <string name="blocked_range_b">Ни один из них больше не зазвонит.</string>
+    <string name="blocked_many_b">Больше не зазвонят на этом телефоне.</string>
+    <string name="allowed_b">Он зазвонит всегда, что бы вы ни включили.</string>
+    <string name="not_on">Сохранено, но блокировка выключена</string>
+    <string name="not_on_b">Android должен знать, что это ваш блокировщик звонков, иначе он ничего не остановит.</string>
+    <string name="side_blocked">Заблокированы</string>
+    <string name="tip_blocked">Этот список — сердце приложения</string>
+    <string name="tip_blocked_b">Каждый номер отсюда останавливается до звонка. Нажмите на номер, чтобы назвать его, разблокировать или сделать беззвучным.</string>
+    <string name="blocked_none">Пока ничего не заблокировано</string>
+    <string name="blocked_none_b">Добавьте номер сами или нажмите «Блокировать» после назойливого звонка.</string>
+    <string name="allowed_none">Здесь пока никого нет</string>
+    <string name="allowed_none_b">Добавьте врача, сиделку или школу детей. Они зазвонят всегда, что бы вы ни включили.</string>
+    <string name="any_of">Любой из номеров: %s</string>
+    <string name="find">Найти номер или имя</string>
+    <string name="find_none">Ничего не найдено</string>
+    <string name="number">Номер</string>
+    <string name="range">Такие номера</string>
+    <string name="is_blocked">Заблокирован</string>
+    <string name="is_allowed">Всегда разрешён</string>
+    <string name="is_covered">Заблокирован вместе с рядом</string>
+    <string name="is_neither">Нет в ваших списках</string>
+    <string name="covered_by">Заблокирован из-за</string>
+    <string name="block_number">Заблокировать номер</string>
+    <string name="unblock">Разблокировать</string>
+    <string name="stop_allowing">Больше не разрешать всегда</string>
+    <string name="on_ring">Когда он звонит</string>
+    <string name="saved_q">Этот человек есть в контактах?</string>
+    <string name="saved_b">Звонки сохранённых контактов проходят, пока у приложения нет к ним доступа.</string>
+    <string name="save_contact">Сохранить в контакты</string>
+    <string name="save_contact_sub">Откроет контакты телефона</string>
+    <string name="history">История</string>
+    <string name="history_none">Звонков отсюда ещё не было</string>
+    <string name="tip_calls">Смахните влево, чтобы заблокировать</string>
+    <string name="tip_calls_b">Или нажмите «Блокировать». У каждого звонка видно, почему он остановлен или прошёл. Звонки контактов здесь не хранятся.</string>
+    <string name="calls_all">Все</string>
+    <string name="calls_stopped">Остановлены</string>
+    <string name="calls_through">Прошли</string>
+    <string name="calls_none">Звонков пока нет</string>
+    <string name="calls_none_stopped">Пока ничего не остановлено</string>
+    <string name="calls_none_b">Теперь здесь будут звонки с номеров, которых нет в контактах.</string>
+    <string name="h_on">Вы под защитой</string>
+    <string name="h_on_none">Добавьте первый номер, который больше не хотите слышать</string>
+    <string name="h_on_both">Ваш список и правила на страже</string>
+    <string name="h_off">Блокировка на паузе</string>
+    <string name="h_off_b">Все звонки проходят, пока вы её не включите</string>
+    <string name="h_not">Блокировка ещё не включена</string>
+    <string name="h_not_b">Одно касание — и это ваш блокировщик звонков</string>
+    <string name="h_turn_on">Включить блокировку</string>
+    <string name="h_last">Это был назойливый звонок?</string>
+    <string name="h_stopped">Недавно остановлены</string>
+    <string name="wait_title">Ждёте звонка?</string>
+    <string name="wait_sub">Разрешить незнакомых на время</string>
+    <string name="wait_on">Звонки проходят</string>
+    <string name="wait_until">До: %s. Заблокированные номера не пройдут.</string>
+    <string name="wait_stop">Стоп</string>
+    <string name="wait_hour">1 час</string>
+    <string name="wait_day">До конца дня</string>
+    <string name="no_calls">Это устройство не может блокировать звонки</string>
+    <string name="no_calls_b">Нужен телефон, который может звонить</string>
+    <string name="after_title">Кто это был?</string>
+    <string name="after_more">Ещё</string>
+    <string name="after_blocked">Заблокирован</string>
+    <string name="after_allowed">Всегда разрешён</string>
+    <string name="set_guard">Блокировка</string>
+    <string name="set_protect">Блокировка</string>
+    <string name="set_protect_on">Включена</string>
+    <string name="set_protect_off">На паузе, проходят все звонки</string>
+    <string name="set_contacts">Блокировка сохранённых людей</string>
+    <string name="set_contacts_on">Доступ есть. Нажмите, чтобы изменить в настройках телефона.</string>
+    <string name="set_contacts_off">Контакты проходят всегда. Нажмите, чтобы можно было их блокировать.</string>
+    <string name="set_after">После звонка</string>
+    <string name="set_after_q">Когда заканчивается звонок с незнакомого номера</string>
+    <string name="after_card">Карточка</string>
+    <string name="after_note">Тихое уведомление</string>
+    <string name="after_off">Ничего</string>
+    <string name="after_card_b">Появляется карточка, чтобы заблокировать звонившего одним касанием.</string>
+    <string name="after_note_b">Беззвучное уведомление с кнопкой «Блокировать».</string>
+    <string name="after_off_b">Заблокировать всё равно можно на странице «Звонки».</string>
+    <string name="set_notes">Уведомления</string>
+    <string name="set_tell">Сообщать об остановленных звонках</string>
+    <string name="set_tell_b">Без звука, номер скрыт на заблокированном экране</string>
+    <string name="notes_off">Уведомления выключены</string>
+    <string name="notes_off_b">Нажмите, чтобы разрешить</string>
+    <string name="set_history">История</string>
+    <string name="set_keep">Хранить звонки</string>
+    <string name="set_keep_b">Старые звонки удаляются навсегда. Список не меняется.</string>
+    <string name="keep_0">Не хранить</string>
+    <string name="keep_30">30 дней</string>
+    <string name="keep_90">90 дней</string>
+    <string name="keep_365">1 год</string>
+    <string name="set_look">Вид</string>
+    <string name="theme_system">Как в телефоне</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_black">Чёрная</string>
+    <string name="set_lang">Язык</string>
+    <string name="set_opening">Анимация при запуске</string>
+    <string name="set_more">Ещё</string>
+    <string name="callguard_sub">Записывайте звонки мошенников как доказательство</string>
+    <string name="update">Проверить обновления</string>
+    <string name="update_sub">Откроет страницу приложения на torusapps.com</string>
+    <string name="source">Исходный код</string>
+    <string name="more_apps">Другие приложения</string>
+    <string name="privacy">Ваша конфиденциальность</string>
+    <string name="privacy_sub">Что и где хранится</string>
+    <string name="about">О приложении %s</string>
+    <string name="version">Версия %s</string>
+    <string name="about_dev">Разработчик: Jonathan Jackson</string>
+    <string name="about_b">Приватный блокировщик звонков, где ваш список на первом месте. Без рекламы, аккаунта и доступа в интернет.</string>
+    <string name="limits">Полезно знать</string>
+    <string name="limits_b">Работает с обычными звонками, но не со звонками в приложениях вроде WhatsApp. После перезагрузки блокировка начинается, когда вы впервые разблокируете телефон. Блокировщиком звонков может быть только одно приложение.</string>
+    <string name="licences">Лицензии</string>
+    <string name="licences_b">Это свободная программа под лицензией GPL-3.0. Данные о номерах взяты из libphonenumber от Google. Компоненты Android — из Android Open Source Project. Обе части под лицензией Apache 2.0. Список выданных британских номеров взят из данных о нумерации Ofcom, %1$s. © Ofcom. Шрифт Manrope — под SIL Open Font License 1.1.</string>
+    <string name="erase">Стереть всё</string>
+    <string name="erase_sub">Списки, историю и настройки</string>
+    <string name="erase_b">Это удалит списки, историю и настройки с этого телефона. Отменить нельзя.</string>
+    <string name="erase_yes">Стереть</string>
+    <string name="bad">Список не читается</string>
+    <string name="bad_b">Защищённый ключ, созданный этим телефоном, пропал. Так бывает после сброса или ремонта. Звонки будут проходить как обычно. Можно начать заново с пустым списком.</string>
+    <string name="bad_reset">Начать заново</string>
+    <string name="full">Это не сохранилось</string>
+    <string name="full_b">Возможно, в телефоне нет места. Освободите немного и повторите изменение.</string>
+    <string name="pr_b">Кто вам звонит — ваше личное дело. Вот как это защищено.</string>
+    <string name="pr_1">Оно не выходит в сеть</string>
+    <string name="pr_1b">У приложения нет доступа в интернет, поэтому сам Android не даст ему ничего отправить</string>
+    <string name="pr_2">Списки зашифрованы</string>
+    <string name="pr_2b">Ключ хранится в защищённом модуле телефона и никогда его не покидает</string>
+    <string name="pr_3">Контакты остаются личными</string>
+    <string name="pr_3b">Звонки сохранённых людей не записываются, а контакты приложение видит только с вашего разрешения</string>
+    <string name="pr_4">История принадлежит вам</string>
+    <string name="pr_4b">Она удаляется сама через выбранный срок, а при желании сразу</string>
+    <string name="pr_5">Никакой слежки</string>
+    <string name="pr_5b">Без рекламы, аккаунтов и подсчёта ваших действий</string>
+    <string name="ch_stopped">Остановленные звонки</string>
+    <string name="ch_recent">Звонки, которые можно заблокировать</string>
+    <string name="n_stopped">Остановлен: %s</string>
+    <string name="n_silenced">Без звука: %s</string>
+    <string name="n_hidden">Звонок остановлен</string>
+    <string name="n_call">Звонок: %s</string>
+    <string name="n_call_sub">Мешает? Нажмите «Блокировать», и он больше не зазвонит.</string>
+    <string name="n_call_hidden">Звонок с незнакомого номера</string>
+    <string name="n_blocked">%s заблокирован</string>
+    <string name="n_allowed">%s теперь проходит всегда</string>
+    <string name="step_of">Шаг %1$d из %2$d</string>
+    <string name="g_skip">Пропустить</string>
+    <string name="g_start">Настроить</string>
+    <string name="g_welcome">Тишина и покой, как вам удобно</string>
+    <string name="g_welcome_b">Вы решаете, кто не может вам звонить. Такие звонки останавливаются до первого звука.</string>
+    <string name="g_add">Блокировка за секунды</string>
+    <string name="g_add_b">Введите номер, вставьте его или выберите из недавних. Можно заблокировать и все номера с тем же началом.</string>
+    <string name="g_add_done">Заблокирован навсегда</string>
+    <string name="g_after">Только что был назойливый звонок?</string>
+    <string name="g_after_b">Когда звонок с незнакомого номера закончится, появится карточка. Одно касание — и он больше не зазвонит.</string>
+    <string name="g_after_ended">Звонок завершён</string>
+    <string name="g_after_place">Манчестер · Городской</string>
+    <string name="g_after_done">Больше не зазвонит</string>
+    <string name="g_extra">Хотите больше защиты?</string>
+    <string name="g_extra_b">Останавливайте скрытые, зарубежные, платные или выдуманные номера. Это дополнения, и они выключены, пока вы не решите иначе.</string>
+    <string name="g_safe">Важные звонки проходят</string>
+    <string name="g_safe_1">Поликлиника</string>
+    <string name="g_safe_2">Школа</string>
+    <string name="g_safe_b">Добавьте кого угодно в «Разрешать». Ждёте звонка? Одно касание разрешит незнакомых на время.</string>
+    <string name="g_private">Ничего не покидает телефон</string>
+    <string name="g_private_b">Нет аккаунта и доступа в интернет. Списки зашифрованы и остаются у вас.</string>
+    <string name="su_role">Включите блокировку</string>
+    <string name="su_role_b">Android спросит о приложении для определения номера и спама. Выберите %s и нажмите «По умолчанию».</string>
+    <string name="su_role_1">Обычное приложение «Телефон» не изменится</string>
+    <string name="su_role_2">Люди из контактов звонят как обычно</string>
+    <string name="su_role_3">Передумать можно в любой момент</string>
+    <string name="su_role_yes">Включить блокировку</string>
+    <string name="su_later">Сделаю позже</string>
+    <string name="su_note">Тихий сигнал, что всё работает</string>
+    <string name="su_note_b">Вы увидите, когда звонок остановлен, и сможете исправить, если это был знакомый.</string>
+    <string name="su_note_1">Никогда не издаёт звука</string>
+    <string name="su_note_2">Не показывает номер на закрытом экране</string>
+    <string name="su_note_yes">Разрешить уведомления</string>
+    <string name="su_note_no">Нет, спасибо</string>
+    <string name="ready">Вы под защитой</string>
+    <string name="ready_b">Есть номер на примете? Добавьте его сейчас, и он больше не побеспокоит.</string>
+    <string name="ready_not">Почти готово</string>
+    <string name="ready_not_b">Можно уже составлять список. Звонки будут останавливаться, когда вы включите блокировку на главной.</string>
+    <string name="ready_add">Добавить первый номер</string>
+    <string name="ready_home">На главную</string>
+    <string name="help">Помощь</string>
+    <string name="help_sub">Обзор и ответы на частые вопросы</string>
+    <string name="help_guide">Показать обзор</string>
+    <string name="help_guide_sub">Картинки, которые были при первом запуске</string>
+    <string name="help_how">Как мне…</string>
+    <string name="blocked_paused">Номер в списке. Его остановят, как только блокировка включится.</string>
+    <string name="still_rings">Номер в списке, но звонки сохранённых контактов проходят, пока у приложения нет к ним доступа.</string>
+    <string name="set_keep_0b">Хранятся только последние 5 минут, чтобы заметить повторный звонок.</string>
+    <string name="why_unissued">Номер, не выданный Ofcom</string>
+    <string name="t_unissued">Ofcom не выдавал этот номер, скорее всего, он поддельный</string>
+    <string name="r_fake_note">Британские номера сверяются со списком Ofcom от %s</string>
+    <string name="r_fake_old">Списку больше полугода, поэтому совпадения звонят без звука, пока вы не обновите приложение.</string>
+    <string name="hours">Когда работает</string>
+    <string name="hours_all">Всегда</string>
+    <string name="hours_some">В часы</string>
+    <string name="hours_span">%1$s – %2$s</string>
+    <string name="hours_b">В другое время такие звонки проходят как обычно.</string>
+    <string name="hours_b_all">Работает днём и ночью.</string>
+    <string name="hours_night">%1$s – %2$s следующего утра</string>
+    <string name="from">С</string>
+    <string name="to">До</string>
+    <string name="hours_dial">Работает с %1$s до %2$s</string>
+    <string name="ok">ОК</string>
+    <string name="pat_title">Замечена закономерность</string>
+    <string name="pat_yes">Блокировать все %s</string>
+    <string name="pat_no">Нет, спасибо</string>
+    <string name="set_lock">Защита приложения</string>
+    <string name="lk_on">Защитить приложение</string>
+    <string name="lk_on_sub">Открывать по отпечатку или PIN-коду телефона</string>
+    <string name="lk_when">Защищать после выхода</string>
+    <string name="lk_now">Сразу</string>
+    <string name="lk_none">На телефоне нет блокировки экрана. Сначала включите её в настройках телефона.</string>
+    <string name="lk_note">Звонки останавливаются, даже когда приложение закрыто. Оно также скрыто среди недавних.</string>
+    <string name="lk_prompt">Открыть %s</string>
+    <string name="lk_prompt_sub">Используйте отпечаток или PIN-код телефона</string>
+    <string name="lk_title">%s под защитой</string>
+    <string name="lk_title_b">За звонками по-прежнему следят</string>
+    <string name="lk_open">Разблокировать</string>
+    <string name="set_files">Копия и списки</string>
+    <string name="set_files_sub">Перейти на новый телефон или загрузить список номеров</string>
+    <string name="fl_all">Всё</string>
+    <string name="fl_make">Создать копию</string>
+    <string name="fl_make_sub">Один файл под паролем</string>
+    <string name="fl_list">Только номера</string>
+    <string name="fl_out">Сохранить мои номера списком</string>
+    <string name="fl_out_sub">Для таблицы. Её прочтёт любой, кто откроет.</string>
+    <string name="fl_in">Загрузить список</string>
+    <string name="fl_in_sub">Из другого блокировщика, таблицы или текстового файла</string>
+    <string name="fl_saved">Сохранено</string>
+    <string name="fl_failed">Там сохранить не удалось. Попробуйте другое место.</string>
+    <string name="fl_empty">Пока нет номеров для сохранения</string>
+    <string name="bk_body">Сохраните списки, правила, историю и настройки в одном защищённом файле — для нового телефона или на случай потери этого.</string>
+    <string name="bk_go">Выбрать, куда сохранить</string>
+    <string name="bk_saved">Копия сохранена</string>
+    <string name="bk_warn">Берегите пароль</string>
+    <string name="bk_warn_sub">Без него файл не откроет никто, даже мы</string>
+    <string name="bk_restore">Восстановить копию</string>
+    <string name="bk_restore_sub">Вернуть всё из файла</string>
+    <string name="bk_restore_body">Выберите файл копии и введите его пароль.</string>
+    <string name="bk_replaces">Это заменит всё, что сейчас в приложении. Если хотите это сохранить, сначала создайте копию.</string>
+    <string name="bk_choose">Выбрать файл</string>
+    <string name="bk_replace">Заменить</string>
+    <string name="bk_got">Файл выбран</string>
+    <string name="bk_got_sub">Теперь введите его пароль</string>
+    <string name="bk_password">Пароль копии</string>
+    <string name="bk_wrong">Этот пароль не открывает копию.</string>
+    <string name="bk_not">Это не копия этого приложения, или она повреждена. Выберите другой файл.</string>
+    <string name="bk_unread">Файл не читается. Попробуйте другой.</string>
+    <string name="pw_new">Новый пароль</string>
+    <string name="pw_hint">Не менее 8 символов</string>
+    <string name="pw_again">Введите ещё раз</string>
+    <string name="pw_differ">Пароли не совпадают</string>
+    <string name="pw_show">Показать пароль</string>
+    <string name="pw_hide">Скрыть пароль</string>
+    <string name="pw_0">Слишком простой. Попробуйте длиннее.</string>
+    <string name="pw_1">Можно надёжнее. Добавьте ещё слово.</string>
+    <string name="pw_2">Хороший</string>
+    <string name="pw_3">Очень надёжный</string>
+    <string name="pw_memory">Телефону не хватило памяти. Закройте другие приложения и повторите.</string>
+    <string name="im_title">Загрузить список</string>
+    <string name="im_b">Выберите файл, и приложение найдёт в нём номера. Вы увидите их все до блокировки.</string>
+    <string name="im_none">В этом файле нет номеров.</string>
+    <string name="im_more">Показаны только первые %s. Остальные загрузите вторым файлом.</string>
+    <string name="im_new">Снимите отметку с ненужных.</string>
+    <string name="im_have">Уже в ваших списках</string>
+    <string name="set_quick">Быстрый доступ</string>
+    <string name="qk_widget">Виджет главного экрана</string>
+    <string name="qk_widget_sub">Показывает защиту и число остановленных звонков</string>
+    <string name="qk_widget_no">Удерживайте главный экран и выберите «Виджеты»</string>
+    <string name="qk_tile">Кнопка быстрых настроек</string>
+    <string name="qk_tile_sub">Пауза блокировки из верхней панели</string>
+    <string name="qk_tile_no">Дважды смахните вниз, нажмите карандаш и перетащите «Блокировка звонков» вверх</string>
+    <string name="tile">Блокировка звонков</string>
+    <string name="tile_off">Пауза</string>
+    <string name="tile_not">Нажмите, чтобы настроить</string>
+    <string name="w_on">Защита есть</string>
+    <string name="w_none">Не включено</string>
+    <string name="w_off">Проходят все звонки</string>
+    <string name="w_not">Нажмите, чтобы включить</string>
+    <string name="w_pause_short">Пауза</string>
+    <string name="w_play_short">Включить</string>
+    <string name="w_pause">Поставить блокировку на паузу</string>
+    <string name="w_play">Снова включить блокировку</string>
+    <string name="w_preview">На этой неделе остановлено: 12</string>
+    <string name="w_about">Проверьте защиту, заблокируйте номер или поставьте паузу</string>
+    <string name="simple">Простой режим</string>
+    <string name="simple_sub">Крупные слова и кнопки, только нужное</string>
+    <string name="simple_calls">Недавние звонки</string>
+    <string name="simple_numbers">Мои блокировки</string>
+    <string name="simple_more">Помощь и настройки</string>
+    <string name="simple_leave">Вернуть полный вид</string>
+    <string name="simple_leave_sub">Снова покажет все настройки</string>
+    <string name="simple_yes">Да, блокировать</string>
+    <string name="simple_unblock_q">Разблокировать номер?</string>
+    <string name="simple_unblock_b">Он снова сможет вам звонить.</string>
+    <string name="simple_extras">Есть дополнительная защита</string>
+    <string name="simple_extras_b">Она настроена в полном виде</string>
+    <string name="ready_simple">Нужны слова и кнопки крупнее?</string>
+    <string name="ready_simple_sub">Включить простой режим</string>
+    <string name="ready_move">Переходите с другого телефона?</string>
+    <string name="ready_move_sub">Восстановить копию</string>
+    <plurals name="numbers_blocked">
+        <item quantity="one">номер в блокировке</item>
+        <item quantity="few">номера в блокировке</item>
+        <item quantity="many">номеров в блокировке</item>
+        <item quantity="other">номера в блокировке</item>
+    </plurals>
+    <plurals name="extras_on">
+        <item quantity="one">правило включено</item>
+        <item quantity="few">правила включены</item>
+        <item quantity="many">правил включено</item>
+        <item quantity="other">правила включено</item>
+    </plurals>
+    <plurals name="times">
+        <item quantity="one">%s звонок</item>
+        <item quantity="few">%s звонка</item>
+        <item quantity="many">%s звонков</item>
+        <item quantity="other">%s звонка</item>
+    </plurals>
+    <plurals name="stopped_week">
+        <item quantity="one">На этой неделе остановлен %s звонок</item>
+        <item quantity="few">На этой неделе остановлено %s звонка</item>
+        <item quantity="many">На этой неделе остановлено %s звонков</item>
+        <item quantity="other">На этой неделе остановлено %s звонка</item>
+    </plurals>
+    <plurals name="stopped_week_short">
+        <item quantity="one">остановлен за неделю</item>
+        <item quantity="few">остановлено за неделю</item>
+        <item quantity="many">остановлено за неделю</item>
+        <item quantity="other">остановлено за неделю</item>
+    </plurals>
+    <plurals name="h_on_numbers">
+        <item quantity="one">%s номер не может вам звонить</item>
+        <item quantity="few">%s номера не могут вам звонить</item>
+        <item quantity="many">%s номеров не могут вам звонить</item>
+        <item quantity="other">%s номера не могут вам звонить</item>
+    </plurals>
+    <plurals name="block_n">
+        <item quantity="one">Заблокировать %s номер</item>
+        <item quantity="few">Заблокировать %s номера</item>
+        <item quantity="many">Заблокировать %s номеров</item>
+        <item quantity="other">Заблокировать %s номера</item>
+    </plurals>
+    <plurals name="allow_n">
+        <item quantity="one">Всегда разрешать %s номер</item>
+        <item quantity="few">Всегда разрешать %s номера</item>
+        <item quantity="many">Всегда разрешать %s номеров</item>
+        <item quantity="other">Всегда разрешать %s номера</item>
+    </plurals>
+    <plurals name="blocked_n">
+        <item quantity="one">%s номер заблокирован</item>
+        <item quantity="few">%s номера заблокированы</item>
+        <item quantity="many">%s номеров заблокировано</item>
+        <item quantity="other">%s номера заблокировано</item>
+    </plurals>
+    <plurals name="allowed_n">
+        <item quantity="one">%s номер всегда разрешён</item>
+        <item quantity="few">%s номера всегда разрешены</item>
+        <item quantity="many">%s номеров всегда разрешены</item>
+        <item quantity="other">%s номера всегда разрешены</item>
+    </plurals>
+    <plurals name="block_span">
+        <item quantity="one">Заблокировать %s номер</item>
+        <item quantity="few">Заблокировать %s номера</item>
+        <item quantity="many">Заблокировать %s номеров</item>
+        <item quantity="other">Заблокировать %s номера</item>
+    </plurals>
+    <plurals name="pat_b">
+        <item quantity="one">%1$s заблокированный номер начинается с %2$s</item>
+        <item quantity="few">%1$s заблокированных номера начинаются с %2$s</item>
+        <item quantity="many">%1$s заблокированных номеров начинаются с %2$s</item>
+        <item quantity="other">%1$s заблокированного номера начинаются с %2$s</item>
+    </plurals>
+    <plurals name="lk_mins">
+        <item quantity="one">%s минута</item>
+        <item quantity="few">%s минуты</item>
+        <item quantity="many">%s минут</item>
+        <item quantity="other">%s минуты</item>
+    </plurals>
+    <plurals name="im_found">
+        <item quantity="one">Найден %s номер</item>
+        <item quantity="few">Найдено %s номера</item>
+        <item quantity="many">Найдено %s номеров</item>
+        <item quantity="other">Найдено %s номера</item>
+    </plurals>
+    <plurals name="im_skipped">
+        <item quantity="one">Пропущена %s строка: это не полный номер.</item>
+        <item quantity="few">Пропущены %s строки: это не полные номера.</item>
+        <item quantity="many">Пропущено %s строк: это не полные номера.</item>
+        <item quantity="other">Пропущено %s строки: это не полные номера.</item>
+    </plurals>
+    <plurals name="im_go">
+        <item quantity="one">Добавить %s номер</item>
+        <item quantity="few">Добавить %s номера</item>
+        <item quantity="many">Добавить %s номеров</item>
+        <item quantity="other">Добавить %s номера</item>
+    </plurals>
+    <plurals name="im_done">
+        <item quantity="one">Добавлен %s номер</item>
+        <item quantity="few">Добавлено %s номера</item>
+        <item quantity="many">Добавлено %s номеров</item>
+        <item quantity="other">Добавлено %s номера</item>
+    </plurals>
+    <string-array name="help_q">
+        <item>заблокировать того, кто только что звонил?</item>
+        <item>заблокировать целый ряд номеров?</item>
+        <item>заблокировать кого-то из контактов?</item>
+        <item>сделать так, чтобы человек всегда проходил?</item>
+        <item>разрешить звонок незнакомого на время?</item>
+        <item>узнать, почему звонок остановлен?</item>
+        <item>разблокировать номер?</item>
+        <item>остановить всех, кого я не знаю?</item>
+        <item>остановить звонки в WhatsApp?</item>
+        <item>поставить блокировку на паузу?</item>
+        <item>блокировать какие-то звонки только ночью?</item>
+        <item>перенести всё на новый телефон?</item>
+        <item>загрузить номера из другого блокировщика?</item>
+        <item>сделать приложение проще для кого-то?</item>
+        <item>закрыть приложение от других?</item>
+    </string-array>
+    <string-array name="help_a">
+        <item>Нажмите «Блокировать» на карточке, которая появляется после звонка. Если вы её закрыли, откройте «Звонки» и смахните этот звонок влево.</item>
+        <item>Нажмите «Заблокировать номер», затем «Начинается с» и введите начало. Или введите один из номеров и нажмите «Звонят с похожих номеров?».</item>
+        <item>Нажмите «Заблокировать номер», затем «Контакты» и выберите человека. Android спросит о доступе к контактам. Без него сохранённые люди проходят всегда.</item>
+        <item>Откройте «Номера», выберите «Разрешать» и добавьте человека. Никакое правило его не остановит.</item>
+        <item>Нажмите «Ждёте звонка?» на главной и выберите срок. Заблокированные вами номера не пройдут.</item>
+        <item>Откройте «Звонки». У каждого указана причина. Чтобы проверить номер заранее, нажмите «Проверить номер» внизу раздела «Правила».</item>
+        <item>Откройте «Номера», нажмите на номер, затем «Разблокировать».</item>
+        <item>Откройте раздел «Правила» и включите «Все, кого нет в контактах». Они будут звонить без звука, если не выбрать «Сбросить».</item>
+        <item>Заблокируйте человека в самом WhatsApp. Эти звонки идут мимо телефонной системы, и приложение их не видит.</item>
+        <item>Откройте «Настройки» и выключите «Блокировка». Списки сохранятся до следующего включения.</item>
+        <item>Откройте раздел «Правила», включите нужный вид звонков, нажмите «Когда работает» и выберите часы.</item>
+        <item>Откройте «Настройки», затем «Копия и списки» и нажмите «Создать копию». На новом телефоне после обзора выберите «Восстановить копию».</item>
+        <item>Сохраните список в другом приложении, откройте «Настройки», «Копия и списки» и нажмите «Загрузить список». Вы увидите номера до блокировки.</item>
+        <item>Откройте «Настройки» и включите «Простой режим». Слова и кнопки станут крупнее, а настройки скроются.</item>
+        <item>Откройте «Настройки» и включите «Защитить приложение». Подойдёт отпечаток или PIN-код телефона.</item>
+    </string-array>
+    <string-array name="help_simple_q">
+        <item>заблокировать того, кто только что звонил?</item>
+        <item>разблокировать номер?</item>
+        <item>поставить блокировку на паузу?</item>
+        <item>остановить звонки в WhatsApp?</item>
+        <item>найти остальные настройки?</item>
+    </string-array>
+    <string-array name="help_simple_a">
+        <item>Нажмите «Блокировать» на карточке, которая появляется после звонка. Если вы её закрыли, откройте «Недавние звонки» и нажмите «Блокировать» под номером.</item>
+        <item>Откройте «Мои блокировки» и нажмите «Разблокировать» под номером.</item>
+        <item>Откройте «Помощь и настройки» и выключите «Блокировка». Номера сохранятся до следующего включения.</item>
+        <item>Заблокируйте человека в самом WhatsApp. Эти звонки идут мимо телефонной системы, и приложение их не видит.</item>
+        <item>Откройте «Помощь и настройки» и нажмите «Вернуть полный вид». Простой режим можно снова включить в настройках.</item>
+    </string-array>
+</resources>

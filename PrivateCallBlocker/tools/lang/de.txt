@@ -1,0 +1,497 @@
+locale_tag|de
+tagline|Dein Handy. Deine Regeln.
+opening_footer|TORUS APPS  ·  OHNE INTERNET
+opening_description|%s wird geöffnet
+share_label|Nummer blockieren
+back|Zurück
+next|Weiter
+done|Fertig
+save|Speichern
+cancel|Abbrechen
+close|Schließen
+clear|Leeren
+undo|Rückgängig
+paste|Einfügen
+contacts|Kontakte
+more|Mehr
+got_it|Verstanden
+today|Heute
+yesterday|Gestern
+day_time|%1$s, %2$s
+dot|%1$s · %2$s
+block|Blockieren
+always_allow|Immer erlauben
+withheld|Unterdrückte Nummer
+withheld_sub|Der Anrufer hat seine Nummer verborgen
+tab_home|Start
+tab_blocked|Nummern
+tab_calls|Anrufe
+tab_rules|Extras
+tab_settings|Optionen
+pane_empty|Wähle etwas aus, um es hier zu sehen
+t_mobile|Mobil
+t_landline|Festnetz
+t_phone|Telefonnummer
+t_free|Kostenlose Nummer
+t_premium|Sonderrufnummer
+t_personal|Persönliche Nummer, oft teuer
+t_shared|Servicenummer
+t_internet|Internettelefon
+t_company|Firmennummer
+t_short|Kurznummer
+t_fake|Diese Nummer kann nicht echt sein
+act_cut|Abweisen
+act_silent|Lautlos
+act_cut_b|Der Anruf wird beendet, bevor dein Handy klingelt. Der Anrufer hört meist deine Mailbox.
+act_silent_b|Der Anruf kommt ohne Ton an. Du siehst ihn und kannst trotzdem rangehen.
+why_ok|Hat normal geklingelt
+why_own|Du hast diese Nummer blockiert
+why_range|Du hast solche Nummern blockiert
+why_allowed|Auf deiner Immer-erlauben-Liste
+why_rang|Durchgelassen: von dir angerufen
+why_waiting|Durchgelassen: du hast einen Anruf erwartet
+why_repeat|Durchgelassen: zweimal in 5 Minuten
+why_emergency|Notrufnummern kommen immer durch
+why_off|Normal geklingelt: Blockieren war aus
+why_withheld|Nummer unterdrückt
+why_foreign|Aus dem Ausland
+why_premium|Teure Sonderrufnummer
+why_fake|Keine echte Nummer
+why_unknown|Nicht in deinen Kontakten
+r_withheld|Unterdrückte Nummern
+r_withheld_sub|Anrufer, die ihre Nummer verbergen
+r_withheld_note|Kliniken und Arztpraxen unterdrücken oft ihre Nummer. „Lautlos“ ist hier die sichere Wahl.
+r_foreign|Anrufe aus dem Ausland
+r_foreign_sub|Von außerhalb deines Landes
+r_premium|Teure Sonderrufnummern
+r_premium_sub|Zum Beispiel 09-Nummern in Großbritannien
+r_fake|Nummern, die nicht echt sein können
+r_fake_sub|Erfunden, um den Anrufer zu verbergen
+r_unknown|Alle, die nicht in meinen Kontakten sind
+r_unknown_sub|Nur gespeicherte Personen klingeln
+unknown_q|Alle stoppen, die du nicht gespeichert hast?
+unknown_b|Das betrifft auch Paketdienste, deine Arztpraxis und alle, die zum ersten Mal anrufen. Sie klingeln lautlos, außer du wählst „Abweisen“. Erwartest du einen Anruf? Tippe zuerst auf der Startseite auf „Anruf erwartet?“.
+unknown_yes|Einschalten
+rules_b|Alles hier ist optional und aus, bis du es einschaltest. Deine eigenen Nummern haben immer Vorrang.
+tip_rules|Fang ohne Extras an
+tip_rules_b|Den meisten reicht die eigene Liste. Schalte ein Extra nur ein, wenn dich eine Art von Anruf immer wieder stört.
+never_miss|Nichts Wichtiges verpassen
+repeat|Wiederholte Anrufe durchlassen
+repeat_b|Wer in 5 Minuten zweimal anruft, kommt an den Extras vorbei. Erfundene und von dir blockierte Nummern nicht.
+rang|Von mir gewählte Nummern durchlassen
+rang_b|30 Tage lang nach deinem Anruf
+not_sure|Unsicher, was eingestellt ist?
+test|Nummer testen
+test_sub|Sieh, was bei einem Anruf passieren würde
+test_b|Gib eine Nummer ein und sieh, was bei einem Anruf jetzt passieren würde und warum. Nichts wird gespeichert.
+test_cut|Würde abgewiesen
+test_silent|Würde lautlos klingeln
+test_ring|Würde klingeln
+test_ring_b|Keine deiner Einstellungen würde sie stoppen
+test_off|Das Blockieren ist gerade aus, also klingelt jeder Anruf.
+countries|Länder, die anrufen dürfen
+countries_none|Keine gewählt
+countries_b|Hake Länder an, in denen du Familie, Freunde oder Arbeit hast. Ihre Anrufe klingeln weiterhin.
+countries_find|Land suchen
+add_title|Nummer blockieren
+add_one|Eine Nummer
+add_range|Beginnt mit
+add_hint|Telefonnummer
+add_hint_range|Anfang der Nummern
+add_tip|Eintippen, einfügen oder unten auswählen
+add_tip_range|Zum Beispiel blockiert 0203 812 jede Nummer, die so beginnt
+add_more|Tippe den Rest der Nummer ein
+add_short|Noch ein paar Ziffern
+add_nothing|Keine Telefonnummer zum Einfügen da
+add_emergency|Notrufnummern lassen sich nicht blockieren
+add_covers|%1$s umfasst %2$s Nummern
+add_wide|%1$s umfasst %2$s Nummern. Sicher?
+add_already|Schon blockiert
+add_was_allowed|Auf deiner Immer-erlauben-Liste. Blockieren entfernt sie dort.
+add_contact|In deinen Kontakten als %s
+add_name|Name
+add_name_hint|Optional, etwa „Werbeanruf“
+add_recent|Letzte Anrufer
+add_found|Gefundene Nummern
+add_found_b|Entferne den Haken bei Nummern, die du nicht willst.
+add_another|Weitere hinzufügen
+block_this|Nummer blockieren
+block_these|Nummern blockieren
+allow_this|Nummer immer erlauben
+allow_these|Nummern immer erlauben
+allow_title|Nummer immer erlauben
+near_title|Rufen ähnliche Nummern an?
+near_sub|Blockiere den ganzen Block, nicht nur diese
+near_count|%s Nummern
+near_less|Weniger Nummern
+near_more|Mehr Nummern
+near_block|Alle %s blockieren
+contacts_q|%s blockieren?
+contacts_b|Android behält Anrufe deiner Kontakte für sich, deshalb klingeln sie immer. Um jemand Gespeichertes zu blockieren, erlaube der App den Blick in deine Kontakte. Sie prüft nur, wer anruft, und nichts verlässt dein Handy.
+contacts_yes|Kontakte erlauben
+blocked_b|Sie klingelt hier nicht mehr.
+blocked_range_b|Keine davon klingelt hier mehr.
+blocked_many_b|Sie klingeln hier nicht mehr.
+allowed_b|Klingelt immer, egal was du sonst einschaltest.
+not_on|Gespeichert, aber noch nicht aktiv
+not_on_b|Android muss wissen, dass dies dein Anrufblocker ist, bevor er etwas stoppen kann.
+side_blocked|Blockiert
+tip_blocked|Diese Liste ist das Herz der App
+tip_blocked_b|Jede Nummer hier wird gestoppt, bevor dein Handy klingelt. Tippe auf eine, um sie zu benennen, freizugeben oder lautlos zu stellen.
+blocked_none|Noch keine Nummern blockiert
+blocked_none_b|Füge selbst eine hinzu oder tippe nach einem lästigen Anruf auf „Blockieren“.
+allowed_none|Noch niemand auf dieser Liste
+allowed_none_b|Füge deine Arztpraxis, den Pflegedienst oder die Schule deiner Kinder hinzu. Sie klingeln immer, egal was du einschaltest.
+any_of|Jede von %s Nummern
+find|Nummer oder Namen suchen
+find_none|Nichts gefunden
+number|Nummer
+range|Solche Nummern
+is_blocked|Blockiert
+is_allowed|Immer erlaubt
+is_covered|Durch einen größeren Block gesperrt
+is_neither|Nicht auf deinen Listen
+covered_by|Blockiert durch
+block_number|Nummer blockieren
+unblock|Freigeben
+stop_allowing|Nicht mehr immer erlauben
+on_ring|Wenn sie anruft
+saved_q|Ist diese Person in deinen Kontakten?
+saved_b|Android lässt gespeicherte Kontakte klingeln, außer du lässt die App sie sehen.
+save_contact|Als Kontakt speichern
+save_contact_sub|Öffnet die Kontakte-App deines Handys
+history|Verlauf
+history_none|Noch keine Anrufe von hier
+tip_calls|Zum Blockieren nach links wischen
+tip_calls_b|Oder tippe auf „Blockieren“. Bei jedem Anruf steht, warum er gestoppt oder durchgelassen wurde. Anrufe deiner Kontakte werden hier nie gespeichert.
+calls_all|Alle
+calls_stopped|Gestoppt
+calls_through|Erlaubt
+calls_none|Noch keine Anrufe
+calls_none_stopped|Noch nichts gestoppt
+calls_none_b|Ab jetzt erscheinen hier Anrufe von Nummern, die du nicht gespeichert hast.
+h_on|Du bist geschützt
+h_on_none|Füge die erste Nummer hinzu, die dich nie wieder stören soll
+h_on_both|Deine Liste und deine Extras passen auf
+h_off|Blockieren pausiert
+h_off_b|Jeder Anruf klingelt, bis du es wieder einschaltest
+h_not|Blockieren ist noch aus
+h_not_b|Einmal tippen macht dies zu deinem Anrufblocker
+h_turn_on|Blockieren einschalten
+h_last|War das ein lästiger Anruf?
+h_stopped|Zuletzt gestoppt
+wait_title|Anruf erwartet?
+wait_sub|Unbekannte eine Weile durchlassen
+wait_on|Anrufer werden durchgelassen
+wait_until|Bis %s. Deine blockierten Nummern bleiben blockiert.
+wait_stop|Stopp
+wait_hour|1 Stunde
+wait_day|Bis heute Nacht
+no_calls|Dieses Gerät kann keine Anrufe blockieren
+no_calls_b|Dafür braucht es ein Handy, das telefonieren kann
+after_title|Wer war das?
+after_more|Mehr
+after_blocked|Blockiert
+after_allowed|Immer erlaubt
+set_guard|Blockieren
+set_protect|Blockieren
+set_protect_on|Ein
+set_protect_off|Pausiert, jeder Anruf klingelt
+set_contacts|Gespeicherte Personen blockieren
+set_contacts_on|Erlaubt. Tippe, um es in den Handy-Einstellungen zu ändern.
+set_contacts_off|Kontakte klingeln immer. Tippe, um sie blockieren zu können.
+set_after|Nach einem Anruf
+set_after_q|Wenn ein Anruf einer unbekannten Nummer endet
+after_card|Karte zeigen
+after_note|Stille Meldung
+after_off|Nichts
+after_card_b|Eine Karte erscheint, damit du den Anrufer mit einem Tippen blockieren kannst.
+after_note_b|Eine lautlose Meldung mit „Blockieren“-Taste.
+after_off_b|Du kannst Anrufer weiterhin auf der Seite „Anrufe“ blockieren.
+set_notes|Meldungen
+set_tell|Gestoppte Anrufe melden
+set_tell_b|Lautlos, auf dem Sperrbildschirm ohne Nummer
+notes_off|Meldungen sind ausgeschaltet
+notes_off_b|Tippe, um sie zu erlauben
+set_history|Verlauf
+set_keep|Anrufe aufbewahren
+set_keep_b|Ältere Anrufe werden endgültig gelöscht. Deine Liste bleibt.
+keep_0|Gar nicht
+keep_30|30 Tage
+keep_90|90 Tage
+keep_365|1 Jahr
+set_look|Aussehen
+theme_system|Wie das Handy
+theme_light|Hell
+theme_dark|Dunkel
+theme_black|Schwarz
+set_lang|Sprache
+set_opening|Startanimation
+set_more|Mehr
+callguard_sub|Betrugsanrufe als Beweis aufnehmen
+update|Nach Updates suchen
+update_sub|Öffnet die Seite dieser App auf torusapps.com
+source|Quellcode
+more_apps|Weitere Apps
+privacy|Deine Privatsphäre
+privacy_sub|Was gespeichert wird und wo
+about|Über %s
+version|Version %s
+about_dev|Entwickelt von Jonathan Jackson
+about_b|Ein privater Anrufblocker, bei dem deine eigene Liste zuerst kommt. Ohne Werbung, Konto oder Internetzugriff.
+limits|Gut zu wissen
+limits_b|Die App wirkt bei normalen Telefonanrufen, nicht bei Anrufen in Apps wie WhatsApp. Nach einem Neustart beginnt das Blockieren, sobald du dein Handy zum ersten Mal entsperrt hast. Nur eine App kann gleichzeitig der Anrufblocker deines Handys sein.
+licences|Lizenzen
+licences_b|Diese App ist freie Software unter GPL-3.0. Die Angaben zu Telefonnummern stammen aus Googles libphonenumber. Android-Komponenten stammen aus dem Android Open Source Project. Beide stehen unter der Apache-Lizenz 2.0. Die Liste der vergebenen britischen Nummern stammt aus Ofcoms Nummerierungsdaten, %1$s. © Ofcom. Die Schrift Manrope steht unter der SIL Open Font License 1.1.
+erase|Alles löschen
+erase_sub|Listen, Verlauf und Einstellungen
+erase_b|Das löscht deine Listen, deinen Verlauf und deine Einstellungen von diesem Handy. Es lässt sich nicht rückgängig machen.
+erase_yes|Löschen
+bad|Deine Liste ist nicht lesbar
+bad_b|Der sichere Schlüssel, den dieses Handy dafür angelegt hat, ist weg. Das kann nach einem Zurücksetzen oder einer Reparatur passieren. Anrufe klingeln normal. Du kannst mit einer leeren Liste neu anfangen.
+bad_reset|Neu anfangen
+full|Das wurde nicht gespeichert
+full_b|Vielleicht ist der Speicher voll. Schaffe etwas Platz und ändere es dann noch einmal.
+pr_b|Wer dich anruft, geht nur dich etwas an. So wird darauf aufgepasst.
+pr_1|Sie kann nicht online gehen
+pr_1b|Die App hat keinen Internetzugriff, also verhindert Android selbst, dass sie etwas sendet
+pr_2|Deine Listen sind verschlüsselt
+pr_2b|Der Schlüssel liegt in der sicheren Hardware deines Handys und verlässt sie nie
+pr_3|Kontakte bleiben privat
+pr_3b|Anrufe von Gespeicherten werden nie erfasst, und die App sieht deine Kontakte nur mit deiner Erlaubnis
+pr_4|Der Verlauf gehört dir
+pr_4b|Er löscht sich nach der gewählten Zeit selbst, auf Wunsch sofort
+pr_5|Kein Tracking
+pr_5b|Keine Werbung, keine Konten, und niemand zählt mit
+ch_stopped|Gestoppte Anrufe
+ch_recent|Anrufe, die du blockieren kannst
+n_stopped|%s gestoppt
+n_silenced|Lautlos: %s
+n_hidden|Ein Anruf wurde gestoppt
+n_call|Anruf von %s
+n_call_sub|Lästig? Tippe auf „Blockieren“, dann klingelt sie nicht mehr.
+n_call_hidden|Anruf von unbekannter Nummer
+n_blocked|%s ist blockiert
+n_allowed|%s klingelt immer
+step_of|Schritt %1$d von %2$d
+g_skip|Überspringen
+g_start|Einrichten
+g_welcome|Ruhe, wie du sie willst
+g_welcome_b|Du bestimmst, wer dich nicht anrufen kann. Diese Anrufe werden gestoppt, bevor dein Handy einen Ton macht.
+g_add|In Sekunden blockiert
+g_add_b|Tippe eine Nummer ein, füge sie ein oder wähle einen letzten Anrufer. Du kannst auch alle Nummern mit gleichem Anfang blockieren.
+g_add_done|Dauerhaft blockiert
+g_after|Gerade ein lästiger Anruf?
+g_after_b|Endet ein Anruf einer unbekannten Nummer, erscheint eine Karte. Einmal tippen, und sie klingelt nie wieder.
+g_after_ended|Anruf beendet
+g_after_place|Manchester · Festnetz
+g_after_done|Klingelt nicht mehr
+g_extra|Geh weiter, wenn du willst
+g_extra_b|Stoppe unterdrückte, ausländische, teure oder erfundene Nummern. Das sind Extras, also alle aus, bis du sie einschaltest.
+g_safe|Wichtige Anrufe kommen durch
+g_safe_1|Arztpraxis
+g_safe_2|Schulbüro
+g_safe_b|Setze jeden auf „Immer erlauben“. Erwartest du einen Anruf? Einmal tippen lässt Unbekannte eine Weile durch.
+g_private|Nichts verlässt dein Handy
+g_private_b|Kein Konto und kein Internetzugriff. Deine Listen sind verschlüsselt und bleiben bei dir.
+su_role|Blockieren einschalten
+su_role_b|Android fragt nach deiner App für Anrufer-ID und Spam. Wähle %s und tippe auf „Als Standard festlegen“.
+su_role_1|Deine normale Telefon-App bleibt genau gleich
+su_role_2|Deine Kontakte klingeln wie gewohnt
+su_role_3|Du kannst es jederzeit ändern
+su_role_yes|Blockieren einschalten
+su_later|Das mache ich später
+su_note|Ein leiser Hinweis, wenn es wirkt
+su_note_b|Sieh, wenn ein Anruf gestoppt wurde, damit du es ändern kannst, falls es jemand war, den du kennst.
+su_note_1|Macht nie ein Geräusch
+su_note_2|Zeigt gesperrt nie eine Nummer
+su_note_yes|Meldungen erlauben
+su_note_no|Nein danke
+ready|Du bist geschützt
+ready_b|Hast du schon eine Nummer im Kopf? Füge sie jetzt hinzu, dann stört sie dich nicht mehr.
+ready_not|Fast geschafft
+ready_not_b|Du kannst deine Liste jetzt beginnen. Anrufe werden gestoppt, sobald du das Blockieren auf der Startseite einschaltest.
+ready_add|Erste Nummer blockieren
+ready_home|Zur Startseite
+help|Hilfe
+help_sub|Die Einführung und Antworten auf häufige Fragen
+help_guide|Einführung zeigen
+help_guide_sub|Die Bilder vom ersten Öffnen der App
+help_how|Wie kann ich…
+blocked_paused|Sie steht auf deiner Liste und wird gestoppt, sobald das Blockieren an ist.
+still_rings|Sie steht auf deiner Liste, aber Android lässt gespeicherte Kontakte klingeln, bis die App sie sehen darf.
+set_keep_0b|Nur die letzten 5 Minuten bleiben, um wiederholte Anrufe zu erkennen.
+why_unissued|Von Ofcom nie vergebene Nummer
+t_unissued|Ofcom hat diese Nummer nicht vergeben, sie ist also wohl gefälscht
+r_fake_note|Britische Nummern werden mit Ofcoms Liste vom %s verglichen
+r_fake_old|Die Liste ist über sechs Monate alt, deshalb klingeln Treffer lautlos, bis du die App aktualisierst.
+hours|Wann es gilt
+hours_all|Immer
+hours_some|Bestimmte Zeiten
+hours_span|%1$s bis %2$s
+hours_b|Außerhalb dieser Zeiten klingeln solche Anrufe normal.
+hours_b_all|Es gilt Tag und Nacht.
+hours_night|%1$s bis %2$s am nächsten Morgen
+from|Von
+to|Bis
+hours_dial|Gilt von %1$s bis %2$s
+ok|OK
+pat_title|Muster erkannt
+pat_yes|Alle %s blockieren
+pat_no|Nein danke
+set_lock|App-Sperre
+lk_on|App sperren
+lk_on_sub|Zum Öffnen Fingerabdruck oder Handy-PIN verlangen
+lk_when|Sperren nach Verlassen der App
+lk_now|Sofort
+lk_none|Dein Handy hat keine Displaysperre. Richte zuerst eine in den Handy-Einstellungen ein.
+lk_note|Anrufe werden auch bei gesperrter App gestoppt. Die App ist zudem in den letzten Apps verborgen.
+lk_prompt|%s entsperren
+lk_prompt_sub|Nutze Fingerabdruck oder Handy-PIN
+lk_title|%s ist gesperrt
+lk_title_b|Auf deine Anrufe wird weiter aufgepasst
+lk_open|Entsperren
+set_files|Backup und Listen
+set_files_sub|Auf ein neues Handy umziehen oder eine Nummernliste übernehmen
+fl_all|Alles
+fl_make|Backup erstellen
+fl_make_sub|Eine Datei, mit Passwort geschützt
+fl_list|Nur die Nummern
+fl_out|Meine Nummern als Liste sichern
+fl_out_sub|Für eine Tabelle. Jeder, der sie öffnet, kann sie lesen.
+fl_in|Liste übernehmen
+fl_in_sub|Aus einem anderen Blocker, einer Tabelle oder einer Textdatei
+fl_saved|Gespeichert
+fl_failed|Dort ließ es sich nicht speichern. Versuche einen anderen Ort.
+fl_empty|Es gibt noch keine Nummern zu speichern
+bk_body|Sichere Listen, Extras, Verlauf und Einstellungen in einer geschützten Datei, für ein neues Handy oder falls dieses verloren geht.
+bk_go|Speicherort wählen
+bk_saved|Backup gespeichert
+bk_warn|Bewahre das Passwort gut auf
+bk_warn_sub|Ohne es kann niemand die Datei öffnen, auch wir nicht
+bk_restore|Backup wiederherstellen
+bk_restore_sub|Alles aus einer Datei zurückholen
+bk_restore_body|Wähle deine Backup-Datei und gib dann ihr Passwort ein.
+bk_replaces|Das ersetzt alles, was jetzt in der App ist. Mach vorher ein Backup, wenn du es behalten willst.
+bk_choose|Datei wählen
+bk_replace|Ersetzen
+bk_got|Datei gewählt
+bk_got_sub|Gib jetzt ihr Passwort ein
+bk_password|Backup-Passwort
+bk_wrong|Dieses Passwort öffnet das Backup nicht.
+bk_not|Das ist kein Backup dieser App, oder es ist beschädigt. Wähle eine andere Datei.
+bk_unread|Diese Datei ließ sich nicht lesen. Versuche eine andere.
+pw_new|Neues Passwort
+pw_hint|Mindestens 8 Zeichen
+pw_again|Noch einmal eingeben
+pw_differ|Die Passwörter stimmen nicht überein
+pw_show|Passwort zeigen
+pw_hide|Passwort verbergen
+pw_0|Zu leicht zu erraten. Nimm ein längeres.
+pw_1|Geht stärker. Füge noch ein Wort hinzu.
+pw_2|Gut
+pw_3|Sehr stark
+pw_memory|Dein Handy hatte zu wenig Arbeitsspeicher. Schließe andere Apps und versuche es noch einmal.
+im_title|Liste übernehmen
+im_b|Wähle eine Datei, und die App sucht die Telefonnummern heraus. Du siehst alle, bevor etwas blockiert wird.
+im_none|In dieser Datei waren keine Telefonnummern.
+im_more|Nur die ersten %s werden gezeigt. Hole den Rest mit einer zweiten Datei.
+im_new|Entferne den Haken bei allen, die du nicht willst.
+im_have|Schon auf deinen Listen
+set_quick|Schnellzugriff
+qk_widget|Widget für den Startbildschirm
+qk_widget_sub|Zeigt deinen Schutz und wie viele Anrufe gestoppt wurden
+qk_widget_no|Halte den Startbildschirm gedrückt und wähle „Widgets“
+qk_tile|Schnelleinstellung
+qk_tile_sub|Blockieren im Feld oben am Bildschirm pausieren
+qk_tile_no|Zweimal nach unten wischen, auf den Stift tippen und „Anrufe blockieren“ hochziehen
+tile|Anrufe blockieren
+tile_off|Pausiert
+tile_not|Zum Einrichten tippen
+w_on|Geschützt
+w_none|Noch aus
+w_off|Jeder Anruf klingelt
+w_not|Zum Einschalten tippen
+w_pause_short|Pause
+w_play_short|An
+w_pause|Blockieren pausieren
+w_play|Blockieren wieder einschalten
+w_preview|12 Anrufe diese Woche gestoppt
+w_about|Sieh deinen Schutz, blockiere eine Nummer oder pausiere das Blockieren
+simple|Einfacher Modus
+simple_sub|Größere Schrift und Tasten, nur das Nötige
+simple_calls|Letzte Anrufe
+simple_numbers|Blockierte Nummern
+simple_more|Hilfe und Optionen
+simple_leave|Zurück zur vollen App
+simple_leave_sub|Zeigt wieder alle Einstellungen
+simple_yes|Ja, blockieren
+simple_unblock_q|Diese Nummer freigeben?
+simple_unblock_b|Sie kann dich dann wieder anrufen.
+simple_extras|Zusätzlicher Schutz ist an
+simple_extras_b|Er wurde in der vollen App eingerichtet
+ready_simple|Lieber größere Schrift und Tasten?
+ready_simple_sub|Zum einfachen Modus wechseln
+ready_move|Von einem anderen Handy?
+ready_move_sub|Backup wiederherstellen
+P numbers_blocked|one=Nummer blockiert|other=Nummern blockiert
+P extras_on|one=Extra eingeschaltet|other=Extras eingeschaltet
+P times|one=%s Anruf|other=%s Anrufe
+P stopped_week|one=%s Anruf diese Woche gestoppt|other=%s Anrufe diese Woche gestoppt
+P stopped_week_short|one=diese Woche gestoppt|other=diese Woche gestoppt
+P h_on_numbers|one=%s Nummer kann dich nicht anrufen|other=%s Nummern können dich nicht anrufen
+P block_n|one=%s Nummer blockieren|other=%s Nummern blockieren
+P allow_n|one=%s Nummer immer erlauben|other=%s Nummern immer erlauben
+P blocked_n|one=%s Nummer blockiert|other=%s Nummern blockiert
+P allowed_n|one=%s Nummer immer erlaubt|other=%s Nummern immer erlaubt
+P block_span|one=%s Nummer blockieren|other=%s Nummern blockieren
+P pat_b|one=%1$s blockierte Nummer beginnt mit %2$s|other=%1$s blockierte Nummern beginnen mit %2$s
+P lk_mins|one=%s Minute|other=%s Minuten
+P im_found|one=%s Nummer gefunden|other=%s Nummern gefunden
+P im_skipped|one=%s Zeile wurde ausgelassen, weil sie keine vollständige Nummer ist.|other=%s Zeilen wurden ausgelassen, weil sie keine vollständigen Nummern sind.
+P im_go|one=%s Nummer hinzufügen|other=%s Nummern hinzufügen
+P im_done|one=%s Nummer hinzugefügt|other=%s Nummern hinzugefügt
+A help_q
+- jemanden blockieren, der gerade angerufen hat?
+- einen ganzen Nummernblock sperren?
+- jemanden aus meinen Kontakten blockieren?
+- dafür sorgen, dass jemand immer durchkommt?
+- einen Unbekannten eine Weile durchlassen?
+- sehen, warum ein Anruf gestoppt wurde?
+- eine Nummer freigeben?
+- alle stoppen, die ich nicht kenne?
+- Anrufe bei WhatsApp stoppen?
+- das Blockieren pausieren?
+- eine Art von Anruf nur nachts stoppen?
+- alles auf ein neues Handy bringen?
+- Nummern aus einem anderen Blocker holen?
+- die App für jemanden einfacher machen?
+- andere aus der App fernhalten?
+A help_a
+- Tippe auf der Karte, die nach dem Anruf erscheint, auf „Blockieren“. Hast du sie geschlossen, öffne „Anrufe“ und wische den Anruf nach links.
+- Tippe auf „Nummer blockieren“, dann auf „Beginnt mit“, und gib den Anfang ein. Oder gib eine Nummer ein und tippe auf „Rufen ähnliche Nummern an?“.
+- Tippe auf „Nummer blockieren“, dann auf „Kontakte“, und wähle die Person. Android fragt, ob die App deine Kontakte sehen darf. Ohne das klingeln Gespeicherte immer.
+- Öffne „Nummern“, wähle „Immer erlauben“ und füge sie hinzu. Kein Extra kann sie stoppen.
+- Tippe auf der Startseite auf „Anruf erwartet?“ und wähle, wie lange. Von dir blockierte Nummern bleiben blockiert.
+- Öffne „Anrufe“. Bei jedem Anruf steht der Grund. Um eine Nummer vorher zu prüfen, nutze „Nummer testen“ unten bei „Extras“.
+- Öffne „Nummern“, tippe sie an und dann auf „Freigeben“.
+- Öffne „Extras“ und schalte „Alle, die nicht in meinen Kontakten sind“ ein. Sie klingeln lautlos, außer du wählst „Abweisen“.
+- Blockiere die Person in WhatsApp. Diese Anrufe laufen nicht über das Telefonsystem deines Handys, also sieht diese App sie nie.
+- Öffne „Optionen“ und schalte „Blockieren“ aus. Deine Listen bleiben für später erhalten.
+- Öffne „Extras“, schalte diese Art ein, tippe auf „Wann es gilt“ und wähle die Zeiten.
+- Öffne „Optionen“, dann „Backup und Listen“, und tippe auf „Backup erstellen“. Wähle auf dem neuen Handy nach der Einführung „Backup wiederherstellen“.
+- Speichere in der anderen App eine Liste, öffne dann „Optionen“, „Backup und Listen“ und tippe auf „Liste übernehmen“. Du siehst die Nummern, bevor etwas blockiert wird.
+- Öffne „Optionen“ und schalte „Einfacher Modus“ ein. Schrift und Tasten werden größer, und die Einstellungen sind verborgen.
+- Öffne „Optionen“ und schalte „App sperren“ ein. Sie nutzt den Fingerabdruck oder die PIN deines Handys.
+A help_simple_q
+- jemanden blockieren, der gerade angerufen hat?
+- eine Nummer freigeben?
+- das Blockieren pausieren?
+- Anrufe bei WhatsApp stoppen?
+- die anderen Einstellungen finden?
+A help_simple_a
+- Tippe auf der Karte, die nach dem Anruf erscheint, auf „Blockieren“. Hast du sie geschlossen, öffne „Letzte Anrufe“ und tippe unter der Nummer auf „Blockieren“.
+- Öffne „Blockierte Nummern“ und tippe darunter auf „Freigeben“.
+- Öffne „Hilfe und Optionen“ und schalte „Blockieren“ aus. Deine Nummern bleiben für später erhalten.
+- Blockiere die Person in WhatsApp. Diese Anrufe laufen nicht über das Telefonsystem deines Handys, also sieht diese App sie nie.
+- Öffne „Hilfe und Optionen“ und tippe auf „Zurück zur vollen App“. Den einfachen Modus findest du danach in den Optionen.

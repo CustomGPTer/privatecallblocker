@@ -1,0 +1,497 @@
+locale_tag|es
+tagline|Tu teléfono. Tus reglas.
+opening_footer|TORUS APPS  ·  SIN INTERNET
+opening_description|Abriendo %s
+share_label|Bloquear este número
+back|Atrás
+next|Siguiente
+done|Listo
+save|Guardar
+cancel|Cancelar
+close|Cerrar
+clear|Borrar
+undo|Deshacer
+paste|Pegar
+contacts|Contactos
+more|Más
+got_it|Entendido
+today|Hoy
+yesterday|Ayer
+day_time|%1$s, %2$s
+dot|%1$s · %2$s
+block|Bloquear
+always_allow|Permitir siempre
+withheld|Número oculto
+withheld_sub|Quien llamó ocultó su número
+tab_home|Inicio
+tab_blocked|Números
+tab_calls|Llamadas
+tab_rules|Extras
+tab_settings|Ajustes
+pane_empty|Elige algo para verlo aquí
+t_mobile|Móvil
+t_landline|Fijo
+t_phone|Número de teléfono
+t_free|Número gratuito
+t_premium|Tarificación especial
+t_personal|Número personal, a menudo caro
+t_shared|Número de servicio
+t_internet|Teléfono por internet
+t_company|Número de empresa
+t_short|Número corto
+t_fake|Este número no puede ser real
+act_cut|Colgar
+act_silent|En silencio
+act_cut_b|La llamada termina antes de que suene tu teléfono. Quien llama suele oír tu buzón de voz.
+act_silent_b|La llamada entra sin sonido, así que puedes verla y contestar si quieres.
+why_ok|Sonó con normalidad
+why_own|Bloqueaste este número
+why_range|Bloqueaste números como este
+why_allowed|En tu lista de permitir siempre
+why_rang|Pasó: tú habías llamado a este número
+why_waiting|Pasó: esperabas una llamada
+why_repeat|Pasó: llamó dos veces en 5 minutos
+why_emergency|Los números de emergencia siempre pasan
+why_off|Sonó con normalidad: el bloqueo estaba apagado
+why_withheld|Ocultó su número
+why_foreign|Del extranjero
+why_premium|Número de tarificación especial
+why_fake|No es un número real
+why_unknown|No está en tus contactos
+r_withheld|Números ocultos
+r_withheld_sub|Quienes ocultan su número
+r_withheld_note|Los hospitales y centros de salud suelen ocultar su número. «En silencio» es la opción más segura.
+r_foreign|Llamadas del extranjero
+r_foreign_sub|De fuera de tu país
+r_premium|Tarificación especial
+r_premium_sub|Caros, como los 09 en el Reino Unido
+r_fake|Números que no pueden ser reales
+r_fake_sub|Inventados para ocultar quién llama
+r_unknown|Quien no esté en mis contactos
+r_unknown_sub|Solo suenan las personas guardadas
+unknown_q|¿Detener a todos los que no has guardado?
+unknown_b|Eso incluye repartidores, tu centro de salud y cualquiera que llame por primera vez. Sonarán en silencio salvo que elijas «Colgar». ¿Esperas una llamada? Toca antes «¿Esperas una llamada?» en la página de inicio.
+unknown_yes|Activar
+rules_b|Son opcionales y están apagados hasta que los actives. Los números que tú eliges siempre van primero.
+tip_rules|Empieza sin ninguno
+tip_rules_b|A la mayoría le basta con su propia lista. Añade un extra solo si un tipo de llamada te sigue molestando.
+never_miss|No pierdas las llamadas importantes
+repeat|Dejar pasar a quien insiste
+repeat_b|Llamar dos veces en 5 minutos supera los extras, pero no desde un número inventado o que hayas bloqueado
+rang|Dejar pasar números a los que llamé
+rang_b|Durante 30 días después de llamarlos
+not_sure|¿No recuerdas qué activaste?
+test|Probar un número
+test_sub|Mira qué pasaría si llamara
+test_b|Escribe un número para ver qué pasaría si te llamara ahora, y por qué. No se guarda nada.
+test_cut|Se colgaría
+test_silent|Sonaría en silencio
+test_ring|Sonaría
+test_ring_b|Nada de lo que has activado lo detendría
+test_off|El bloqueo está apagado ahora, así que sonarán todas las llamadas.
+countries|Países que pueden llamar
+countries_none|Ninguno elegido
+countries_b|Marca los lugares donde tienes familia, amigos o trabajo. Sus llamadas seguirán sonando.
+countries_find|Buscar un país
+add_title|Bloquear un número
+add_one|Un número
+add_range|Empieza por
+add_hint|Número de teléfono
+add_hint_range|Cómo empiezan
+add_tip|Escríbelo, pégalo o elígelo abajo
+add_tip_range|Por ejemplo, 0203 812 bloquea todos los números que empiezan así
+add_more|Escribe el resto del número
+add_short|Añade algunas cifras más
+add_nothing|No hay ningún número que pegar
+add_emergency|Los números de emergencia no se pueden bloquear
+add_covers|%1$s abarca %2$s números
+add_wide|%1$s abarca %2$s números. ¿Seguro?
+add_already|Ya está bloqueado
+add_was_allowed|Está en tu lista de permitir siempre. Al bloquearlo, sale de ella.
+add_contact|En tus contactos como %s
+add_name|Nombre
+add_name_hint|Opcional, como «Vendedor»
+add_recent|Llamadas recientes
+add_found|Números encontrados
+add_found_b|Desmarca los que quieras dejar en paz.
+add_another|Añadir otro
+block_this|Bloquear este número
+block_these|Bloquear estos números
+allow_this|Permitir siempre este número
+allow_these|Permitir siempre estos números
+allow_title|Permitir siempre un número
+near_title|¿Llaman desde números parecidos?
+near_sub|Bloquea toda la serie, no solo este
+near_count|%s números
+near_less|Menos números
+near_more|Más números
+near_block|Bloquear los %s
+contacts_q|¿Bloquear a %s?
+contacts_b|Android se reserva las llamadas de tus contactos, por eso siempre suenan. Para bloquear a alguien guardado, deja que la app vea tus contactos. Solo mira quién llama y nada sale de tu teléfono.
+contacts_yes|Permitir contactos
+blocked_b|No volverá a sonar en este teléfono.
+blocked_range_b|Ninguno volverá a sonar en este teléfono.
+blocked_many_b|No volverán a sonar en este teléfono.
+allowed_b|Siempre sonará, actives lo que actives.
+not_on|Guardado, pero el bloqueo sigue apagado
+not_on_b|Android necesita saber que esta es tu app de bloqueo antes de poder detener nada.
+side_blocked|Bloqueados
+tip_blocked|Esta lista es el corazón de la app
+tip_blocked_b|Cada número de aquí se detiene antes de que suene tu teléfono. Toca uno para ponerle nombre, desbloquearlo o hacer que suene en silencio.
+blocked_none|Aún no hay números bloqueados
+blocked_none_b|Añade uno o toca «Bloquear» tras una llamada molesta.
+allowed_none|Aún no hay nadie en esta lista
+allowed_none_b|Añade tu centro de salud, un cuidador o el colegio de tus hijos. Siempre sonarán, actives lo que actives.
+any_of|Cualquiera de %s números
+find|Buscar un número o nombre
+find_none|No hay resultados
+number|Número
+range|Números como este
+is_blocked|Bloqueado
+is_allowed|Siempre permitido
+is_covered|Bloqueado por una serie mayor
+is_neither|No está en tus listas
+covered_by|Bloqueado por
+block_number|Bloquear este número
+unblock|Desbloquear
+stop_allowing|Dejar de permitir siempre
+on_ring|Cuando llame
+saved_q|¿Está esta persona en tus contactos?
+saved_b|Android deja sonar a los contactos guardados, salvo que permitas a la app verlos.
+save_contact|Guardar en contactos
+save_contact_sub|Abre la app de contactos del teléfono
+history|Historial
+history_none|Aún no hay llamadas de aquí
+tip_calls|Desliza a la izquierda para bloquear
+tip_calls_b|O toca «Bloquear». Cada llamada muestra por qué se detuvo o pasó. Las de tus contactos nunca se guardan aquí.
+calls_all|Todas
+calls_stopped|Detenidas
+calls_through|Pasaron
+calls_none|Aún no hay llamadas
+calls_none_stopped|Aún no se ha detenido nada
+calls_none_b|Desde ahora aparecen aquí las llamadas de números que no has guardado.
+h_on|Estás protegido
+h_on_none|Añade el primer número del que no quieres volver a saber
+h_on_both|Tu lista y tus extras están de guardia
+h_off|Bloqueo en pausa
+h_off_b|Sonarán todas las llamadas hasta que lo reactives
+h_not|El bloqueo aún no está activo
+h_not_b|Un toque la convierte en tu app de bloqueo
+h_turn_on|Activar el bloqueo
+h_last|¿Era una llamada molesta?
+h_stopped|Últimas detenidas
+wait_title|¿Esperas una llamada?
+wait_sub|Deja pasar a desconocidos un rato
+wait_on|Dejando pasar las llamadas
+wait_until|Hasta %s. Tus números bloqueados siguen bloqueados.
+wait_stop|Parar
+wait_hour|1 hora
+wait_day|El resto del día
+no_calls|Este dispositivo no puede bloquear llamadas
+no_calls_b|Hace falta un teléfono que haga y reciba llamadas
+after_title|¿Quién era?
+after_more|Más
+after_blocked|Bloqueado
+after_allowed|Siempre permitido
+set_guard|Bloqueo
+set_protect|Bloqueo
+set_protect_on|Activado
+set_protect_off|En pausa: suenan todas las llamadas
+set_contacts|Bloquear a personas guardadas
+set_contacts_on|Permitido. Toca para cambiarlo en los ajustes del teléfono.
+set_contacts_off|Los contactos siempre suenan. Toca para poder bloquearlos.
+set_after|Después de una llamada
+set_after_q|Al terminar una llamada de un número desconocido
+after_card|Mostrar la tarjeta
+after_note|Aviso silencioso
+after_off|Nada
+after_card_b|Aparece una tarjeta para bloquear a quien llamó con un toque.
+after_note_b|Un aviso silencioso con un botón «Bloquear».
+after_off_b|Aún puedes bloquear desde la página Llamadas.
+set_notes|Avisos
+set_tell|Avisarme al detener una llamada
+set_tell_b|En silencio y sin mostrar el número con la pantalla bloqueada
+notes_off|Los avisos están desactivados
+notes_off_b|Toca para permitirlos
+set_history|Historial
+set_keep|Conservar las llamadas
+set_keep_b|Las más antiguas se borran para siempre. Tu lista no cambia.
+keep_0|No guardar
+keep_30|30 días
+keep_90|90 días
+keep_365|1 año
+set_look|Aspecto
+theme_system|Como el teléfono
+theme_light|Claro
+theme_dark|Oscuro
+theme_black|Negro
+set_lang|Idioma
+set_opening|Animación de inicio
+set_more|Más
+callguard_sub|Graba las llamadas de estafa como prueba
+update|Buscar actualizaciones
+update_sub|Abre la página de esta app en torusapps.com
+source|Código fuente
+more_apps|Más apps
+privacy|Tu privacidad
+privacy_sub|Qué se guarda y dónde
+about|Acerca de %s
+version|Versión %s
+about_dev|Desarrollada por Jonathan Jackson
+about_b|Un bloqueador de llamadas privado que pone tu lista primero. Sin anuncios, sin cuenta y sin permiso de internet.
+limits|Conviene saber
+limits_b|Funciona con llamadas normales, no con las de apps como WhatsApp. Tras reiniciar, el bloqueo empieza cuando desbloqueas el teléfono por primera vez. Solo una app a la vez puede bloquear las llamadas del teléfono.
+licences|Licencias
+licences_b|Esta app es software libre con licencia GPL-3.0. Los datos de los números vienen de libphonenumber, de Google. Los componentes de Android son del Android Open Source Project. Ambos tienen licencia Apache 2.0. La lista de números británicos en uso procede de los datos de numeración de Ofcom, %1$s. © Ofcom. La tipografía Manrope tiene licencia SIL Open Font License 1.1.
+erase|Borrar todo
+erase_sub|Tus listas, tu historial y tus ajustes
+erase_b|Esto borra tus listas, tu historial y tus ajustes de este teléfono. No se puede deshacer.
+erase_yes|Borrar
+bad|No se puede leer tu lista
+bad_b|La clave segura que este teléfono creó para ella ya no está, algo que puede pasar tras restablecerlo o repararlo. Las llamadas sonarán con normalidad. Puedes empezar de nuevo con una lista vacía.
+bad_reset|Empezar de nuevo
+full|No se ha guardado
+full_b|Quizá el teléfono no tenga espacio. Libera un poco y vuelve a hacer el cambio.
+pr_b|Quién te llama es asunto tuyo. Así se cuida.
+pr_1|No puede conectarse
+pr_1b|La app no tiene permiso de internet, así que Android mismo le impide enviar nada
+pr_2|Tus listas están cifradas
+pr_2b|La clave está en el hardware seguro del teléfono y nunca sale de él
+pr_3|Tus contactos son privados
+pr_3b|Las llamadas de personas guardadas nunca se registran, y la app solo ve tus contactos si lo permites
+pr_4|El historial es tuyo
+pr_4b|Se borra solo pasado el tiempo que elijas, o al momento si lo prefieres
+pr_5|Sin rastreo
+pr_5b|Sin anuncios, sin cuentas y sin nada que cuente lo que haces
+ch_stopped|Llamadas detenidas
+ch_recent|Llamadas que puedes bloquear
+n_stopped|%s detenido
+n_silenced|En silencio: %s
+n_hidden|Se detuvo una llamada
+n_call|Llamada de %s
+n_call_sub|¿Molesta? Toca «Bloquear» y no volverá a sonar.
+n_call_hidden|Llamada de un número desconocido
+n_blocked|%s está bloqueado
+n_allowed|%s siempre sonará
+step_of|Paso %1$d de %2$d
+g_skip|Saltar
+g_start|Configurar
+g_welcome|Tranquilidad, a tu manera
+g_welcome_b|Tú eliges quién no puede llamarte. Esas llamadas se detienen antes de que tu teléfono haga un sonido.
+g_add|Bloquea un número en segundos
+g_add_b|Escríbelo, pégalo o elige una llamada reciente. También puedes bloquear todos los números que empiezan igual.
+g_add_done|Bloqueado para siempre
+g_after|¿Acabas de recibir una llamada molesta?
+g_after_b|Al terminar la llamada de un número desconocido aparece una tarjeta. Un toque y no volverá a sonar.
+g_after_ended|Llamada finalizada
+g_after_place|Manchester · Fijo
+g_after_done|No volverá a sonar
+g_extra|Ve más allá si quieres
+g_extra_b|Detén números ocultos, extranjeros, caros o inventados. Son extras, así que están apagados hasta que tú digas.
+g_safe|Las llamadas importantes pasan
+g_safe_1|Centro de salud
+g_safe_2|Secretaría del colegio
+g_safe_b|Añade a quien quieras a «Permitir siempre». ¿Esperas una llamada? Un toque deja pasar a desconocidos un rato.
+g_private|Nada sale de tu teléfono
+g_private_b|Sin cuenta y sin permiso de internet. Tus listas están cifradas y se quedan contigo.
+su_role|Activa el bloqueo
+su_role_b|Android te preguntará por tu app de identificación de llamadas y spam. Elige %s y toca «Establecer como predeterminada».
+su_role_1|Tu app de teléfono sigue exactamente igual
+su_role_2|Tus contactos siguen sonando como siempre
+su_role_3|Puedes cambiar de idea cuando quieras
+su_role_yes|Activar el bloqueo
+su_later|Lo haré más tarde
+su_note|Un aviso discreto cuando funciona
+su_note_b|Mira cuándo se ha detenido una llamada, para corregirlo si era alguien que conoces.
+su_note_1|Nunca hace ruido
+su_note_2|Nunca muestra un número con la pantalla bloqueada
+su_note_yes|Permitir avisos
+su_note_no|No, gracias
+ready|Estás protegido
+ready_b|¿Ya tienes un número en mente? Añádelo ahora y no te molestará más.
+ready_not|Casi listo
+ready_not_b|Puedes empezar tu lista ahora. Las llamadas se detendrán cuando actives el bloqueo en la página de inicio.
+ready_add|Bloquear mi primer número
+ready_home|Ir a la página de inicio
+help|Ayuda
+help_sub|La guía y respuestas a dudas comunes
+help_guide|Ver la guía
+help_guide_sub|Las imágenes que viste al abrir la app por primera vez
+help_how|¿Cómo puedo…
+blocked_paused|Está en tu lista. Se detendrá en cuanto el bloqueo esté activo.
+still_rings|Está en tu lista, pero Android deja sonar a los contactos guardados hasta que permitas a la app verlos.
+set_keep_0b|Solo se guardan los últimos 5 minutos, para notar si alguien llama dos veces.
+why_unissued|Número no asignado por Ofcom
+t_unissued|Ofcom no ha asignado este número, así que probablemente es falso
+r_fake_note|Los números británicos se comprueban con la lista de Ofcom del %s
+r_fake_old|Esa lista tiene más de seis meses, así que las coincidencias suenan en silencio hasta que actualices la app.
+hours|Cuándo funciona
+hours_all|Siempre
+hours_some|A ciertas horas
+hours_span|De %1$s a %2$s
+hours_b|Fuera de estas horas, estas llamadas suenan con normalidad.
+hours_b_all|Funciona día y noche.
+hours_night|De %1$s a %2$s de la mañana siguiente
+from|Desde
+to|Hasta
+hours_dial|Funciona de %1$s a %2$s
+ok|Aceptar
+pat_title|Hemos visto un patrón
+pat_yes|Bloquear los %s
+pat_no|No, gracias
+set_lock|Bloqueo de la app
+lk_on|Proteger la app
+lk_on_sub|Pide tu huella o el PIN del teléfono para abrirla
+lk_when|Proteger al salir de la app
+lk_now|Al momento
+lk_none|Tu teléfono no tiene bloqueo de pantalla. Pon uno antes en los ajustes del teléfono.
+lk_note|Las llamadas se siguen deteniendo con la app cerrada. Además, no se ve en las apps recientes.
+lk_prompt|Abrir %s
+lk_prompt_sub|Usa tu huella o el PIN del teléfono
+lk_title|%s está protegida
+lk_title_b|Tus llamadas siguen vigiladas
+lk_open|Desbloquear
+set_files|Copia y listas
+set_files_sub|Pasa a otro teléfono o trae una lista de números
+fl_all|Todo
+fl_make|Hacer una copia
+fl_make_sub|Un archivo protegido con contraseña
+fl_list|Solo los números
+fl_out|Guardar mis números en una lista
+fl_out_sub|Para una hoja de cálculo. Quien la abra podrá leerla.
+fl_in|Traer una lista
+fl_in_sub|De otra app, una hoja de cálculo o un archivo de texto
+fl_saved|Guardado
+fl_failed|No se pudo guardar ahí. Prueba en otro sitio.
+fl_empty|Aún no hay números que guardar
+bk_body|Guarda tus listas, extras, historial y ajustes en un archivo protegido, para otro teléfono o por si pierdes este.
+bk_go|Elegir dónde guardarla
+bk_saved|Copia guardada
+bk_warn|Guarda bien la contraseña
+bk_warn_sub|Nadie puede abrir el archivo sin ella, ni siquiera nosotros
+bk_restore|Restaurar una copia
+bk_restore_sub|Recupera todo desde un archivo
+bk_restore_body|Elige tu copia y escribe la contraseña que le pusiste.
+bk_replaces|Esto sustituye todo lo que hay ahora en la app. Haz antes una copia si quieres conservarlo.
+bk_choose|Elegir el archivo
+bk_replace|Sustituir y restaurar
+bk_got|Archivo elegido
+bk_got_sub|Ahora escribe su contraseña
+bk_password|Contraseña de la copia
+bk_wrong|Esa contraseña no abre esta copia.
+bk_not|No es una copia de esta app o está dañada. Elige otro archivo.
+bk_unread|No se pudo leer ese archivo. Prueba con otro.
+pw_new|Contraseña nueva
+pw_hint|Al menos 8 caracteres
+pw_again|Escríbela otra vez
+pw_differ|Las contraseñas no coinciden
+pw_show|Mostrar contraseña
+pw_hide|Ocultar contraseña
+pw_0|Demasiado fácil. Prueba con algo más largo.
+pw_1|Podría ser más fuerte. Añade otra palabra.
+pw_2|Buena
+pw_3|Muy fuerte
+pw_memory|El teléfono se quedó sin memoria. Cierra otras apps e inténtalo de nuevo.
+im_title|Traer una lista
+im_b|Elige un archivo y la app buscará los números. Los verás todos antes de bloquear nada.
+im_none|No se encontraron números en ese archivo.
+im_more|Solo se muestran los primeros %s. Trae el resto con otro archivo.
+im_new|Desmarca los que no quieras.
+im_have|Ya está en tus listas
+set_quick|Accesos directos
+qk_widget|Widget de inicio
+qk_widget_sub|Muestra que estás protegido y cuántas llamadas se detuvieron
+qk_widget_no|Mantén pulsada la pantalla de inicio y elige Widgets
+qk_tile|Botón de ajustes rápidos
+qk_tile_sub|Pausa el bloqueo desde el panel de arriba
+qk_tile_no|Desliza dos veces hacia abajo, toca el lápiz y arrastra «Bloqueo de llamadas» hacia arriba
+tile|Bloqueo de llamadas
+tile_off|En pausa
+tile_not|Toca para configurar
+w_on|Protegido
+w_none|Sin activar
+w_off|Sonarán todas las llamadas
+w_not|Toca para activarlo
+w_pause_short|Pausar
+w_play_short|Activar
+w_pause|Pausar el bloqueo
+w_play|Volver a activar el bloqueo
+w_preview|12 llamadas detenidas esta semana
+w_about|Mira que estás protegido, bloquea un número o pausa el bloqueo
+simple|Modo sencillo
+simple_sub|Letra y botones grandes, solo con lo necesario
+simple_calls|Llamadas recientes
+simple_numbers|Números bloqueados
+simple_more|Ayuda y ajustes
+simple_leave|Volver a la app completa
+simple_leave_sub|Vuelve a mostrar todos los ajustes
+simple_yes|Sí, bloquear
+simple_unblock_q|¿Desbloquear este número?
+simple_unblock_b|Podrá volver a llamarte.
+simple_extras|Protección extra activada
+simple_extras_b|Se configuró en la app completa
+ready_simple|¿Prefieres letra y botones grandes?
+ready_simple_sub|Cambiar al modo sencillo
+ready_move|¿Vienes de otro teléfono?
+ready_move_sub|Restaurar una copia
+P numbers_blocked|one=número bloqueado|other=números bloqueados
+P extras_on|one=extra activado|other=extras activados
+P times|one=%s llamada|other=%s llamadas
+P stopped_week|one=%s llamada detenida esta semana|other=%s llamadas detenidas esta semana
+P stopped_week_short|one=detenida esta semana|other=detenidas esta semana
+P h_on_numbers|one=%s número no puede llamarte|other=%s números no pueden llamarte
+P block_n|one=Bloquear %s número|other=Bloquear %s números
+P allow_n|one=Permitir siempre %s número|other=Permitir siempre %s números
+P blocked_n|one=%s número bloqueado|other=%s números bloqueados
+P allowed_n|one=%s número siempre permitido|other=%s números siempre permitidos
+P block_span|one=Bloquear %s número|other=Bloquear %s números
+P pat_b|one=%1$s número bloqueado empieza por %2$s|other=%1$s números bloqueados empiezan por %2$s
+P lk_mins|one=%s minuto|other=%s minutos
+P im_found|one=%s número encontrado|other=%s números encontrados
+P im_skipped|one=Se omitió %s línea porque no es un número completo.|other=Se omitieron %s líneas porque no son números completos.
+P im_go|one=Añadir %s número|other=Añadir %s números
+P im_done|one=%s número añadido|other=%s números añadidos
+A help_q
+- bloquear a quien me acaba de llamar?
+- bloquear toda una serie de números?
+- bloquear a alguien de mis contactos?
+- hacer que alguien siempre pase?
+- dejar pasar a un desconocido un rato?
+- saber por qué se detuvo una llamada?
+- desbloquear un número?
+- detener a todos los que no conozco?
+- detener las llamadas de WhatsApp?
+- pausar el bloqueo?
+- bloquear un tipo de llamada solo de noche?
+- pasar todo a otro teléfono?
+- traer números de otra app de bloqueo?
+- hacer la app más fácil para alguien?
+- impedir que otros abran la app?
+A help_a
+- Toca «Bloquear» en la tarjeta que aparece tras la llamada. Si la cerraste, abre Llamadas y desliza esa llamada a la izquierda.
+- Toca «Bloquear un número», luego «Empieza por», y escribe cómo empiezan. O escribe uno y toca «¿Llaman desde números parecidos?».
+- Toca «Bloquear un número», luego «Contactos», y elige a la persona. Android preguntará si la app puede ver tus contactos. Sin eso, las personas guardadas siempre suenan.
+- Abre Números, elige «Permitir siempre» y añádelo. Ningún extra puede detenerlo.
+- Toca «¿Esperas una llamada?» en la página de inicio y elige cuánto tiempo. Los números que bloqueaste siguen bloqueados.
+- Abre Llamadas. Cada llamada muestra su motivo. Para comprobar un número antes de que llame, usa «Probar un número», al final de Extras.
+- Abre Números, tócalo y luego toca «Desbloquear».
+- Abre Extras y activa «Quien no esté en mis contactos». Sonarán en silencio, salvo que elijas «Colgar».
+- Bloquea a la persona dentro de WhatsApp. Sus llamadas no pasan por el sistema del teléfono, así que esta app no las ve.
+- Abre Ajustes y apaga «Bloqueo». Tus listas se conservan para cuando lo reactives.
+- Abre Extras, activa ese tipo de llamada, toca «Cuándo funciona» y elige las horas.
+- Abre Ajustes, luego «Copia y listas», y toca «Hacer una copia». En el teléfono nuevo, elige «Restaurar una copia» al terminar la guía.
+- Guarda una lista en la otra app, abre Ajustes, «Copia y listas», y toca «Traer una lista». Verás los números antes de bloquear nada.
+- Abre Ajustes y activa «Modo sencillo». Tiene letra y botones más grandes y oculta los ajustes.
+- Abre Ajustes y activa «Proteger la app». Usa la huella o el PIN que ya tiene tu teléfono.
+A help_simple_q
+- bloquear a quien me acaba de llamar?
+- desbloquear un número?
+- pausar el bloqueo?
+- detener las llamadas de WhatsApp?
+- encontrar los demás ajustes?
+A help_simple_a
+- Toca «Bloquear» en la tarjeta que aparece tras la llamada. Si la cerraste, abre «Llamadas recientes» y toca «Bloquear» bajo el número.
+- Abre «Números bloqueados» y toca «Desbloquear» debajo.
+- Abre «Ayuda y ajustes» y apaga «Bloqueo». Tus números se conservan para cuando lo reactives.
+- Bloquea a la persona dentro de WhatsApp. Sus llamadas no pasan por el sistema del teléfono, así que esta app no las ve.
+- Abre «Ayuda y ajustes» y toca «Volver a la app completa». Puedes volver al modo sencillo desde Ajustes.

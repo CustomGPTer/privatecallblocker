@@ -1,0 +1,497 @@
+locale_tag|tr
+tagline|Senin telefonun. Senin kuralların.
+opening_footer|TORUS APPS  ·  İNTERNETSİZ
+opening_description|%s açılıyor
+share_label|Bu numarayı engelle
+back|Geri
+next|İleri
+done|Bitti
+save|Kaydet
+cancel|İptal
+close|Kapat
+clear|Temizle
+undo|Geri al
+paste|Yapıştır
+contacts|Kişiler
+more|Daha fazla
+got_it|Anladım
+today|Bugün
+yesterday|Dün
+day_time|%1$s, %2$s
+dot|%1$s · %2$s
+block|Engelle
+always_allow|Hep izin ver
+withheld|Gizli numara
+withheld_sub|Arayan numarasını gizledi
+tab_home|Ana sayfa
+tab_blocked|Numaralar
+tab_calls|Aramalar
+tab_rules|Ekler
+tab_settings|Ayarlar
+pane_empty|Burada görmek için bir şey seç
+t_mobile|Cep
+t_landline|Sabit hat
+t_phone|Telefon numarası
+t_free|Ücretsiz hat
+t_premium|Ücretli hat
+t_personal|Kişisel numara, genelde pahalı
+t_shared|Hizmet numarası
+t_internet|İnternet telefonu
+t_company|Şirket numarası
+t_short|Kısa numara
+t_fake|Bu numara gerçek olamaz
+act_cut|Reddet
+act_silent|Sessiz
+act_cut_b|Arama, telefonun çalmadan sonlandırılır. Arayan genelde sesli mesajını duyar.
+act_silent_b|Arama sessizce gelir, yani görebilir ve istersen açabilirsin.
+why_ok|Normal çaldı
+why_own|Bu numarayı engelledin
+why_range|Bunun gibi numaraları engelledin
+why_allowed|Hep izin ver listende
+why_rang|Geçti: bu numarayı aramıştın
+why_waiting|Geçti: arama bekliyordun
+why_repeat|Geçti: 5 dakikada iki kez aradı
+why_emergency|Acil numaralar hep geçer
+why_off|Normal çaldı: engelleme kapalıydı
+why_withheld|Numarasını gizledi
+why_foreign|Yurt dışından
+why_premium|Ücretli hat
+why_fake|Gerçek numara değil
+why_unknown|Kişilerinde yok
+r_withheld|Gizli numaralar
+r_withheld_sub|Numarasını gizleyenler
+r_withheld_note|Hastaneler ve klinikler sık sık numara gizler. “Sessiz” daha güvenli seçimdir.
+r_foreign|Yurt dışı aramaları
+r_foreign_sub|Ülkenin dışından
+r_premium|Ücretli hatlar
+r_premium_sub|Pahalı, örneğin İngiltere’deki 09’lar
+r_fake|Gerçek olamayacak numaralar
+r_fake_sub|Arayanı gizlemek için uydurulmuş
+r_unknown|Kişilerimde olmayan herkes
+r_unknown_sub|Yalnızca kayıtlı kişiler çalar
+unknown_q|Kaydetmediğin herkes durdurulsun mu?
+unknown_b|Buna kuryeler, doktorun ve ilk kez arayan herkes dahil. “Reddet”i seçmedikçe sessiz çalarlar. Arama mı bekliyorsun? Önce ana sayfada “Arama mı bekliyorsun?” seçeneğine dokun.
+unknown_yes|Aç
+rules_b|Bunlar isteğe bağlıdır ve sen açana kadar kapalıdır. Kendi seçtiğin numaralar hep önce gelir.
+tip_rules|Eksiz başla
+tip_rules_b|Çoğu kişiye kendi listesi yeter. Yalnızca bir arama türü rahatsız etmeyi sürdürürse ek aç.
+never_miss|Önemli aramayı kaçırma
+repeat|Tekrar arayanları geçir
+repeat_b|5 dakikada iki kez aramak ekleri geçer, ama uydurma veya engellediğin bir numaradan geçmez
+rang|Aradığım numaraları geçir
+rang_b|Aramandan sonra 30 gün boyunca
+not_sure|Ne ayarladığından emin değil misin?
+test|Numara dene
+test_sub|Arasa ne olacağını gör
+test_b|Şimdi arasa ne olacağını ve nedenini görmek için bir numara yaz. Hiçbir şey kaydedilmez.
+test_cut|Reddedilirdi
+test_silent|Sessiz çalardı
+test_ring|Çalardı
+test_ring_b|Ayarladığın hiçbir şey onu durdurmaz
+test_off|Engelleme şu an kapalı, yani her arama çalar.
+countries|Arayabilecek ülkeler
+countries_none|Seçilmedi
+countries_b|Ailenin, arkadaşlarının veya işinin olduğu yerleri işaretle. Onların aramaları çalmaya devam eder.
+countries_find|Ülke ara
+add_title|Numara engelle
+add_one|Tek numara
+add_range|Şöyle başlayan
+add_hint|Telefon numarası
+add_hint_range|Nasıl başlıyorlar
+add_tip|Yaz, yapıştır veya aşağıdan seç
+add_tip_range|Örneğin 0203 812, böyle başlayan her numarayı engeller
+add_more|Numaranın kalanını yaz
+add_short|Birkaç rakam daha ekle
+add_nothing|Yapıştırılacak numara yok
+add_emergency|Acil numaralar engellenemez
+add_covers|%1$s, %2$s numarayı kapsar
+add_wide|%1$s, %2$s numarayı kapsar. Emin misin?
+add_already|Zaten engelli
+add_was_allowed|Hep izin ver listende. Engellersen oradan çıkar.
+add_contact|Kişilerinde %s olarak kayıtlı
+add_name|Ad
+add_name_hint|İsteğe bağlı, örneğin “Reklam”
+add_recent|Son arayanlar
+add_found|Bulunan numaralar
+add_found_b|Dokunmak istemediklerinin işaretini kaldır.
+add_another|Bir tane daha ekle
+block_this|Bu numarayı engelle
+block_these|Bu numaraları engelle
+allow_this|Bu numaraya hep izin ver
+allow_these|Bu numaralara hep izin ver
+allow_title|Numaraya hep izin ver
+near_title|Benzer numaralardan mı arıyorlar?
+near_sub|Yalnızca bunu değil, tüm diziyi engelle
+near_count|%s numara
+near_less|Daha az numara
+near_more|Daha çok numara
+near_block|%s numarayı engelle
+contacts_q|%s engellensin mi?
+contacts_b|Android, kişilerinden gelen aramaları kendine saklar, bu yüzden hep çalarlar. Kayıtlı birini engellemek için uygulamanın kişilerini görmesine izin ver. Yalnızca kimin aradığına bakar ve telefonundan hiçbir şey çıkmaz.
+contacts_yes|Kişilere izin ver
+blocked_b|Bu telefonda bir daha çalmayacak.
+blocked_range_b|Hiçbiri bir daha çalmayacak.
+blocked_many_b|Bu telefonda bir daha çalmayacaklar.
+allowed_b|Ne açarsan aç, bu hep çalar.
+not_on|Kaydedildi, ama engelleme henüz kapalı
+not_on_b|Bir şeyi durdurabilmesi için Android’in bunun arama engelleyicin olduğunu bilmesi gerekir.
+side_blocked|Engelli
+tip_blocked|Bu liste uygulamanın kalbidir
+tip_blocked_b|Buradaki her numara telefonun çalmadan durdurulur. Adlandırmak, engeli kaldırmak veya sessize almak için birine dokun.
+blocked_none|Henüz engelli numara yok
+blocked_none_b|Kendin ekle veya rahatsız edici bir aramadan sonra “Engelle”ye dokun.
+allowed_none|Bu listede henüz kimse yok
+allowed_none_b|Doktorunu, bakıcını veya çocuğunun okulunu ekle. Ne açarsan aç, hep çalarlar.
+any_of|%s numaradan herhangi biri
+find|Numara veya ad ara
+find_none|Eşleşen yok
+number|Numara
+range|Bunun gibi numaralar
+is_blocked|Engelli
+is_allowed|Hep izinli
+is_covered|Daha geniş bir diziyle engelli
+is_neither|Listelerinde değil
+covered_by|Engelleme nedeni
+block_number|Bu numarayı engelle
+unblock|Engeli kaldır
+stop_allowing|Hep izin vermeyi bırak
+on_ring|Aradığında
+saved_q|Bu kişi rehberinde mi?
+saved_b|Uygulamanın görmesine izin vermedikçe Android kayıtlı kişilerin çalmasına izin verir.
+save_contact|Kişilere kaydet
+save_contact_sub|Telefonunun kişiler uygulamasını açar
+history|Geçmiş
+history_none|Buradan henüz arama yok
+tip_calls|Engellemek için sola kaydır
+tip_calls_b|Veya “Engelle”ye dokun. Her aramada neden durdurulduğu veya geçtiği yazar. Kişilerinden gelen aramalar burada asla tutulmaz.
+calls_all|Tümü
+calls_stopped|Durdurulan
+calls_through|Geçen
+calls_none|Henüz arama yok
+calls_none_stopped|Henüz durdurulan yok
+calls_none_b|Kaydetmediğin numaralardan gelen aramalar artık burada görünür.
+h_on|Korunuyorsun
+h_on_none|Bir daha duymak istemediğin ilk numarayı ekle
+h_on_both|Listen ve eklerin nöbette
+h_off|Engelleme duraklatıldı
+h_off_b|Yeniden açana kadar her arama çalar
+h_not|Engelleme henüz açık değil
+h_not_b|Tek dokunuşla arama engelleyicin olsun
+h_turn_on|Engellemeyi aç
+h_last|Bu rahatsız edici miydi?
+h_stopped|Son durdurulanlar
+wait_title|Arama mı bekliyorsun?
+wait_sub|Bilinmeyenleri bir süre geçir
+wait_on|Arayanlar geçiyor
+wait_until|Bitiş: %s. Engellediklerin engelli kalır.
+wait_stop|Durdur
+wait_hour|1 saat
+wait_day|Bugün boyunca
+no_calls|Bu cihaz arama engelleyemez
+no_calls_b|Arama yapıp alabilen bir telefon gerekir
+after_title|Kimdi bu?
+after_more|Daha fazla
+after_blocked|Engellendi
+after_allowed|Hep izinli
+set_guard|Engelleme
+set_protect|Engelleme
+set_protect_on|Açık
+set_protect_off|Duraklatıldı, her arama çalar
+set_contacts|Kayıtlı kişileri engelleme
+set_contacts_on|İzin verildi. Telefon ayarlarından değiştirmek için dokun.
+set_contacts_off|Kişiler hep çalar. Engelleyebilmek için dokun.
+set_after|Aramadan sonra
+set_after_q|Bilinmeyen bir numaradan gelen arama bitince
+after_card|Kartı göster
+after_note|Sessiz bildirim
+after_off|Hiçbir şey
+after_card_b|Arayanı tek dokunuşla engelleyebilmen için bir kart çıkar.
+after_note_b|“Engelle” düğmeli sessiz bir bildirim.
+after_off_b|Aramalar sayfasından yine engelleyebilirsin.
+set_notes|Bildirimler
+set_tell|Arama durdurulunca haber ver
+set_tell_b|Sessizdir, kilitli ekranda numara gizlenir
+notes_off|Bildirimler kapalı
+notes_off_b|İzin vermek için dokun
+set_history|Geçmiş
+set_keep|Aramaları sakla
+set_keep_b|Eski aramalar kalıcı olarak silinir. Listen değişmez.
+keep_0|Saklama
+keep_30|30 gün
+keep_90|90 gün
+keep_365|1 yıl
+set_look|Görünüm
+theme_system|Telefonla aynı
+theme_light|Açık
+theme_dark|Koyu
+theme_black|Siyah
+set_lang|Dil
+set_opening|Açılış animasyonu
+set_more|Daha fazla
+callguard_sub|Dolandırıcı aramaları kanıt olarak kaydet
+update|Güncellemeleri denetle
+update_sub|Bu uygulamanın torusapps.com sayfasını açar
+source|Kaynak kodu
+more_apps|Diğer uygulamalar
+privacy|Gizliliğin
+privacy_sub|Ne, nerede tutuluyor
+about|%s hakkında
+version|Sürüm %s
+about_dev|Geliştiren: Jonathan Jackson
+about_b|Kendi listeni öne koyan, gizli bir arama engelleyici. Reklam, hesap ve internet izni yok.
+limits|Bilmekte fayda var
+limits_b|Normal telefon aramalarında çalışır, WhatsApp gibi uygulamalardaki aramalarda çalışmaz. Yeniden başlatınca, engelleme telefonunun kilidini ilk kez açtığında başlar. Aynı anda yalnızca bir uygulama telefonunun arama engelleyicisi olabilir.
+licences|Lisanslar
+licences_b|Bu uygulama GPL-3.0 lisanslı özgür yazılımdır. Numara bilgileri Google’ın libphonenumber kitaplığından gelir. Android bileşenleri Android Open Source Project’e aittir. İkisi de Apache 2.0 lisanslıdır. Kullanımdaki İngiltere numaralarının listesi Ofcom’un numaralandırma verilerindendir, %1$s. © Ofcom. Manrope yazı tipi SIL Open Font License 1.1 lisanslıdır.
+erase|Her şeyi sil
+erase_sub|Listelerin, geçmişin ve ayarların
+erase_b|Bu, listelerini, geçmişini ve ayarlarını bu telefondan siler. Geri alınamaz.
+erase_yes|Sil
+bad|Listen okunamıyor
+bad_b|Bu telefonun onun için oluşturduğu güvenli anahtar kaybolmuş; bu, sıfırlama veya onarım sonrası olabilir. Aramalar normal çalar. Boş bir listeyle yeniden başlayabilirsin.
+bad_reset|Yeniden başla
+full|Bu kaydedilmedi
+full_b|Telefonunda yer kalmamış olabilir. Biraz yer aç ve değişikliği yeniden yap.
+pr_b|Seni kimin aradığı seni ilgilendirir. İşte böyle korunuyor.
+pr_1|İnternete bağlanamaz
+pr_1b|Uygulamanın internet izni yok, bu yüzden bir şey göndermesini Android’in kendisi engeller
+pr_2|Listelerin şifreli
+pr_2b|Anahtar telefonunun güvenli donanımında durur ve oradan hiç çıkmaz
+pr_3|Kişilerin gizli kalır
+pr_3b|Kayıtlı kişilerin aramaları asla kaydedilmez; uygulama kişilerini ancak izin verirsen görür
+pr_4|Geçmiş sana ait
+pr_4b|Seçtiğin süre sonunda kendiliğinden, istersen hemen silinir
+pr_5|Takip yok
+pr_5b|Reklam yok, hesap yok, yaptıklarını sayan hiçbir şey yok
+ch_stopped|Durdurulan aramalar
+ch_recent|Engelleyebileceğin aramalar
+n_stopped|Durduruldu: %s
+n_silenced|Sessiz çaldı: %s
+n_hidden|Bir arama durduruldu
+n_call|Arayan: %s
+n_call_sub|Rahatsız mı etti? “Engelle”ye dokun, bir daha çalmasın.
+n_call_hidden|Bilinmeyen numaradan arama
+n_blocked|%s engellendi
+n_allowed|%s hep çalacak
+step_of|Adım %1$d / %2$d
+g_skip|Geç
+g_start|Kuruluma başla
+g_welcome|Huzur ve sessizlik, istediğin gibi
+g_welcome_b|Seni kimin arayamayacağını sen seçersin. O aramalar telefonun ses çıkarmadan durdurulur.
+g_add|Saniyeler içinde numara engelle
+g_add_b|Yaz, yapıştır veya son arayanlardan seç. Aynı şekilde başlayan tüm numaraları da engelleyebilirsin.
+g_add_done|Kalıcı olarak engellendi
+g_after|Az önce rahatsız mı edildin?
+g_after_b|Bilinmeyen bir numaranın araması bitince bir kart çıkar. Tek dokunuşla bir daha çalmaz.
+g_after_ended|Arama bitti
+g_after_place|Manchester · Sabit hat
+g_after_done|Bir daha çalmayacak
+g_extra|İstersen daha ileri git
+g_extra_b|Gizli, yurt dışı, ücretli veya uydurma numaraları durdur. Bunlar ektir, sen açana kadar hepsi kapalıdır.
+g_safe|Önemli aramalar geçer
+g_safe_1|Doktor kliniği
+g_safe_2|Okul sekreterliği
+g_safe_b|İstediğini “Hep izin ver”e ekle. Arama mı bekliyorsun? Tek dokunuş bilinmeyenleri bir süre geçirir.
+g_private|Telefonundan hiçbir şey çıkmaz
+g_private_b|Hesap yok, internet izni yok. Listelerin şifreli ve seninle kalır.
+su_role|Engellemeyi aç
+su_role_b|Android, arayan kimliği ve spam uygulamanı soracak. %s seç ve “Varsayılan olarak ayarla”ya dokun.
+su_role_1|Normal telefon uygulaman aynı kalır
+su_role_2|Kişilerin her zamanki gibi çalar
+su_role_3|İstediğin zaman fikrini değiştirebilirsin
+su_role_yes|Engellemeyi aç
+su_later|Bunu sonra yaparım
+su_note|Çalıştığında sessiz bir haber
+su_note_b|Bir arama durdurulduğunda gör; tanıdığın biriyse düzeltebilirsin.
+su_note_1|Asla ses çıkarmaz
+su_note_2|Kilitli ekranda asla numara göstermez
+su_note_yes|Bildirimlere izin ver
+su_note_no|Hayır, teşekkürler
+ready|Korunuyorsun
+ready_b|Aklında bir numara var mı? Şimdi ekle, bir daha seni rahatsız etmesin.
+ready_not|Az kaldı
+ready_not_b|Listeni şimdi başlatabilirsin. Ana sayfadan engellemeyi açınca aramalar durdurulur.
+ready_add|İlk numaramı engelle
+ready_home|Ana sayfaya git
+help|Yardım
+help_sub|Rehber ve sık sorulan sorular
+help_guide|Rehberi göster
+help_guide_sub|Uygulamayı ilk açtığında gördüğün resimler
+help_how|Nasıl yaparım?
+blocked_paused|Listende. Engelleme açılır açılmaz durdurulacak.
+still_rings|Listende, ama uygulamanın görmesine izin verene kadar Android kayıtlı kişilerin çalmasına izin verir.
+set_keep_0b|İki kez arayanı fark etmek için yalnızca son 5 dakika tutulur.
+why_unissued|Ofcom’un vermediği numara
+t_unissued|Ofcom bu numarayı kimseye vermemiş, yani büyük olasılıkla sahte
+r_fake_note|İngiltere numaraları Ofcom’un %s tarihli listesiyle karşılaştırılır
+r_fake_old|Bu liste altı aydan eski, bu yüzden uygulamayı güncelleyene kadar eşleşenler sessiz çalar.
+hours|Ne zaman çalışır
+hours_all|Her zaman
+hours_some|Belirli saatler
+hours_span|%1$s - %2$s
+hours_b|Bu saatlerin dışında böyle aramalar normal çalar.
+hours_b_all|Gece gündüz çalışır.
+hours_night|%1$s - ertesi sabah %2$s
+from|Başlangıç
+to|Bitiş
+hours_dial|%1$s ile %2$s arasında çalışır
+ok|Tamam
+pat_title|Bir düzen fark edildi
+pat_yes|Engelle: %s
+pat_no|Hayır, teşekkürler
+set_lock|Uygulama kilidi
+lk_on|Uygulamayı kilitle
+lk_on_sub|Açmak için parmak izini veya telefon PIN’ini iste
+lk_when|Uygulamadan çıkınca kilitle
+lk_now|Hemen
+lk_none|Telefonunda ekran kilidi yok. Önce telefon ayarlarından bir tane belirle.
+lk_note|Kilitliyken de aramalar durdurulur. Uygulama son uygulamalarda da gizlenir.
+lk_prompt|%s kilidini aç
+lk_prompt_sub|Parmak izini veya telefon PIN’ini kullan
+lk_title|%s kilitli
+lk_title_b|Aramaların hâlâ korunuyor
+lk_open|Kilidi aç
+set_files|Yedek ve listeler
+set_files_sub|Yeni telefona geç veya numara listesi al
+fl_all|Her şey
+fl_make|Yedek oluştur
+fl_make_sub|Parolayla kilitli tek dosya
+fl_list|Yalnızca numaralar
+fl_out|Numaralarımı liste olarak kaydet
+fl_out_sub|Hesap tablosu için. Açan herkes okuyabilir.
+fl_in|Liste al
+fl_in_sub|Başka bir engelleyiciden, tablodan veya metin dosyasından
+fl_saved|Kaydedildi
+fl_failed|Oraya kaydedilemedi. Başka bir yer dene.
+fl_empty|Henüz kaydedilecek numara yok
+bk_body|Listelerini, eklerini, geçmişini ve ayarlarını kilitli tek dosyaya kaydet; yeni telefon için veya bunu kaybedersen diye.
+bk_go|Nereye kaydedileceğini seç
+bk_saved|Yedek kaydedildi
+bk_warn|Parolayı iyi sakla
+bk_warn_sub|Dosyayı onsuz kimse açamaz, biz bile
+bk_restore|Yedeği geri yükle
+bk_restore_sub|Her şeyi bir dosyadan geri getir
+bk_restore_body|Yedek dosyanı seç, sonra verdiğin parolayı yaz.
+bk_replaces|Bu, uygulamadaki her şeyin yerine geçer. Saklamak istiyorsan önce yedek oluştur.
+bk_choose|Dosyayı seç
+bk_replace|Değiştir ve geri yükle
+bk_got|Dosya seçildi
+bk_got_sub|Şimdi parolasını yaz
+bk_password|Yedek parolası
+bk_wrong|Bu parola bu yedeği açmıyor.
+bk_not|Bu, bu uygulamanın yedeği değil veya bozuk. Başka bir dosya seç.
+bk_unread|Bu dosya okunamadı. Başka birini dene.
+pw_new|Yeni parola
+pw_hint|En az 8 karakter
+pw_again|Yeniden yaz
+pw_differ|İki parola aynı değil
+pw_show|Parolayı göster
+pw_hide|Parolayı gizle
+pw_0|Tahmini çok kolay. Daha uzun bir şey dene.
+pw_1|Daha güçlü olabilir. Bir kelime daha ekle.
+pw_2|İyi
+pw_3|Çok güçlü
+pw_memory|Telefonunun belleği yetmedi. Başka uygulamaları kapatıp yeniden dene.
+im_title|Liste al
+im_b|Bir dosya seç, uygulama telefon numaralarını bulsun. Bir şey engellenmeden önce hepsini görürsün.
+im_none|Bu dosyada telefon numarası bulunamadı.
+im_more|Yalnızca ilk %s numara gösteriliyor. Kalanını ikinci bir dosyayla al.
+im_new|İstemediklerinin işaretini kaldır.
+im_have|Zaten listelerinde
+set_quick|Kısayollar
+qk_widget|Ana ekran widget’ı
+qk_widget_sub|Korunduğunu ve kaç aramanın durdurulduğunu gösterir
+qk_widget_no|Ana ekrana basılı tut, sonra Widget’ları seç
+qk_tile|Hızlı ayar kutusu
+qk_tile_sub|Engellemeyi ekranın üstündeki panelden duraklat
+qk_tile_no|İki kez aşağı kaydır, kaleme dokun, “Arama engelleme”yi yukarı sürükle
+tile|Arama engelleme
+tile_off|Duraklatıldı
+tile_not|Kurmak için dokun
+w_on|Korunuyor
+w_none|Henüz kapalı
+w_off|Her arama çalacak
+w_not|Açmak için dokun
+w_pause_short|Duraklat
+w_play_short|Aç
+w_pause|Engellemeyi duraklat
+w_play|Engellemeyi yeniden aç
+w_preview|Bu hafta 12 arama durduruldu
+w_about|Korunduğunu gör, numara engelle veya engellemeyi duraklat
+simple|Basit mod
+simple_sub|Daha büyük yazı ve düğmeler, yalnızca gerekenler
+simple_calls|Son aramalar
+simple_numbers|Engellediklerim
+simple_more|Yardım ve ayarlar
+simple_leave|Tam uygulamaya dön
+simple_leave_sub|Tüm ayarları yeniden gösterir
+simple_yes|Evet, engelle
+simple_unblock_q|Bu numaranın engeli kaldırılsın mı?
+simple_unblock_b|Seni yeniden arayabilecek.
+simple_extras|Ek koruma açık
+simple_extras_b|Tam uygulamada ayarlandı
+ready_simple|Daha büyük yazı ve düğme ister misin?
+ready_simple_sub|Basit moda geç
+ready_move|Başka telefondan mı geçiyorsun?
+ready_move_sub|Yedeği geri yükle
+P numbers_blocked|one=numara engelli|other=numara engelli
+P extras_on|one=ek açık|other=ek açık
+P times|one=%s arama|other=%s arama
+P stopped_week|one=Bu hafta %s arama durduruldu|other=Bu hafta %s arama durduruldu
+P stopped_week_short|one=bu hafta durduruldu|other=bu hafta durduruldu
+P h_on_numbers|one=%s numara seni arayamaz|other=%s numara seni arayamaz
+P block_n|one=%s numarayı engelle|other=%s numarayı engelle
+P allow_n|one=%s numaraya hep izin ver|other=%s numaraya hep izin ver
+P blocked_n|one=%s numara engellendi|other=%s numara engellendi
+P allowed_n|one=%s numaraya hep izin verildi|other=%s numaraya hep izin verildi
+P block_span|one=%s numarayı engelle|other=%s numarayı engelle
+P pat_b|one=Engellediğin %1$s numara şöyle başlıyor: %2$s|other=Engellediğin %1$s numara şöyle başlıyor: %2$s
+P lk_mins|one=%s dakika|other=%s dakika
+P im_found|one=%s numara bulundu|other=%s numara bulundu
+P im_skipped|one=%s satır, tam bir telefon numarası olmadığı için atlandı.|other=%s satır, tam bir telefon numarası olmadığı için atlandı.
+P im_go|one=%s numara ekle|other=%s numara ekle
+P im_done|one=%s numara eklendi|other=%s numara eklendi
+A help_q
+- Az önce arayanı engellemek
+- Bir numara dizisini engellemek
+- Kişilerimden birini engellemek
+- Birinin hep geçmesini sağlamak
+- Bilinmeyen arayanı bir süre geçirmek
+- Aramanın neden durdurulduğunu öğrenmek
+- Numaranın engelini kaldırmak
+- Tanımadığım herkesi durdurmak
+- WhatsApp aramalarını durdurmak
+- Engellemeyi duraklatmak
+- Bir arama türünü yalnızca gece engellemek
+- Her şeyi yeni telefona taşımak
+- Başka engelleyiciden numara almak
+- Uygulamayı biri için kolaylaştırmak
+- Başkalarını uygulamadan uzak tutmak
+A help_a
+- Aramadan sonra çıkan kartta “Engelle”ye dokun. Kapattıysan Aramalar’ı aç ve o aramayı sola kaydır.
+- “Numara engelle”ye, sonra “Şöyle başlayan”a dokun ve nasıl başladıklarını yaz. Veya birini yazıp “Benzer numaralardan mı arıyorlar?” seçeneğine dokun.
+- “Numara engelle”ye, sonra “Kişiler”e dokun ve kişiyi seç. Android, uygulamanın kişilerini görüp göremeyeceğini sorar. İzin vermezsen kayıtlı kişiler hep çalar.
+- Numaralar’ı aç, “Hep izin ver”i seç ve kişiyi ekle. Hiçbir ek onu durduramaz.
+- Ana sayfada “Arama mı bekliyorsun?” seçeneğine dokun ve süreyi seç. Engellediğin numaralar engelli kalır.
+- Aramalar’ı aç. Her aramada nedeni yazar. Bir numarayı aramadan önce denetlemek için Ekler’in altındaki “Numara dene”yi kullan.
+- Numaralar’ı aç, numaraya dokun, sonra “Engeli kaldır”a dokun.
+- Ekler’i aç ve “Kişilerimde olmayan herkes”i aç. “Reddet”i seçmedikçe sessiz çalarlar.
+- Kişiyi WhatsApp içinde engelle. O aramalar telefonunun arama sisteminden geçmez, bu yüzden bu uygulama onları hiç görmez.
+- Ayarlar’ı aç ve “Engelleme”yi kapat. Listelerin yeniden açana kadar saklanır.
+- Ekler’i aç, o arama türünü aç, “Ne zaman çalışır”a dokun ve saatleri seç.
+- Ayarlar’ı, sonra “Yedek ve listeler”i aç ve “Yedek oluştur”a dokun. Yeni telefonda rehber bitince “Yedeği geri yükle”yi seç.
+- Diğer uygulamadan bir liste kaydet, sonra Ayarlar, “Yedek ve listeler”i aç ve “Liste al”a dokun. Bir şey engellenmeden önce numaraları görürsün.
+- Ayarlar’ı aç ve “Basit mod”u aç. Yazılar ve düğmeler büyür, ayarlar gizlenir.
+- Ayarlar’ı aç ve “Uygulamayı kilitle”yi aç. Telefonundaki parmak izini veya PIN’i kullanır.
+A help_simple_q
+- Az önce arayanı engellemek
+- Numaranın engelini kaldırmak
+- Engellemeyi duraklatmak
+- WhatsApp aramalarını durdurmak
+- Diğer ayarları bulmak
+A help_simple_a
+- Aramadan sonra çıkan kartta “Engelle”ye dokun. Kapattıysan “Son aramalar”ı aç ve numaranın altındaki “Engelle”ye dokun.
+- “Engellediklerim”i aç, sonra altındaki “Engeli kaldır”a dokun.
+- “Yardım ve ayarlar”ı aç ve “Engelleme”yi kapat. Numaraların yeniden açana kadar saklanır.
+- Kişiyi WhatsApp içinde engelle. O aramalar telefonunun arama sisteminden geçmez, bu yüzden bu uygulama onları hiç görmez.
+- “Yardım ve ayarlar”ı aç, sonra “Tam uygulamaya dön”e dokun. Basit moda Ayarlar’dan dönebilirsin.
