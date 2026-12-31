@@ -1,14 +1,16 @@
-Private Call Blocker 1.0.0
+Private Call Blocker 1.0.1
 
-The first release.
+Fixes from a full check of the first version.
 
-- Block your own numbers, or every number that starts the same way, before your phone rings.
-- A card after each call from an unknown number, so blocking the caller takes one tap.
-- Optional extras for withheld, foreign, premium rate and made-up numbers, each with its own hours. They're all off until you switch them on.
-- Numbers you always allow, a button for when you're expecting a call, and a page that says why each call was stopped or let through.
-- Simple mode, a widget, a quick settings tile, app lock, locked backups and lists.
-- Tablet and foldable layouts, and eleven languages.
+- The "Who was that?" card no longer appears after a call you made, or after a missed call that rang silently.
+- Calls from your contacts are no longer kept in the history while blocking is paused.
+- With the app lock set to "Straight away", choosing a contact or a backup file no longer locks the app and loses your place. Anything half typed is still there when you unlock.
+- "Calls from abroad" now includes countries that share a dialling code, such as Canada and the USA, or Russia and Kazakhstan.
+- Undo puts back exactly what was there before.
+- Saying no to a permission no longer sends you to the phone's settings.
+- The message about a wrong backup password is no longer hidden by the keyboard.
+- Clearer wording about contacts and ringing twice, in all eleven languages.
 
-It has no internet permission. Contacts and notifications are optional.
+It installs over 1.0.0 and keeps your lists, history and settings.
 
 Needs Android 10 or later. Free, with no adverts, no tracking and no account.
