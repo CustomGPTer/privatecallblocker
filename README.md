@@ -59,7 +59,7 @@ Your own list comes first. If you want more, you can also stop withheld, foreign
 ### Never miss a call that matters
 
 - **Expecting a call?** One tap lets unknown callers through for an hour or for the day. Numbers you've blocked stay blocked.
-- **People who ring twice:** A second call within five minutes gets past the extras, but not from a made-up number or one you've blocked.
+- **People who ring twice:** A second call within five minutes gets past the extras, but not from a withheld or made-up number, or one you've blocked.
 - **Numbers you've rung:** Anyone you've called in the last 30 days can ring you back.
 - **Emergency numbers:** They can't be blocked, even by accident.
 - **Test a number:** See what would happen if a number rang you now, and why.

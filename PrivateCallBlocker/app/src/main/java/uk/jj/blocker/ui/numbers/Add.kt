@@ -55,6 +55,7 @@ import androidx.compose.ui.unit.sp
 import uk.jj.blocker.Nav
 import uk.jj.blocker.R
 import uk.jj.blocker.call.Phone
+import uk.jj.blocker.security.Gate
 import uk.jj.blocker.data.*
 import uk.jj.blocker.ui.*
 import uk.jj.blocker.ui.components.*
@@ -74,17 +75,17 @@ private fun Context.picked(u: Uri): Pair<String, String>? = runCatching { conten
 fun AddScreen(first: String, allow: Boolean, nav: Nav) {
     val c = LocalContext.current; val view = LocalView.current; val p = P; val st = Repo.state; val keyboard = LocalSoftwareKeyboardController.current
     var field by rememberSaveable(stateSaver = TextFieldValue.Saver) { mutableStateOf(Numbers.find(first).singleOrNull().let { Numbers.typing(it?.let(Numbers::pretty) ?: first.takeIf { f -> f.length < 24 }.orEmpty()) }.let { TextFieldValue(it, TextRange(it.length)) }) }
-    var found by rememberSaveable { mutableStateOf(Numbers.find(first).takeIf { it.size > 1 }.orEmpty()) }; var off by rememberSaveable { mutableStateOf(emptyList<String>()) }
+    var found by rememberSaveable { mutableStateOf(Numbers.find(first).takeIf { it.size > 1 }.orEmpty()) }; var off by rememberSaveable { mutableStateOf(found.filter { n -> !allow && Repo.state.allowed.any { it.covers(n) } }) } // Someone who always gets through is never blocked by being in a message.
     var range by rememberSaveable { mutableStateOf(false) }; var label by rememberSaveable { mutableStateOf("") }; var saved by rememberSaveable { mutableStateOf<String?>(null) }; var savedMany by rememberSaveable { mutableIntStateOf(0) }
-    var person by rememberSaveable { mutableStateOf(false) }; var nothing by remember { mutableStateOf(false) }; var explain by remember { mutableStateOf(false) }
+    var person by rememberSaveable { mutableStateOf(false) }; var nothing by remember { mutableStateOf(first.isNotBlank() && field.text.isEmpty() && found.isEmpty()) }; var explain by remember { mutableStateOf(false) }
     fun put(raw: String) { val f = Numbers.typing(raw); field = TextFieldValue(f, TextRange(f.length)); found = emptyList(); nothing = false; person = false }
-    fun read(text: String) { val all = Numbers.find(text); when { all.size > 1 -> { found = all; off = emptyList(); nothing = false }; all.size == 1 -> put(Numbers.pretty(all[0])); text.count { it.isDigit() } in 3..15 && text.length < 24 -> put(text); else -> nothing = true } }
+    fun read(text: String) { val all = Numbers.find(text); when { all.size > 1 -> { found = all; off = all.filter { n -> !allow && Repo.state.allowed.any { it.covers(n) } }; nothing = false }; all.size == 1 -> put(Numbers.pretty(all[0])); text.count { it.isDigit() } in 3..15 && text.length < 24 -> put(text); else -> nothing = true } }
 
     val raw = field.text; val key = remember(raw) { Numbers.key(raw) }; val whole = remember(raw) { Numbers.complete(raw) }; val start = remember(raw) { Numbers.prefix(raw) }; val span = remember(start) { start?.let(Numbers::span) ?: 0 }
     val known = remember(key, st.blocked, st.allowed) { if (whole) st.entry(key) else null }; val name = remember(key, Phone.contacts) { if (whole) Phone.name(c, key) else null }
-    fun finish() { val e = if (range) Entry(start ?: return, span > 1, label.trim()) else Entry(key, false, label.trim()); if (allow) Repo.allow(e) else Repo.block(e); keyboard?.hide(); view.thud(); saved = e.id; savedMany = 1 }
+    fun finish() { val e = if (range) Entry(start ?: return, span > 1, label.trim()) else Entry(key, false, label.trim(), st.blocked.firstOrNull { it.id == key }?.act ?: Act.CUT); if (allow) Repo.allow(e) else Repo.block(e); keyboard?.hide(); view.thud(); saved = e.id; savedMany = 1 }
     val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { Phone.refresh(c); finish() }
-    val contact = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { r -> r.data?.data?.takeIf { r.resultCode == Activity.RESULT_OK }?.let(c::picked)?.let { (n, who) -> put(n); range = false; label = who.take(40); person = true } }
+    val contact = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { r -> Gate.release(); r.data?.data?.takeIf { r.resultCode == Activity.RESULT_OK }?.let(c::picked)?.let { (n, who) -> put(n); range = false; label = who.take(40); person = true } }
 
     androidx.activity.compose.BackHandler(found.isNotEmpty() && saved == null) { found = emptyList() }
     val focus = remember { androidx.compose.ui.focus.FocusRequester() }; LaunchedEffect(saved) { if (saved == null && field.text.isEmpty() && found.isEmpty()) { kotlinx.coroutines.delay(280); runCatching { focus.requestFocus() } } }
@@ -114,7 +115,7 @@ fun AddScreen(first: String, allow: Boolean, nav: Nav) {
 
             Row(Modifier.padding(top = 4.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 SecondaryButton(s(R.string.paste), Modifier.weight(1f), icon = Icons.Rounded.ContentPaste) { c.pasted()?.let(::read) ?: run { nothing = true } }
-                SecondaryButton(s(R.string.contacts), Modifier.weight(1f), icon = Icons.Rounded.Person) { runCatching { contact.launch(Intent(Intent.ACTION_PICK, ContactPhone.CONTENT_URI)) } }
+                SecondaryButton(s(R.string.contacts), Modifier.weight(1f), icon = Icons.Rounded.Person) { Gate.hold(); runCatching { contact.launch(Intent(Intent.ACTION_PICK, ContactPhone.CONTENT_URI)) }.onFailure { Gate.release() } }
             }
             if (!st.simple) Field(label, { label = it.take(40) }, s(R.string.add_name), Modifier.padding(top = 14.dp), hint = s(R.string.add_name_hint), last = true)
 
@@ -159,9 +160,9 @@ private fun Added(id: String, n: Int, allow: Boolean, rings: Boolean, onMore: ()
         Stamp({ time.value }, tint, !allow, Modifier.align(Alignment.CenterHorizontally).padding(top = 66.dp.orShort(6.dp)).size(200.dp.orShort(104.dp)))
         Text(if (n > 1) many(if (allow) R.plurals.allowed_n else R.plurals.blocked_n, n) else e?.let { title(it) }.orEmpty(), style = MaterialTheme.typography.headlineMedium, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 20.dp).fillMaxWidth().semantics { heading() })
         Text(s(when { allow -> R.string.allowed_b; rings -> R.string.still_rings; !Phone.held || !Repo.state.protect -> R.string.blocked_paused; n > 1 -> R.string.blocked_many_b; e?.range == true -> R.string.blocked_range_b; else -> R.string.blocked_b }), style = MaterialTheme.typography.bodyLarge, color = p.muted, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp).fillMaxWidth())
-        if (n == 1) TextButton({ Repo.remove(id); onMore() }, Modifier.align(Alignment.CenterHorizontally).padding(top = 6.dp)) { Text(s(R.string.undo), style = MaterialTheme.typography.labelLarge, color = p.ice) }
+        if (n == 1 && Repo.before?.id == id) TextButton({ Repo.undo(id); onMore() }, Modifier.align(Alignment.CenterHorizontally).padding(top = 6.dp)) { Text(s(R.string.undo), style = MaterialTheme.typography.labelLarge, color = p.ice) }
         val run = if (allow || n != 1 || e == null || e.range) null else remember(id) { pattern(Repo.state, id) }; var offer by remember(id) { mutableStateOf(run != null) }; if (run != null && offer) PatternCard(run, Modifier.padding(top = 16.dp)) { offer = false }
-        if (rings && !allow) { val c = LocalContext.current; val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { Phone.refresh(c); if (!Phone.contacts) c.openAppSettings() }; SecondaryButton(s(R.string.contacts_yes), Modifier.padding(top = 14.dp), tint = p.peri) { ask.launch(Manifest.permission.READ_CONTACTS) } }
+        if (rings && !allow) { val c = LocalContext.current; val ask = rememberAsk(Manifest.permission.READ_CONTACTS, { c.openAppSettings() }); SecondaryButton(s(R.string.contacts_yes), Modifier.padding(top = 14.dp), tint = p.peri) { ask() } }
         if (Phone.able && !Phone.held) GlassCard(Modifier.padding(top = 18.dp), tint = p.warn) { Text(s(R.string.not_on), style = MaterialTheme.typography.titleMedium); Text(s(R.string.not_on_b), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp, bottom = 12.dp)); SecondaryButton(s(R.string.h_turn_on), tint = p.warn, onClick = turnOn) }
     } }
 

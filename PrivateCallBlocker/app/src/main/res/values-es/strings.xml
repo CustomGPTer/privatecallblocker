@@ -81,7 +81,7 @@
     <string name="tip_rules_b">A la mayoría le basta con su propia lista. Añade un extra solo si un tipo de llamada te sigue molestando.</string>
     <string name="never_miss">No pierdas las llamadas importantes</string>
     <string name="repeat">Dejar pasar a quien insiste</string>
-    <string name="repeat_b">Llamar dos veces en 5 minutos supera los extras, pero no desde un número inventado o que hayas bloqueado</string>
+    <string name="repeat_b">Dos llamadas en 5 minutos superan los extras. No vale para números ocultos, inventados o que hayas bloqueado.</string>
     <string name="rang">Dejar pasar números a los que llamé</string>
     <string name="rang_b">Durante 30 días después de llamarlos</string>
     <string name="not_sure">¿No recuerdas qué activaste?</string>
@@ -106,7 +106,7 @@
     <string name="add_tip_range">Por ejemplo, 0203 812 bloquea todos los números que empiezan así</string>
     <string name="add_more">Escribe el resto del número</string>
     <string name="add_short">Añade algunas cifras más</string>
-    <string name="add_nothing">No hay ningún número que pegar</string>
+    <string name="add_nothing">Ahí no hay ningún número de teléfono</string>
     <string name="add_emergency">Los números de emergencia no se pueden bloquear</string>
     <string name="add_covers">%1$s abarca %2$s números</string>
     <string name="add_wide">%1$s abarca %2$s números. ¿Seguro?</string>
@@ -167,7 +167,7 @@
     <string name="history">Historial</string>
     <string name="history_none">Aún no hay llamadas de aquí</string>
     <string name="tip_calls">Desliza a la izquierda para bloquear</string>
-    <string name="tip_calls_b">O toca «Bloquear». Cada llamada muestra por qué se detuvo o pasó. Las de tus contactos nunca se guardan aquí.</string>
+    <string name="tip_calls_b">O toca «Bloquear». Cada llamada muestra por qué se detuvo o pasó. Las de tus contactos solo se guardan si los has bloqueado.</string>
     <string name="calls_all">Todas</string>
     <string name="calls_stopped">Detenidas</string>
     <string name="calls_through">Pasaron</string>
@@ -262,7 +262,7 @@
     <string name="pr_2">Tus listas están cifradas</string>
     <string name="pr_2b">La clave está en el hardware seguro del teléfono y nunca sale de él</string>
     <string name="pr_3">Tus contactos son privados</string>
-    <string name="pr_3b">Las llamadas de personas guardadas nunca se registran, y la app solo ve tus contactos si lo permites</string>
+    <string name="pr_3b">Las llamadas de personas guardadas solo se registran si las has bloqueado, y la app solo ve tus contactos si lo permites</string>
     <string name="pr_4">El historial es tuyo</string>
     <string name="pr_4b">Se borra solo pasado el tiempo que elijas, o al momento si lo prefieres</string>
     <string name="pr_5">Sin rastreo</string>

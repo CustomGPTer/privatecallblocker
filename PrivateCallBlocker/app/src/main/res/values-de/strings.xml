@@ -81,7 +81,7 @@
     <string name="tip_rules_b">Den meisten reicht die eigene Liste. Schalte ein Extra nur ein, wenn dich eine Art von Anruf immer wieder stört.</string>
     <string name="never_miss">Nichts Wichtiges verpassen</string>
     <string name="repeat">Wiederholte Anrufe durchlassen</string>
-    <string name="repeat_b">Wer in 5 Minuten zweimal anruft, kommt an den Extras vorbei. Erfundene und von dir blockierte Nummern nicht.</string>
+    <string name="repeat_b">Zwei Anrufe in 5 Minuten kommen an den Extras vorbei. Das gilt nicht für unterdrückte, erfundene oder von dir blockierte Nummern.</string>
     <string name="rang">Von mir gewählte Nummern durchlassen</string>
     <string name="rang_b">30 Tage lang nach deinem Anruf</string>
     <string name="not_sure">Unsicher, was eingestellt ist?</string>
@@ -106,7 +106,7 @@
     <string name="add_tip_range">Zum Beispiel blockiert 0203 812 jede Nummer, die so beginnt</string>
     <string name="add_more">Tippe den Rest der Nummer ein</string>
     <string name="add_short">Noch ein paar Ziffern</string>
-    <string name="add_nothing">Keine Telefonnummer zum Einfügen da</string>
+    <string name="add_nothing">Darin steht keine Telefonnummer</string>
     <string name="add_emergency">Notrufnummern lassen sich nicht blockieren</string>
     <string name="add_covers">%1$s umfasst %2$s Nummern</string>
     <string name="add_wide">%1$s umfasst %2$s Nummern. Sicher?</string>
@@ -167,7 +167,7 @@
     <string name="history">Verlauf</string>
     <string name="history_none">Noch keine Anrufe von hier</string>
     <string name="tip_calls">Zum Blockieren nach links wischen</string>
-    <string name="tip_calls_b">Oder tippe auf „Blockieren“. Bei jedem Anruf steht, warum er gestoppt oder durchgelassen wurde. Anrufe deiner Kontakte werden hier nie gespeichert.</string>
+    <string name="tip_calls_b">Oder tippe auf „Blockieren“. Bei jedem Anruf steht, warum er gestoppt oder durchgelassen wurde. Anrufe deiner Kontakte bleiben nur hier, wenn du sie blockiert hast.</string>
     <string name="calls_all">Alle</string>
     <string name="calls_stopped">Gestoppt</string>
     <string name="calls_through">Erlaubt</string>
@@ -262,7 +262,7 @@
     <string name="pr_2">Deine Listen sind verschlüsselt</string>
     <string name="pr_2b">Der Schlüssel liegt in der sicheren Hardware deines Handys und verlässt sie nie</string>
     <string name="pr_3">Kontakte bleiben privat</string>
-    <string name="pr_3b">Anrufe von Gespeicherten werden nie erfasst, und die App sieht deine Kontakte nur mit deiner Erlaubnis</string>
+    <string name="pr_3b">Anrufe von Gespeicherten werden nur erfasst, wenn du sie blockiert hast, und die App sieht deine Kontakte nur mit deiner Erlaubnis</string>
     <string name="pr_4">Der Verlauf gehört dir</string>
     <string name="pr_4b">Er löscht sich nach der gewählten Zeit selbst, auf Wunsch sofort</string>
     <string name="pr_5">Kein Tracking</string>

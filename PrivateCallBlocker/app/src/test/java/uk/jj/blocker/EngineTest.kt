@@ -119,7 +119,31 @@ class EngineTest {
     @Test fun `adding a list never disagrees with what's there`() { Repo.preview(AppState(listOf(Entry(nuisance, label = "PPI", hits = 4)), listOf(Entry(other)))); Repo.add(listOf(Entry(nuisance), Entry(other), Entry("+441214960888")), listOf(Entry("+441214960888"))); assertEquals(listOf(nuisance, other, "+441214960888"), Repo.state.blocked.map { it.id }); assertEquals("PPI", Repo.state.blocked[0].label); assertEquals(4, Repo.state.blocked[0].hits); assertEquals(0, Repo.state.allowed.size) }
 
     // App lock
+    @Test fun `picking a contact or a file never sets off the lock`() { val g = uk.jj.blocker.security.Gate; Repo.preview(own(nuisance)); Repo.update { it.copy(lock = true, lockMinutes = 0) }; g.pass()
+        // Android gives the app what was picked first, and only then brings it back on screen.
+        g.hold(); g.left(); g.release(); g.back(); assertFalse("picked", g.shut)
+        g.left(); g.back(); assertTrue("leaving afterwards still locks", g.shut); g.pass()
+        g.hold(); g.release(); g.left(); g.back(); assertTrue("a picker that never opened holds nothing", g.shut); g.pass()
+        g.hold(); g.left(); g.back(); assertFalse("back without picking", g.shut); g.left(); g.back(); assertTrue(g.shut); g.pass() }
     @Test fun `the lock covers the app, and never a call`() { val g = uk.jj.blocker.security.Gate; g.shutNow(); Repo.preview(own(nuisance)); assertFalse(g.shut); Repo.update { it.copy(lock = true, lockMinutes = 1) }; assertTrue(g.shut); assertEquals(Act.CUT, ask(Repo.state, nuisance).act); g.pass(); assertFalse(g.shut)
         fun away(ms: Long) { g.left(); org.robolectric.shadows.ShadowSystemClock.advanceBy(java.time.Duration.ofMillis(ms)); g.back() }
         away(59_000); assertFalse("back within a minute", g.shut); away(61_000); assertTrue(g.shut); g.pass(); g.hold(); away(5 * 60_000); assertFalse("choosing a file isn't leaving", g.shut); away(61_000); assertTrue(g.shut); g.pass(); Repo.update { it.copy(lockMinutes = 0) }; away(1); assertTrue(g.shut) }
+
+    // Faults found after 1.0.0.
+    @Test fun `countries that share a dialling code are still abroad`() { Numbers.home = "US"; val s = on(Rule.FOREIGN)
+        listOf("+18762345678" to "JM", "+14165550123" to "CA", "+18092345678" to "DO").forEach { (n, r) -> assertEquals(n, Why.FOREIGN, ask(s, n).why); assertNull(n, ask(s.copy(countries = setOf(r)), n).act) }
+        listOf("+12025550143", "+18002345678", "+19002345678").forEach { assertNull("$it isn't abroad", ask(s, it).act) }
+        Numbers.home = "CA"; assertNull("a freephone number is nobody's country", ask(s, "+18002345678").act); assertEquals(Why.FOREIGN, ask(s, "+12025550143").why)
+        Numbers.home = "RU"; assertEquals(Why.FOREIGN, ask(s, "+77012345678").why); assertNull(ask(s, "+79123456789").act) }
+    @Test fun `only countries that count as abroad can be ticked`() { assertTrue(listOf("GG", "JE", "IM", "GB").none { it in Numbers.countries() }); assertTrue("FR" in Numbers.countries()); Numbers.home = "US"; assertTrue(listOf("CA", "JM", "GB").all { it in Numbers.countries() }) }
+    @Test fun `a number with a country code nobody has is from abroad`() = assertEquals(Why.FOREIGN, ask(on(Rule.FOREIGN), "+999123456789").why)
+    @Test fun `someone saved is only noted when they've been blocked`() { val k = uk.jj.blocker.call.ScreenService.Companion::keeps; val own = AppState(blocked = listOf(Entry(nuisance)), allowed = listOf(Entry(other)))
+        assertFalse("paused", k(ask(own.copy(protect = false), nuisance, contact = true), true)); assertFalse("always allowed", k(ask(own, other, contact = true), true)); assertFalse(k(ask(on(Rule.UNKNOWN), nuisance, contact = true), true)); assertTrue(k(ask(own, nuisance, contact = true), true)); assertTrue(k(ask(own, other), false)); assertTrue(k(ask(own.copy(protect = false), nuisance), false)) }
+    @Test fun `the card only asks about calls that came in and made a sound`() { val s = AppState(setUp = true); val min = 60_000L; fun rec(act: Act?, ago: Long) = CallRecord(now - ago, nuisance, act, if (act == null) Why.OK else Why.UNKNOWN)
+        assertTrue(askAbout(s, nuisance, rec(null, min), false, now)); assertFalse("rang without a sound", askAbout(s, nuisance, rec(Act.SILENCE, min), false, now)); assertTrue("answered all the same", askAbout(s, nuisance, rec(Act.SILENCE, min), true, now))
+        val out = s.copy(dialled = mapOf(nuisance to now - min)); assertFalse("the user rang them", askAbout(out, nuisance, null, true, now)); assertFalse(askAbout(out.copy(calls = listOf(rec(null, 5 * min))), nuisance, null, true, now)); assertTrue("they rang back", askAbout(out, nuisance, rec(null, min / 2), true, now)); assertTrue("rung last week", askAbout(s.copy(dialled = mapOf(nuisance to now - 7 * 86_400_000L)), nuisance, null, true, now))
+        assertTrue("somebody else's silent call", askAbout(s, nuisance, CallRecord(now, other, Act.SILENCE, Why.UNKNOWN), false, now)); assertFalse(askAbout(s.copy(allowed = listOf(Entry("+44161", true))), nuisance, null, true, now)); assertFalse(askAbout(s.copy(after = After.OFF), nuisance, null, true, now)); assertFalse(askAbout(AppState(), nuisance, null, true, now)) }
+    @Test fun `a number rung with your own hidden is still a number you've rung`() { listOf("14101614960127", "141 0161 496 0127", "147001614960127", "#31#01614960127", "*31#+441614960127", "141+441614960127", "01614960127").forEach { assertEquals(it, nuisance, Numbers.dialled(it)) }; assertEquals("+441412041234", Numbers.dialled("0141 204 1234")); assertEquals("141", Numbers.dialled("141")); Numbers.home = "US"; assertEquals("+12025550143", Numbers.dialled("*672025550143")) }
+    @Test fun `don't keep means nothing is kept`() { Repo.preview(AppState(keepDays = 0, repeat = false)); Repo.record(nuisance, Verdict(null, Why.OK), now); assertEquals(0, Repo.state.calls.size); Repo.preview(AppState(keepDays = 0)); Repo.record(nuisance, Verdict(null, Why.OK), now); assertEquals(1, Repo.state.calls.size) }
+    @Test fun `undo never touches anything else`() { Repo.preview(AppState(listOf(Entry(other)))); Repo.block(Entry(nuisance)); Repo.undo(nuisance); assertEquals(listOf(other), Repo.state.blocked.map { it.id }); Repo.undo(other); assertEquals("only the last change can be undone", listOf(other), Repo.state.blocked.map { it.id }) }
 }

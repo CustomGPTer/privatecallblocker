@@ -77,7 +77,7 @@ tip_rules|Comece sem nenhum
 tip_rules_b|Para a maioria, a própria lista basta. Ligue um extra só se um tipo de ligação continuar incomodando.
 never_miss|Não perca ligações importantes
 repeat|Deixar passar quem insiste
-repeat_b|Ligar duas vezes em 5 minutos passa pelos extras, mas não de um número inventado ou que você bloqueou
+repeat_b|Duas ligações em 5 minutos passam pelos extras. Não vale para números ocultos, inventados ou que você bloqueou.
 rang|Deixar passar números para os quais liguei
 rang_b|Por 30 dias depois da sua ligação
 not_sure|Não lembra o que configurou?
@@ -102,7 +102,7 @@ add_tip|Digite, cole ou escolha abaixo
 add_tip_range|Por exemplo, 0203 812 bloqueia todo número que começa assim
 add_more|Digite o resto do número
 add_short|Mais alguns dígitos
-add_nothing|Não há número para colar
+add_nothing|Não há número de telefone aí
 add_emergency|Números de emergência não podem ser bloqueados
 add_covers|%1$s abrange %2$s números
 add_wide|%1$s abrange %2$s números. Tem certeza?
@@ -163,7 +163,7 @@ save_contact_sub|Abre o app de contatos do celular
 history|Histórico
 history_none|Nenhuma ligação daqui ainda
 tip_calls|Deslize para a esquerda para bloquear
-tip_calls_b|Ou toque em “Bloquear”. Cada ligação mostra por que foi parada ou passou. As dos seus contatos nunca ficam aqui.
+tip_calls_b|Ou toque em “Bloquear”. Cada ligação mostra por que foi parada ou passou. As dos seus contatos só ficam aqui se você os bloqueou.
 calls_all|Todas
 calls_stopped|Paradas
 calls_through|Passaram
@@ -258,7 +258,7 @@ pr_1b|O app não tem acesso à internet, então o próprio Android o impede de e
 pr_2|Suas listas são criptografadas
 pr_2b|A chave fica no hardware seguro do celular e nunca sai de lá
 pr_3|Contatos continuam privados
-pr_3b|Ligações de pessoas salvas nunca são registradas, e o app só vê seus contatos se você permitir
+pr_3b|Ligações de pessoas salvas só são registradas se você as bloqueou, e o app só vê seus contatos se você permitir
 pr_4|O histórico é seu
 pr_4b|Ele se apaga sozinho depois do tempo que você escolher, ou na hora se preferir
 pr_5|Sem rastreamento

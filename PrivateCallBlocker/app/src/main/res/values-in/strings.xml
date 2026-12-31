@@ -81,7 +81,7 @@
     <string name="tip_rules_b">Daftarmu sendiri cukup bagi kebanyakan orang. Tambah ekstra hanya jika satu jenis panggilan terus mengganggu.</string>
     <string name="never_miss">Jangan lewatkan panggilan penting</string>
     <string name="repeat">Loloskan yang menelepon lagi</string>
-    <string name="repeat_b">Menelepon dua kali dalam 5 menit melewati ekstra, kecuali dari nomor karangan atau yang kamu blokir</string>
+    <string name="repeat_b">Menelepon dua kali dalam 5 menit melewati ekstra. Ini tidak berlaku untuk nomor tersembunyi, karangan, atau yang kamu blokir.</string>
     <string name="rang">Loloskan nomor yang pernah kutelepon</string>
     <string name="rang_b">Selama 30 hari setelah kamu menelepon</string>
     <string name="not_sure">Lupa apa yang kamu atur?</string>
@@ -106,7 +106,7 @@
     <string name="add_tip_range">Misalnya 0203 812 memblokir semua nomor yang diawali begitu</string>
     <string name="add_more">Ketik sisa nomornya</string>
     <string name="add_short">Tambah beberapa angka lagi</string>
-    <string name="add_nothing">Tidak ada nomor telepon untuk ditempel</string>
+    <string name="add_nothing">Tidak ada nomor telepon di situ</string>
     <string name="add_emergency">Nomor darurat tidak bisa diblokir</string>
     <string name="add_covers">%1$s mencakup %2$s nomor</string>
     <string name="add_wide">%1$s mencakup %2$s nomor. Kamu yakin?</string>
@@ -167,7 +167,7 @@
     <string name="history">Riwayat</string>
     <string name="history_none">Belum ada panggilan dari sini</string>
     <string name="tip_calls">Geser ke kiri untuk memblokir</string>
-    <string name="tip_calls_b">Atau ketuk “Blokir”. Setiap panggilan menunjukkan alasannya dihentikan atau lolos. Panggilan dari kontakmu tidak pernah disimpan di sini.</string>
+    <string name="tip_calls_b">Atau ketuk “Blokir”. Setiap panggilan menunjukkan alasannya dihentikan atau lolos. Panggilan dari kontakmu hanya disimpan jika kamu memblokirnya.</string>
     <string name="calls_all">Semua</string>
     <string name="calls_stopped">Dihentikan</string>
     <string name="calls_through">Lolos</string>
@@ -262,7 +262,7 @@
     <string name="pr_2">Daftarmu dienkripsi</string>
     <string name="pr_2b">Kuncinya ada di perangkat keras aman ponselmu dan tidak pernah keluar</string>
     <string name="pr_3">Kontak tetap pribadi</string>
-    <string name="pr_3b">Panggilan dari orang tersimpan tidak pernah dicatat, dan aplikasi hanya melihat kontakmu jika kamu izinkan</string>
+    <string name="pr_3b">Panggilan dari orang tersimpan hanya dicatat jika kamu memblokirnya, dan aplikasi hanya melihat kontakmu jika kamu izinkan</string>
     <string name="pr_4">Riwayat milikmu</string>
     <string name="pr_4b">Terhapus sendiri setelah waktu yang kamu pilih, atau langsung jika kamu mau</string>
     <string name="pr_5">Tanpa pelacakan</string>

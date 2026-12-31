@@ -81,7 +81,7 @@
     <string name="tip_rules_b">Çoğu kişiye kendi listesi yeter. Yalnızca bir arama türü rahatsız etmeyi sürdürürse ek aç.</string>
     <string name="never_miss">Önemli aramayı kaçırma</string>
     <string name="repeat">Tekrar arayanları geçir</string>
-    <string name="repeat_b">5 dakikada iki kez aramak ekleri geçer, ama uydurma veya engellediğin bir numaradan geçmez</string>
+    <string name="repeat_b">5 dakikada iki kez aramak ekleri geçer. Gizli, uydurma veya engellediğin numaralarda geçerli değildir.</string>
     <string name="rang">Aradığım numaraları geçir</string>
     <string name="rang_b">Aramandan sonra 30 gün boyunca</string>
     <string name="not_sure">Ne ayarladığından emin değil misin?</string>
@@ -106,7 +106,7 @@
     <string name="add_tip_range">Örneğin 0203 812, böyle başlayan her numarayı engeller</string>
     <string name="add_more">Numaranın kalanını yaz</string>
     <string name="add_short">Birkaç rakam daha ekle</string>
-    <string name="add_nothing">Yapıştırılacak numara yok</string>
+    <string name="add_nothing">Orada telefon numarası yok</string>
     <string name="add_emergency">Acil numaralar engellenemez</string>
     <string name="add_covers">%1$s, %2$s numarayı kapsar</string>
     <string name="add_wide">%1$s, %2$s numarayı kapsar. Emin misin?</string>
@@ -167,7 +167,7 @@
     <string name="history">Geçmiş</string>
     <string name="history_none">Buradan henüz arama yok</string>
     <string name="tip_calls">Engellemek için sola kaydır</string>
-    <string name="tip_calls_b">Veya “Engelle”ye dokun. Her aramada neden durdurulduğu veya geçtiği yazar. Kişilerinden gelen aramalar burada asla tutulmaz.</string>
+    <string name="tip_calls_b">Veya “Engelle”ye dokun. Her aramada neden durdurulduğu veya geçtiği yazar. Kişilerinden gelen aramalar yalnızca onları engellediysen tutulur.</string>
     <string name="calls_all">Tümü</string>
     <string name="calls_stopped">Durdurulan</string>
     <string name="calls_through">Geçen</string>
@@ -262,7 +262,7 @@
     <string name="pr_2">Listelerin şifreli</string>
     <string name="pr_2b">Anahtar telefonunun güvenli donanımında durur ve oradan hiç çıkmaz</string>
     <string name="pr_3">Kişilerin gizli kalır</string>
-    <string name="pr_3b">Kayıtlı kişilerin aramaları asla kaydedilmez; uygulama kişilerini ancak izin verirsen görür</string>
+    <string name="pr_3b">Kayıtlı kişilerin aramaları yalnızca onları engellediysen kaydedilir; uygulama kişilerini ancak izin verirsen görür</string>
     <string name="pr_4">Geçmiş sana ait</string>
     <string name="pr_4b">Seçtiğin süre sonunda kendiliğinden, istersen hemen silinir</string>
     <string name="pr_5">Takip yok</string>

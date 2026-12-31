@@ -8,6 +8,7 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.telecom.DisconnectCause
 import android.telecom.TelecomManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
@@ -58,17 +59,17 @@ import uk.jj.blocker.ui.theme.P
  * Any app could ask for it to be shown, so it never does anything until the user taps a button.
  */
 class AfterCallActivity : ComponentActivity() {
-    private var number by mutableStateOf<String?>(null)
+    private var number by mutableStateOf<String?>(null); private var answered = true
     override fun attachBaseContext(c: Context) = super.attachBaseContext(Lang.wrap(c))
     override fun onCreate(b: Bundle?) { super.onCreate(b); enableEdgeToEdge(); if (android.os.Build.VERSION.SDK_INT >= 29) window.isNavigationBarContrastEnforced = false; Lang.settle(this); take(intent)
         setContent { val st = Repo.state; val dark = when (st.theme) { "dark", "black" -> true; "light" -> false; else -> isSystemInDarkTheme() }
             number?.let { n -> var show by remember(n) { mutableStateOf(false) }; LaunchedEffect(n, Repo.load) { if (Repo.load == Repo.Load.READY && wanted(n)) show = true else if (Repo.load != Repo.Load.LOADING) finish() }; if (show) BlockerTheme(dark, st.theme == "black") { uk.jj.blocker.ui.simple.Bigger { AfterCard(n, { startActivity(Intent(this, MainActivity::class.java).setAction("open").putExtra("route", "number:$n").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); finish() }, ::finish) } } } } }
     override fun onNewIntent(i: Intent) { super.onNewIntent(i); take(i) }
 
-    private fun take(i: Intent) { @Suppress("DEPRECATION") val raw = ScreenService.numberOf(i.getParcelableExtra<Uri>(TelecomManager.EXTRA_HANDLE)); if (raw.isNullOrEmpty()) return finish(); Notices.clearRecent(this); number = Numbers.key(raw) }
+    private fun take(i: Intent) { @Suppress("DEPRECATION") val raw = ScreenService.numberOf(i.getParcelableExtra<Uri>(TelecomManager.EXTRA_HANDLE)); if (raw.isNullOrEmpty()) return finish(); Notices.clearRecent(this); answered = i.getIntExtra(TelecomManager.EXTRA_DISCONNECT_CAUSE, DisconnectCause.UNKNOWN) !in listOf(DisconnectCause.MISSED, DisconnectCause.REJECTED); number = Numbers.key(raw) }
     /** Whether there's still something to decide about this caller. */
-    private fun wanted(n: String): Boolean { val s = Repo.state; if (!s.setUp || s.after == After.OFF || Numbers.emergency(n) || s.blocked.any { it.covers(n) } || s.allowed.any { it.covers(n) } || Phone.name(this, n) != null) return false
-        if (s.after == After.NOTICE) { Notices.recent(this, n); return false }; return true }
+    private fun wanted(n: String): Boolean { if (!askAbout(Repo.state, n, Repo.latest, answered, Repo.now()) || Phone.name(this, n) != null) return false
+        if (Repo.state.after == After.NOTICE) { Notices.recent(this, n); return false }; return true }
 }
 
 /** The card on its own. [still] shows it already in place, for tests. */
@@ -94,7 +95,7 @@ fun AfterCard(n: String, onMore: () -> Unit, onClose: () -> Unit, still: Boolean
             } else Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) { val t = remember { Animatable(if (calm || still) 1f else 0f) }; LaunchedEffect(Unit) { t.animateTo(1f, tween(850)) }
                 Stamp({ t.value }, if (allowed) p.ice else p.danger, !allowed, Modifier.size(150.dp)); Text(s(if (allowed) R.string.after_allowed else R.string.after_blocked), style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center); Text(s(if (allowed) R.string.allowed_b else if (!Repo.state.protect) R.string.blocked_paused else if (e.range) R.string.blocked_range_b else R.string.blocked_b), style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 4.dp))
                 if (run != null) uk.jj.blocker.ui.numbers.PatternCard(run, Modifier.padding(top = 16.dp)) { leave() }
-                TextButton({ Repo.remove(e.id); done = null }) { Text(s(R.string.undo), style = MaterialTheme.typography.labelLarge, color = p.ice) } } }
+                TextButton({ Repo.undo(e.id); done = null }) { Text(s(R.string.undo), style = MaterialTheme.typography.labelLarge, color = p.ice) } } }
         }
     } }
 

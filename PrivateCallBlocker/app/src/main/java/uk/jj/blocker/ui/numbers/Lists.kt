@@ -70,9 +70,9 @@ private fun EntryRow(e: Entry, allow: Boolean, modifier: Modifier, onClick: () -
 @Composable
 fun NumberScreen(id: String, nav: Nav) {
     val st = Repo.state; val p = P; val c = LocalContext.current; val view = LocalView.current; val e = st.entry(id); val key = id.removeSuffix("*"); val range = id.endsWith("*"); val blocked = e != null && e in st.blocked; val allowed = e != null && !blocked
-    val covering = remember(st.blocked, st.allowed, id) { if (e != null || range) null else st.blocked.firstOrNull { it.covers(key) } }; val name = remember(key, Phone.contacts) { if (range) null else Phone.name(c, key) }
+    val covering = remember(st.blocked, st.allowed, id) { if (e != null || range) null else decide(st.copy(protect = true, rules = emptyMap()), key, false, 0).entry?.takeIf { it in st.blocked } }; val passes = remember(st.blocked, st.allowed, id) { e == null && !range && covering == null && st.allowed.any { it.covers(key) } }; val name = remember(key, Phone.contacts) { if (range) null else Phone.name(c, key) }
     val history = remember(st.calls, id) { st.calls.filter { if (range) it.number.startsWith(key) else it.number == key } }; var rename by remember { mutableStateOf(false) }; val urgent = remember(key) { Numbers.emergency(key) }
-    val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { Phone.refresh(c); if (!Phone.contacts) c.openAppSettings() }
+    val ask = rememberAsk(Manifest.permission.READ_CONTACTS, { openAppSettings() })
     val tint = if (blocked) e!!.act.colour() else if (allowed) p.ice else p.muted
     Page(s(if (range) R.string.range else R.string.number), nav::back) {
         Column(Modifier.fillMaxWidth().padding(top = 22.dp, bottom = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
@@ -80,7 +80,7 @@ fun NumberScreen(id: String, nav: Nav) {
             Text(e?.label?.ifBlank { null } ?: name ?: number, style = MaterialTheme.typography.headlineMedium, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 16.dp).semantics { heading() })
             if (!e?.label.isNullOrBlank() || name != null) Text(number, style = MaterialTheme.typography.titleMedium, color = p.muted, modifier = Modifier.padding(top = 4.dp))
             Text(if (range) s(R.string.any_of, count(remember(key) { Numbers.span(key) })) else about(key), style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 4.dp, bottom = 12.dp))
-            Pill(s(if (blocked) R.string.is_blocked else if (allowed) R.string.is_allowed else if (covering != null) R.string.is_covered else R.string.is_neither), if (covering != null) p.danger else tint, if (blocked || covering != null) Icons.Rounded.Block else if (allowed) Icons.Rounded.Check else null)
+            Pill(s(if (blocked) R.string.is_blocked else if (allowed || passes) R.string.is_allowed else if (covering != null) R.string.is_covered else R.string.is_neither), if (covering != null) p.danger else tint, if (blocked || covering != null) Icons.Rounded.Block else if (allowed || passes) Icons.Rounded.Check else null)
         }
         if (urgent) Text(s(R.string.add_emergency), style = MaterialTheme.typography.bodyMedium, color = p.warn, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
         else Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -91,7 +91,7 @@ fun NumberScreen(id: String, nav: Nav) {
         if (covering != null) GlassCard(Modifier.padding(top = 14.dp), padding = 10.dp) { RowItem(Icons.Rounded.Dialpad, s(R.string.covered_by), title(covering), p.danger, onClick = { nav.go("entry:${covering.id}") }) }
         if (blocked && !st.simple) { SectionLabel(s(R.string.on_ring)); Segments(listOf(s(R.string.act_cut), s(R.string.act_silent)), e!!.act.ordinal) { i -> Repo.change(id) { it.copy(act = Act.entries[i]) } }; Text(s(if (e.act == Act.CUT) R.string.act_cut_b else R.string.act_silent_b), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(start = 4.dp, top = 9.dp)) }
         if (e != null) GlassCard(Modifier.padding(top = 14.dp), padding = 10.dp) { RowItem(Icons.Rounded.Edit, s(R.string.add_name), e.label.ifBlank { s(R.string.add_name_hint) }, onClick = { rename = true }) }
-        if (blocked && !range && !Phone.contacts) GlassCard(Modifier.padding(top = 12.dp), tint = p.peri) { Text(s(R.string.saved_q), style = MaterialTheme.typography.titleSmall); Text(s(R.string.saved_b), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp, bottom = 12.dp)); SecondaryButton(s(R.string.contacts_yes), tint = p.peri) { ask.launch(Manifest.permission.READ_CONTACTS) } }
+        if (blocked && !range && !Phone.contacts) GlassCard(Modifier.padding(top = 12.dp), tint = p.peri) { Text(s(R.string.saved_q), style = MaterialTheme.typography.titleSmall); Text(s(R.string.saved_b), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp, bottom = 12.dp)); SecondaryButton(s(R.string.contacts_yes), tint = p.peri) { ask() } }
         if (!st.simple && !range && !allowed && covering == null && key.startsWith("+") && !urgent) { SectionLabel(s(R.string.more)); Neighbours(key) { Repo.block(it); view.thud(); nav.swap("entry:${it.id}") } }
         if (!st.simple && !range && name == null) GlassCard(padding = 10.dp) { RowItem(Icons.Rounded.PersonAdd, s(R.string.save_contact), s(R.string.save_contact_sub), onClick = { c.go(Intent(ContactsContract.Intents.Insert.ACTION).setType(ContactsContract.RawContacts.CONTENT_TYPE).putExtra(ContactsContract.Intents.Insert.PHONE, key)) }) }
         SectionLabel(s(R.string.history)); if (history.isEmpty()) Text(s(R.string.history_none), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(horizontal = 4.dp)) else GlassCard(padding = 8.dp) { history.take(30).forEach { CallRow(it, null, date = true, plain = !range) } }

@@ -28,7 +28,7 @@ data class RuleSet(val on: Boolean = false, val act: Act = Act.SILENCE, val from
 /** Why a call was stopped or let through. */
 enum class Why { OK, OWN, RANGE, ALLOWED, CONTACT, RANG, WAITING, REPEAT, EMERGENCY, OFF, WITHHELD, FOREIGN, PREMIUM, FAKE, UNISSUED, UNKNOWN }
 
-/** One call from a number that isn't in the phone's contacts. An empty [number] means it was withheld. */
+/** One call from a number that isn't in the phone's contacts, or from a contact the user has blocked. An empty [number] means it was withheld. */
 data class CallRecord(val at: Long, val number: String, val act: Act?, val why: Why, val by: String = "")
 
 enum class After { CARD, NOTICE, OFF }

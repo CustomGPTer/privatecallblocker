@@ -15,16 +15,16 @@ import kotlin.concurrent.thread
 class ScreenService : CallScreeningService() {
     override fun onScreenCall(d: Call.Details) {
         val began = SystemClock.elapsedRealtime(); val number = numberOf(d.handle)
-        if (d.callDirection != Call.Details.DIRECTION_INCOMING) { if (!number.isNullOrEmpty()) thread(name = "rang") { if (Repo.ready(8_000)) { Repo.dialled(Numbers.key(number), Repo.now()); Repo.settle() } }; return }
+        if (d.callDirection != Call.Details.DIRECTION_INCOMING) { if (!number.isNullOrEmpty()) thread(name = "rang") { if (Repo.ready(8_000)) { Repo.dialled(Numbers.dialled(number), Repo.now()); Repo.settle() } }; return }
         thread(name = "screen") {
             // If anything at all goes wrong, the call rings as normal. A missed scam is better than a missed emergency.
             // The list is waited for first, because that's also when the app learns which country the SIM is from.
-            var key: String? = null
-            val v = try { if (number != null && Repo.ready(3_500)) { val k = Numbers.key(number); key = k; decide(Repo.state, k, Phone.saved(this, k), Repo.now()) } else Verdict(null, Why.OK) } catch (_: Exception) { Verdict(null, Why.OK) }
+            var key: String? = null; var saved = false
+            val v = try { if (number != null && Repo.ready(3_500)) { val k = Numbers.key(number); key = k; saved = Phone.saved(this, k); decide(Repo.state, k, saved, Repo.now()) } else Verdict(null, Why.OK) } catch (_: Exception) { Verdict(null, Why.OK) }
             respondToCall(d, answer(v))
             // Android stops waiting after five seconds and lets the call ring, so a late answer is never counted as a stopped call.
             val late = SystemClock.elapsedRealtime() - began > 4_500; val real = if (late) Verdict(null, Why.OK) else v
-            val k = key ?: return@thread; if (real.why == Why.CONTACT) return@thread
+            val k = key ?: return@thread; if (!keeps(real, saved)) return@thread
             val at = Repo.now(); Repo.record(k, real, at)
             if (real.act != null) { if (Repo.state.tell) Notices.stopped(this, k, real, at) } else if (k.isNotEmpty() && Repo.state.after != After.OFF && real.why in ASK) Notices.recent(this, k)
             Repo.settle()
@@ -34,6 +34,9 @@ class ScreenService : CallScreeningService() {
     companion object {
         /** Calls worth offering to block afterwards. */
         val ASK = setOf(Why.OK, Why.OFF, Why.REPEAT, Why.WAITING)
+
+        /** Whether a call goes in the history. Someone saved is only ever noted when the user has blocked them. */
+        fun keeps(v: Verdict, saved: Boolean) = v.act != null || (!saved && v.why != Why.CONTACT)
 
         /** The caller's number, an empty text when it was withheld, or null for something that isn't a phone number, such as an internet call. */
         fun numberOf(h: Uri?): String? = when {

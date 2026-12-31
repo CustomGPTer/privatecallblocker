@@ -81,7 +81,7 @@
     <string name="tip_rules_b">ज़्यादातर लोगों के लिए अपनी सूची काफ़ी है। एक्स्ट्रा तभी जोड़ें जब किसी तरह की कॉल बार-बार परेशान करे।</string>
     <string name="never_miss">ज़रूरी कॉल न छूटे</string>
     <string name="repeat">दोबारा कॉल करने वालों को आने दें</string>
-    <string name="repeat_b">5 मिनट में दो बार आई कॉल एक्स्ट्रा से निकल जाती है, पर नकली या आपके ब्लॉक किए नंबर से नहीं</string>
+    <string name="repeat_b">5 मिनट में दो बार आई कॉल एक्स्ट्रा से निकल जाती है। छिपे, नकली या आपके ब्लॉक किए नंबरों पर यह लागू नहीं होता।</string>
     <string name="rang">जिन नंबरों पर मैंने कॉल की, उन्हें आने दें</string>
     <string name="rang_b">आपकी कॉल के बाद 30 दिन तक</string>
     <string name="not_sure">याद नहीं क्या सेट किया है?</string>
@@ -106,7 +106,7 @@
     <string name="add_tip_range">जैसे 0203 812 से शुरू होने वाला हर नंबर ब्लॉक हो जाता है</string>
     <string name="add_more">बाकी नंबर लिखें</string>
     <string name="add_short">कुछ और अंक जोड़ें</string>
-    <string name="add_nothing">पेस्ट करने के लिए कोई नंबर नहीं है</string>
+    <string name="add_nothing">इसमें कोई फ़ोन नंबर नहीं है</string>
     <string name="add_emergency">आपातकालीन नंबर ब्लॉक नहीं हो सकते</string>
     <string name="add_covers">%1$s में %2$s नंबर आते हैं</string>
     <string name="add_wide">%1$s में %2$s नंबर आते हैं। पक्का?</string>
@@ -167,7 +167,7 @@
     <string name="history">इतिहास</string>
     <string name="history_none">यहाँ से अभी कोई कॉल नहीं</string>
     <string name="tip_calls">ब्लॉक करने के लिए बाएँ खिसकाएँ</string>
-    <string name="tip_calls_b">या “ब्लॉक करें” दबाएँ। हर कॉल पर लिखा होता है कि वह क्यों रोकी गई या आने दी गई। आपके संपर्कों की कॉल यहाँ कभी नहीं रखी जातीं।</string>
+    <string name="tip_calls_b">या “ब्लॉक करें” दबाएँ। हर कॉल पर लिखा होता है कि वह क्यों रोकी गई या आने दी गई। आपके संपर्कों की कॉल यहाँ तभी रखी जाती हैं जब आपने उन्हें ब्लॉक किया हो।</string>
     <string name="calls_all">सभी</string>
     <string name="calls_stopped">रोकी गईं</string>
     <string name="calls_through">आने दीं</string>
@@ -262,7 +262,7 @@
     <string name="pr_2">आपकी सूचियाँ एन्क्रिप्टेड हैं</string>
     <string name="pr_2b">चाबी फ़ोन के सुरक्षित हार्डवेयर में रहती है और वहाँ से कभी नहीं निकलती</string>
     <string name="pr_3">संपर्क निजी रहते हैं</string>
-    <string name="pr_3b">सेव किए लोगों की कॉल कभी दर्ज नहीं होतीं, और ऐप आपकी अनुमति से ही संपर्क देखता है</string>
+    <string name="pr_3b">सेव किए लोगों की कॉल तभी दर्ज होती हैं जब आपने उन्हें ब्लॉक किया हो, और ऐप आपकी अनुमति से ही संपर्क देखता है</string>
     <string name="pr_4">इतिहास आपका है</string>
     <string name="pr_4b">यह आपके चुने समय के बाद खुद मिट जाता है, या चाहें तो तुरंत</string>
     <string name="pr_5">कोई ट्रैकिंग नहीं</string>

@@ -49,7 +49,15 @@ object Numbers {
 
     /** The country a number belongs to, or null when it doesn't say. */
     fun region(key: String): String? = parse(key)?.takeIf { key.startsWith("+") }?.let { n -> util.getRegionCodeForNumber(n)?.takeIf { it != "001" } ?: util.getRegionCodeForCountryCode(n.countryCode).takeIf { it.length == 2 } }
-    fun foreign(key: String) = key.startsWith("+") && parse(key)?.let { it.countryCode != util.getCountryCodeForRegion(home) } == true
+    /** Dialling codes shared by separate countries, such as +1 for the United States, Canada and Jamaica. Jersey, Guernsey and the Isle of Man count as home in the UK. */
+    private val SHARED = setOf(1, 7)
+    private val PLACED = setOf(PhoneNumberType.FIXED_LINE, PhoneNumberType.MOBILE, PhoneNumberType.FIXED_LINE_OR_MOBILE)
+    fun foreign(key: String): Boolean { if (!key.startsWith("+")) return false; val here = util.getCountryCodeForRegion(home); val n = parse(key) ?: return !key.startsWith("+$here")
+        // With a shared code, only a landline or mobile says which country it's from. A freephone number belongs to all of them.
+        return n.countryCode != here || (here in SHARED && util.getNumberType(n) in PLACED && util.getRegionCodeForNumber(n).let { it != null && it != home }) }
+
+    /** A number the user has rung, without the code they put in front to hide or show their own, such as 141 in the UK. */
+    fun dialled(raw: String): String { var t = raw.filter { it.isDigit() || it in "+*#" }.replace(Regex("^[*#]31#"), ""); if (home == "GB") t = t.replace(Regex("^(141|1470)(?=[0+])"), ""); if (util.getCountryCodeForRegion(home) == 1) t = t.replace(Regex("^\\*(67|82)"), ""); return key(t) }
 
     fun type(key: String): PhoneNumberType = if (!key.startsWith("+")) PhoneNumberType.UNKNOWN else parse(key)?.let(util::getNumberType) ?: PhoneNumberType.UNKNOWN
     fun premium(key: String) = type(key).let { it == PhoneNumberType.PREMIUM_RATE || it == PhoneNumberType.PERSONAL_NUMBER }
@@ -91,5 +99,6 @@ object Numbers {
 
     /** Formats a number while it's being typed. */
     fun typing(raw: String): String { val t = raw.filter { it.isDigit() || it == '+' }; val f = util.getAsYouTypeFormatter(home); var out = ""; t.forEach { out = f.inputDigit(it) }; return out }
-    fun countries(): List<String> = util.supportedRegions.filter { it.length == 2 && it != home }
+    /** The countries that count as abroad. */
+    fun countries(): List<String> { val here = util.getCountryCodeForRegion(home); return util.supportedRegions.filter { it.length == 2 && it != home && (here in SHARED || util.getCountryCodeForRegion(it) != here) } }
 }

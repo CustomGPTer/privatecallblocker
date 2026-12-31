@@ -81,7 +81,7 @@
     <string name="tip_rules_b">Большинству хватает своего списка. Включайте что-то ещё, только если какие-то звонки продолжают мешать.</string>
     <string name="never_miss">Не пропустить важный звонок</string>
     <string name="repeat">Разрешать повторные звонки</string>
-    <string name="repeat_b">Два звонка за 5 минут пройдут, но не с выдуманного или заблокированного вами номера</string>
+    <string name="repeat_b">Два звонка за 5 минут пройдут. Это не касается скрытых, выдуманных и заблокированных вами номеров.</string>
     <string name="rang">Разрешать номера, на которые я звонил</string>
     <string name="rang_b">30 дней после вашего звонка</string>
     <string name="not_sure">Не помните, что настроено?</string>
@@ -106,7 +106,7 @@
     <string name="add_tip_range">Например, 0203 812 блокирует все номера с таким началом</string>
     <string name="add_more">Введите номер до конца</string>
     <string name="add_short">Добавьте ещё несколько цифр</string>
-    <string name="add_nothing">Нет номера для вставки</string>
+    <string name="add_nothing">Здесь нет номера телефона</string>
     <string name="add_emergency">Экстренные номера нельзя заблокировать</string>
     <string name="add_covers">%1$s — это %2$s номеров</string>
     <string name="add_wide">%1$s — это %2$s номеров. Точно?</string>
@@ -167,7 +167,7 @@
     <string name="history">История</string>
     <string name="history_none">Звонков отсюда ещё не было</string>
     <string name="tip_calls">Смахните влево, чтобы заблокировать</string>
-    <string name="tip_calls_b">Или нажмите «Блокировать». У каждого звонка видно, почему он остановлен или прошёл. Звонки контактов здесь не хранятся.</string>
+    <string name="tip_calls_b">Или нажмите «Блокировать». У каждого звонка видно, почему он остановлен или прошёл. Звонки контактов хранятся, только если вы их заблокировали.</string>
     <string name="calls_all">Все</string>
     <string name="calls_stopped">Остановлены</string>
     <string name="calls_through">Прошли</string>
@@ -262,7 +262,7 @@
     <string name="pr_2">Списки зашифрованы</string>
     <string name="pr_2b">Ключ хранится в защищённом модуле телефона и никогда его не покидает</string>
     <string name="pr_3">Контакты остаются личными</string>
-    <string name="pr_3b">Звонки сохранённых людей не записываются, а контакты приложение видит только с вашего разрешения</string>
+    <string name="pr_3b">Звонки сохранённых людей записываются, только если вы их заблокировали, а контакты приложение видит только с вашего разрешения</string>
     <string name="pr_4">История принадлежит вам</string>
     <string name="pr_4b">Она удаляется сама через выбранный срок, а при желании сразу</string>
     <string name="pr_5">Никакой слежки</string>

@@ -39,6 +39,15 @@ fun decide(s: AppState, number: String, contact: Boolean, now: Long): Verdict {
 /** A number nobody has can be shown again and again, so ringing twice doesn't earn it anything. A match on an old list isn't sure enough for that. */
 private fun madeUp(s: AppState, n: String, now: Long) = s.rule(Rule.FAKE).let { it.on && it.works(minuteOf(now)) } && (Numbers.fake(n) || (Issued.never(n) && !Issued.old(now)))
 
+/**
+ * Whether to ask "Who was that?" about [n], whose call has just ended. Android says when any call with someone unsaved
+ * ends, including one the user made, and one that rang without a sound because they asked for that.
+ */
+fun askAbout(s: AppState, n: String, last: CallRecord?, answered: Boolean, now: Long): Boolean { if (!s.setUp || s.after == After.OFF || Numbers.emergency(n) || s.blocked.any { it.covers(n) } || s.allowed.any { it.covers(n) }) return false
+    val came = last?.takeIf { it.number == n } ?: s.calls.firstOrNull { it.number == n }; val rang = s.dialled[n]
+    if (rang != null && rang > (came?.at ?: 0) && now - rang < 6 * 3_600_000L) return false
+    return answered || came?.act != Act.SILENCE }
+
 /** Minutes since midnight on the phone's own clock. */
 fun minuteOf(at: Long): Int = Instant.ofEpochMilli(at).atZone(ZoneId.systemDefault()).let { it.hour * 60 + it.minute }
 

@@ -81,7 +81,7 @@
     <string name="tip_rules_b">Votre propre liste suffit à la plupart des gens. Ajoutez un extra seulement si un type d’appel continue de vous déranger.</string>
     <string name="never_miss">Ne ratez aucun appel important</string>
     <string name="repeat">Laisser passer ceux qui rappellent</string>
-    <string name="repeat_b">Appeler deux fois en 5 minutes passe les extras, sauf depuis un numéro inventé ou que vous avez bloqué</string>
+    <string name="repeat_b">Deux appels en 5 minutes passent les extras. Cela ne marche pas pour les numéros masqués, inventés ou que vous avez bloqués.</string>
     <string name="rang">Laisser passer les numéros que j’ai appelés</string>
     <string name="rang_b">Pendant 30 jours après votre appel</string>
     <string name="not_sure">Un doute sur vos réglages ?</string>
@@ -106,7 +106,7 @@
     <string name="add_tip_range">Par exemple, 0203 812 bloque tous les numéros qui commencent ainsi</string>
     <string name="add_more">Saisissez la suite du numéro</string>
     <string name="add_short">Ajoutez quelques chiffres</string>
-    <string name="add_nothing">Aucun numéro à coller</string>
+    <string name="add_nothing">Il n’y a aucun numéro là-dedans</string>
     <string name="add_emergency">Les numéros d’urgence ne peuvent pas être bloqués</string>
     <string name="add_covers">%1$s couvre %2$s numéros</string>
     <string name="add_wide">%1$s couvre %2$s numéros. Vous êtes sûr ?</string>
@@ -167,7 +167,7 @@
     <string name="history">Historique</string>
     <string name="history_none">Aucun appel d’ici pour l’instant</string>
     <string name="tip_calls">Glissez à gauche pour bloquer</string>
-    <string name="tip_calls_b">Ou touchez « Bloquer ». Chaque appel indique pourquoi il a été arrêté ou non. Les appels de vos contacts ne sont jamais gardés ici.</string>
+    <string name="tip_calls_b">Ou touchez « Bloquer ». Chaque appel indique pourquoi il a été arrêté ou non. Les appels de vos contacts ne sont gardés que si vous les avez bloqués.</string>
     <string name="calls_all">Tous</string>
     <string name="calls_stopped">Arrêtés</string>
     <string name="calls_through">Passés</string>
@@ -262,7 +262,7 @@
     <string name="pr_2">Vos listes sont chiffrées</string>
     <string name="pr_2b">La clé est dans le matériel sécurisé du téléphone et n’en sort jamais</string>
     <string name="pr_3">Vos contacts restent privés</string>
-    <string name="pr_3b">Les appels des personnes enregistrées ne sont jamais notés, et l’app ne voit vos contacts que si vous l’autorisez</string>
+    <string name="pr_3b">Les appels des personnes enregistrées ne sont notés que si vous les avez bloquées, et l’app ne voit vos contacts que si vous l’autorisez</string>
     <string name="pr_4">L’historique est à vous</string>
     <string name="pr_4b">Il s’efface seul après la durée choisie, ou tout de suite si vous préférez</string>
     <string name="pr_5">Aucun suivi</string>

@@ -50,14 +50,14 @@ fun guarding(s: AppState) = if (!Phone.able) Guarding.CANT else if (!Phone.held)
 
 /** Opens Android's own "make this your call screening app" question. Once someone has said no twice Android stops asking, so its settings page is opened instead. */
 @Composable
-fun askRole(onYes: () -> Unit = {}): () -> Unit { val c = LocalContext.current; val v = LocalView.current; var at by remember { mutableLongStateOf(0) }; val go = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { Phone.refresh(c); if (Phone.held) { Repo.update { s -> s.copy(protect = true) }; v.thud(); onYes() } else if (android.os.SystemClock.elapsedRealtime() - at < 700) c.go(android.content.Intent(android.provider.Settings.ACTION_MANAGE_DEFAULT_APPS_SETTINGS)) }
+fun askRole(onYes: () -> Unit = {}): () -> Unit { val c = LocalContext.current; val v = LocalView.current; var at by remember { mutableLongStateOf(0) }; val go = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { Phone.refresh(c); if (Phone.held) { Repo.update { s -> s.copy(protect = true) }; v.thud(); onYes() } else if (android.os.SystemClock.elapsedRealtime() - at < 1_200) c.go(android.content.Intent(android.provider.Settings.ACTION_MANAGE_DEFAULT_APPS_SETTINGS)) }
     return { at = android.os.SystemClock.elapsedRealtime(); Phone.askRole(c)?.let(go::launch) } }
 
 @Composable
 fun HomeTab(nav: Nav) {
     val st = Repo.state; val p = P; val g = guarding(st); val turnOn = askRole(); val view = LocalView.current; val week = remember(st.calls, Now.ms / 60_000) { st.calls.count { it.act != null && Now.ms - it.at < 7 * 86_400_000L } }
     // The newest call that got through from a number the user hasn't decided about yet.
-    val recent = remember(st.calls, st.blocked, st.allowed) { uk.jj.blocker.ui.simple.undecided(st, Now.ms) }
+    val c = LocalContext.current; val recent = remember(st.calls, st.blocked, st.allowed, Now.visits) { uk.jj.blocker.ui.simple.undecided(st, Now.ms)?.takeIf { Phone.name(c, it.number) == null } }
     Page(null) {
         Row(Modifier.fillMaxWidth().padding(top = 14.dp), verticalAlignment = Alignment.CenterVertically) {
             Canvas(Modifier.size(34.dp)) { mark(p, Offset(size.width / 2, size.height / 2), size.width * 1.15f) }; Spacer(Modifier.width(10.dp)); Text(s(R.string.app_name), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f).semantics { heading() })

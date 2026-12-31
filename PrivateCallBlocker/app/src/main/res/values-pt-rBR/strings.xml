@@ -81,7 +81,7 @@
     <string name="tip_rules_b">Para a maioria, a própria lista basta. Ligue um extra só se um tipo de ligação continuar incomodando.</string>
     <string name="never_miss">Não perca ligações importantes</string>
     <string name="repeat">Deixar passar quem insiste</string>
-    <string name="repeat_b">Ligar duas vezes em 5 minutos passa pelos extras, mas não de um número inventado ou que você bloqueou</string>
+    <string name="repeat_b">Duas ligações em 5 minutos passam pelos extras. Não vale para números ocultos, inventados ou que você bloqueou.</string>
     <string name="rang">Deixar passar números para os quais liguei</string>
     <string name="rang_b">Por 30 dias depois da sua ligação</string>
     <string name="not_sure">Não lembra o que configurou?</string>
@@ -106,7 +106,7 @@
     <string name="add_tip_range">Por exemplo, 0203 812 bloqueia todo número que começa assim</string>
     <string name="add_more">Digite o resto do número</string>
     <string name="add_short">Mais alguns dígitos</string>
-    <string name="add_nothing">Não há número para colar</string>
+    <string name="add_nothing">Não há número de telefone aí</string>
     <string name="add_emergency">Números de emergência não podem ser bloqueados</string>
     <string name="add_covers">%1$s abrange %2$s números</string>
     <string name="add_wide">%1$s abrange %2$s números. Tem certeza?</string>
@@ -167,7 +167,7 @@
     <string name="history">Histórico</string>
     <string name="history_none">Nenhuma ligação daqui ainda</string>
     <string name="tip_calls">Deslize para a esquerda para bloquear</string>
-    <string name="tip_calls_b">Ou toque em “Bloquear”. Cada ligação mostra por que foi parada ou passou. As dos seus contatos nunca ficam aqui.</string>
+    <string name="tip_calls_b">Ou toque em “Bloquear”. Cada ligação mostra por que foi parada ou passou. As dos seus contatos só ficam aqui se você os bloqueou.</string>
     <string name="calls_all">Todas</string>
     <string name="calls_stopped">Paradas</string>
     <string name="calls_through">Passaram</string>
@@ -262,7 +262,7 @@
     <string name="pr_2">Suas listas são criptografadas</string>
     <string name="pr_2b">A chave fica no hardware seguro do celular e nunca sai de lá</string>
     <string name="pr_3">Contatos continuam privados</string>
-    <string name="pr_3b">Ligações de pessoas salvas nunca são registradas, e o app só vê seus contatos se você permitir</string>
+    <string name="pr_3b">Ligações de pessoas salvas só são registradas se você as bloqueou, e o app só vê seus contatos se você permitir</string>
     <string name="pr_4">O histórico é seu</string>
     <string name="pr_4b">Ele se apaga sozinho depois do tempo que você escolher, ou na hora se preferir</string>
     <string name="pr_5">Sem rastreamento</string>

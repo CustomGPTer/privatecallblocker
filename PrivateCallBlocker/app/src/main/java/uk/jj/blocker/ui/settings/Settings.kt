@@ -37,19 +37,19 @@ import uk.jj.blocker.ui.theme.P
 @Composable
 fun SettingsTab(nav: Nav) {
     val st = Repo.state; val c = LocalContext.current; val p = P; var erase by remember { mutableStateOf(false) }; val turnOn = askRole()
-    val note = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { Phone.refresh(c); if (!Phone.notices) c.openNotificationSettings() }; val people = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { Phone.refresh(c); if (!Phone.contacts) c.openAppSettings() }
+    val note = rememberAsk("android.permission.POST_NOTIFICATIONS", { openNotificationSettings() }); val people = rememberAsk(Manifest.permission.READ_CONTACTS, { openAppSettings() })
     @Composable fun <T> chips(all: List<Pair<T, Int>>, now: T, set: (T) -> Unit) = FlowRow(Modifier.padding(top = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { all.forEach { (k, t) -> ToggleChip(s(t), now == k) { set(k) } } }
     Page(s(R.string.tab_settings)) {
         SectionLabel(s(R.string.set_guard), Modifier.padding(top = 0.dp))
         GlassCard(padding = 10.dp) {
             if (Phone.held) SwitchRow(s(R.string.set_protect), s(if (st.protect) R.string.set_protect_on else R.string.set_protect_off), st.protect, Icons.Rounded.VerifiedUser, if (st.protect) p.ice else p.warn) { on -> Repo.update { it.copy(protect = on) } }
             else RowItem(Icons.Rounded.VerifiedUser, s(if (Phone.able) R.string.h_turn_on else R.string.no_calls), s(if (Phone.able) R.string.h_not_b else R.string.no_calls_b), p.warn, onClick = if (Phone.able) turnOn else null)
-            RowItem(Icons.Rounded.Person, s(R.string.set_contacts), s(if (Phone.contacts) R.string.set_contacts_on else R.string.set_contacts_off), if (Phone.contacts) p.ice else p.peri, onClick = { if (Phone.contacts) c.openAppSettings() else people.launch(Manifest.permission.READ_CONTACTS) })
+            RowItem(Icons.Rounded.Person, s(R.string.set_contacts), s(if (Phone.contacts) R.string.set_contacts_on else R.string.set_contacts_off), if (Phone.contacts) p.ice else p.peri, onClick = { if (Phone.contacts) c.openAppSettings() else people() })
         }
         SectionLabel(s(R.string.set_after)); GlassCard { Text(s(R.string.set_after_q), style = MaterialTheme.typography.titleMedium); chips(listOf(After.CARD to R.string.after_card, After.NOTICE to R.string.after_note, After.OFF to R.string.after_off), st.after) { k -> Repo.update { it.copy(after = k) } }
             Text(s(when (st.after) { After.CARD -> R.string.after_card_b; After.NOTICE -> R.string.after_note_b; After.OFF -> R.string.after_off_b }), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 10.dp)) }
         SectionLabel(s(R.string.set_notes)); GlassCard(padding = 10.dp) { SwitchRow(s(R.string.set_tell), s(R.string.set_tell_b), st.tell, Icons.Rounded.Notifications) { on -> Repo.update { it.copy(tell = on) } }
-            if (!Phone.notices) RowItem(Icons.Rounded.NotificationsOff, s(R.string.notes_off), s(R.string.notes_off_b), p.warn, onClick = { if (Build.VERSION.SDK_INT >= 33) note.launch(Manifest.permission.POST_NOTIFICATIONS) else c.openNotificationSettings() }) }
+            if (!Phone.notices) RowItem(Icons.Rounded.NotificationsOff, s(R.string.notes_off), s(R.string.notes_off_b), p.warn, onClick = { if (Build.VERSION.SDK_INT >= 33) note() else c.openNotificationSettings() }) }
         SectionLabel(s(R.string.set_history)); GlassCard { Text(s(R.string.set_keep), style = MaterialTheme.typography.titleMedium); chips(listOf(30 to R.string.keep_30, 90 to R.string.keep_90, 365 to R.string.keep_365, 0 to R.string.keep_0), st.keepDays) { k -> Repo.update { x -> x.copy(keepDays = k, calls = x.calls) }; Repo.tidy() }; Text(s(if (st.keepDays == 0 && st.repeat) R.string.set_keep_0b else R.string.set_keep_b), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 10.dp)) }
         SectionLabel(s(R.string.set_lock)); uk.jj.blocker.ui.lock.LockCard()
         SectionLabel(s(R.string.set_files)); GlassCard(padding = 10.dp) { RowItem(Icons.Rounded.SettingsBackupRestore, s(R.string.set_files), s(R.string.set_files_sub), onClick = { nav.go("files") }) }
@@ -64,7 +64,7 @@ fun SettingsTab(nav: Nav) {
             RowItem(Icons.Rounded.Info, s(R.string.about, s(R.string.app_name)), s(R.string.version, BuildConfig.VERSION_NAME), onClick = { nav.go("about") }); RowItem(Icons.Rounded.Apps, s(R.string.more_apps), "torusapps.com", onClick = { c.openPage("https://torusapps.com/") }) }
         Spacer(Modifier.height(18.dp)); GlassCard(padding = 10.dp) { RowItem(Icons.Rounded.DeleteForever, s(R.string.erase), s(R.string.erase_sub), p.danger, onClick = { erase = true }) }
     }
-    if (erase) Confirm(s(R.string.erase), s(R.string.erase_b), s(R.string.erase_yes), { erase = false }, p.danger) { erase = false; Repo.erase() }
+    if (erase) Confirm(s(R.string.erase), s(R.string.erase_b), s(R.string.erase_yes), { erase = false }, p.danger) { erase = false; Repo.erase(); uk.jj.blocker.call.Notices.clear(c) }
 }
 
 @Composable
@@ -83,6 +83,6 @@ fun AboutScreen(nav: Nav) { val c = LocalContext.current; val p = P; val name = 
     } }
 
 @Composable
-fun UnreadableScreen() { var ask by remember { mutableStateOf(false) }
+fun UnreadableScreen() { val c = LocalContext.current; var ask by remember { mutableStateOf(false) }
     Page(null, bottom = { SecondaryButton(s(R.string.bad_reset), tint = P.danger) { ask = true } }) { Spacer(Modifier.height(80.dp.orShort(16.dp))); IconTile(Icons.Rounded.LockReset, P.warn, 76.dp); Text(s(R.string.bad), style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(top = 20.dp)); Text(s(R.string.bad_b), style = MaterialTheme.typography.bodyLarge, color = P.muted, modifier = Modifier.padding(top = 10.dp)) }
-    if (ask) Confirm(s(R.string.bad_reset), s(R.string.erase_b), s(R.string.erase_yes), { ask = false }, P.danger) { ask = false; Repo.erase() } }
+    if (ask) Confirm(s(R.string.bad_reset), s(R.string.erase_b), s(R.string.erase_yes), { ask = false }, P.danger) { ask = false; Repo.erase(); uk.jj.blocker.call.Notices.clear(c) } }

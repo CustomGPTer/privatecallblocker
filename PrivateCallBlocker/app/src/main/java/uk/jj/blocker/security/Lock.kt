@@ -31,9 +31,10 @@ object Gate {
 
     fun pass() { open = true; leftAt = 0 }
     fun shutNow() { open = false }
-    /** Android's own file picker covers the app, which would otherwise count as leaving it. */
+    /** Android's own file and contact pickers cover the app, which would otherwise count as leaving it. */
     fun hold() { heldUntil = now() + 10 * 60_000L }
-    fun release() { heldUntil = 0 }
+    /** Android hands over what was picked before the app is back on screen, so [back] is what ends the wait then. */
+    fun release() { if (leftAt == 0L) heldUntil = 0 }
     fun left() { leftAt = now() }
     fun back() { if (leftAt > 0 && now() > heldUntil && now() - leftAt >= Repo.state.lockMinutes * 60_000L) open = false; leftAt = 0; heldUntil = 0 }
 }

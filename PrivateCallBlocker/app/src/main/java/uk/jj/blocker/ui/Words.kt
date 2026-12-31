@@ -76,6 +76,17 @@ fun loop(ms: Int, rest: Float = 0f, back: Boolean = false): State<Float> {
     return rememberInfiniteTransition(label = "loop").animateFloat(0f, 1f, infiniteRepeatable(tween(ms, easing = if (back) FastOutSlowInEasing else LinearEasing), if (back) RepeatMode.Reverse else RepeatMode.Restart), label = "loop")
 }
 
+/**
+ * Asks Android for a permission. Once someone has said no for good, Android answers by itself without asking, so [blocked]
+ * opens the phone's settings instead. A no that was given just now is taken as a no.
+ */
+@Composable
+fun rememberAsk(permission: String, blocked: Context.() -> Unit, then: () -> Unit = {}): () -> Unit { val c = LocalContext.current; val a = c as? android.app.Activity; var before by remember { mutableStateOf(false) }
+    // Android only suggests explaining between the first no and the last, so no suggestion before or after means it never asked.
+    fun explain() = a?.shouldShowRequestPermissionRationale(permission) == true
+    val go = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.RequestPermission()) { yes -> uk.jj.blocker.call.Phone.refresh(c); if (!yes && !before && !explain()) c.blocked() else then() }
+    return { before = explain(); go.launch(permission) } }
+
 private fun Context.start(i: Intent) = try { startActivity(i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); true } catch (_: ActivityNotFoundException) { false } catch (_: SecurityException) { false }
 fun Context.go(i: Intent) = start(i)
 const val PAGE = "https://torusapps.com/privatecallblocker/"

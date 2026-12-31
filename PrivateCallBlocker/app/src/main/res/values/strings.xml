@@ -80,7 +80,7 @@
     <string name="tip_rules_b">Blocking your own list is enough for most people. Add an extra only if a certain kind of call keeps bothering you.</string>
     <string name="never_miss">Never miss a call that matters</string>
     <string name="repeat">Let repeat callers through</string>
-    <string name="repeat_b">Ringing twice in 5 minutes gets past the extras, but not from a made-up number or one you\'ve blocked</string>
+    <string name="repeat_b">Ringing twice in 5 minutes gets past the extras. It doesn\'t work for withheld or made-up numbers, or any you\'ve blocked.</string>
     <string name="rang">Let through numbers I\'ve rung</string>
     <string name="rang_b">For 30 days after you ring them</string>
     <string name="not_sure">Not sure what you\'ve set?</string>
@@ -105,7 +105,7 @@
     <string name="add_tip_range">For example 0203 812 blocks every number that starts that way</string>
     <string name="add_more">Keep typing the rest of the number</string>
     <string name="add_short">Add a few more digits</string>
-    <string name="add_nothing">There\'s no phone number to paste</string>
+    <string name="add_nothing">There\'s no phone number in that</string>
     <string name="add_emergency">Emergency numbers can\'t be blocked</string>
     <string name="add_covers">%1$s covers %2$s numbers</string>
     <string name="add_wide">%1$s covers %2$s numbers. Are you sure?</string>
@@ -166,7 +166,7 @@
     <string name="history">History</string>
     <string name="history_none">No calls from here yet</string>
     <string name="tip_calls">Swipe left to block</string>
-    <string name="tip_calls_b">Or tap Block. Every call shows why it was stopped or let through. Calls from your contacts are never kept here.</string>
+    <string name="tip_calls_b">Or tap Block. Every call shows why it was stopped or let through. Calls from your contacts are only kept if you\'ve blocked them.</string>
     <string name="calls_all">All</string>
     <string name="calls_stopped">Stopped</string>
     <string name="calls_through">Got through</string>
@@ -261,7 +261,7 @@
     <string name="pr_2">Your lists are encrypted</string>
     <string name="pr_2b">The key is held in your phone\'s secure hardware and never leaves it</string>
     <string name="pr_3">Contacts stay private</string>
-    <string name="pr_3b">Calls from people you\'ve saved are never recorded, and the app only sees your contacts if you allow it</string>
+    <string name="pr_3b">Calls from people you\'ve saved are only recorded if you\'ve blocked them, and the app only sees your contacts if you allow it</string>
     <string name="pr_4">History is yours</string>
     <string name="pr_4b">It\'s deleted by itself after the time you choose, or straight away if you prefer</string>
     <string name="pr_5">No tracking</string>

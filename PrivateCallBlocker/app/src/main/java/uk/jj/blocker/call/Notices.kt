@@ -28,7 +28,7 @@ object Notices {
         NotificationChannel(STOPPED, c.getString(R.string.ch_stopped), NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) },
         NotificationChannel(RECENT, c.getString(R.string.ch_recent), NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) }))
     private fun open(c: Context, route: String) = PendingIntent.getActivity(c, route.hashCode(), Intent(c, MainActivity::class.java).setAction("open").putExtra("route", route).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
-    private fun action(c: Context, what: String, number: String, id: Int, label: Int) = Notification.Action.Builder(null as Icon?, c.getString(label), PendingIntent.getBroadcast(c, (what + number).hashCode(), Intent(c, NoticeReceiver::class.java).setAction(what).putExtra("number", number).putExtra("id", id), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)).build()
+    private fun action(c: Context, what: String, number: String, id: Int, label: Int) = Notification.Action.Builder(null as Icon?, c.getString(label), PendingIntent.getBroadcast(c, (what + number).hashCode(), Intent(c, NoticeReceiver::class.java).setAction(what).putExtra("number", number).putExtra("id", id), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)).apply { if (android.os.Build.VERSION.SDK_INT >= 31) setAuthenticationRequired(true) }.build() // Nobody can change the lists from a locked phone.
     private fun base(c: Context, channel: String, title: String, text: String?, hidden: Int): Notification.Builder { channels(c)
         fun b() = Notification.Builder(c, channel).setSmallIcon(R.drawable.ic_notify).setColor(0xFF3FA9F5.toInt())
         return b().setContentTitle(title).setContentText(text).setAutoCancel(true).setVisibility(Notification.VISIBILITY_PRIVATE).setPublicVersion(b().setContentTitle(c.getString(hidden)).build()) }
@@ -44,6 +44,8 @@ object Notices {
     fun recent(app: Context, number: String) { val c = Lang.wrap(app); if (!allowed(c)) return
         manager(c).notify(RECENT_ID, base(c, RECENT, c.getString(R.string.n_call, Numbers.pretty(number)), c.getString(R.string.n_call_sub), R.string.n_call_hidden).setContentIntent(open(c, "number:$number")).addAction(action(c, "block", number, RECENT_ID, R.string.block)).build()) }
     fun clearRecent(c: Context) = manager(c).cancel(RECENT_ID)
+    /** Takes every notification away, because they can show numbers. */
+    fun clear(c: Context) = manager(c).cancelAll()
 
     internal fun done(app: Context, id: Int, text: Int, number: String) { val c = Lang.wrap(app); manager(c).notify(id, base(c, if (id == RECENT_ID) RECENT else STOPPED, c.getString(text, Numbers.pretty(number)), null, R.string.n_hidden).setTimeoutAfter(6_000).setContentIntent(open(c, "number:$number")).build()) }
 }

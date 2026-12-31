@@ -119,7 +119,10 @@ class MainActivity : ComponentActivity() {
 }
 
 /** A page asked for from outside, such as by a notification. */
-object Go { var route by mutableStateOf<String?>(null) }
+object Go { var route by mutableStateOf<String?>(null)
+    private var shares = 0
+    /** A fresh Add page each time something is shared, so a second share never lands on the page still showing the first. */
+    fun add() = "add:${++shares}" }
 
 /** Asks the keyboard not to learn from anything typed here. */
 @OptIn(ExperimentalComposeUiApi::class)
@@ -130,7 +133,9 @@ private fun QuietKeyboard(content: @Composable () -> Unit) = InterceptPlatformTe
 internal fun Root(fresh: Boolean) {
     var opening by rememberSaveable { mutableStateOf(fresh) }; val ready = Repo.load != Repo.Load.LOADING; val place = rememberPlace()
     val screen = when { opening && !(ready && !Repo.state.opening) -> "opening"; !ready -> "wait"; Repo.load == Repo.Load.UNREADABLE -> "unreadable"; !Repo.state.setUp -> "setup"; Gate.shut -> "lock"; Repo.state.simple -> "simple"; else -> "app" }
-    LaunchedEffect(screen) { if (screen == "setup") { place.stack.clear(); place.tab.value = Tab.HOME } }
+    // Anything half typed is still there once the lock is opened, as it is when the phone is turned.
+    val kept = rememberSaveableStateHolder()
+    LaunchedEffect(screen) { if (screen == "setup") { place.stack.clear(); place.tab.value = Tab.HOME; kept.removeState("app"); kept.removeState("simple") } }
     LaunchedEffect(Unit) { while (true) { delay(20_000); Now.tick() } }
     if (Repo.unsaved) AlertDialog({ Repo.unsaved = false }, { TextButton({ Repo.unsaved = false }) { Text(s(R.string.done), color = P.ice, style = MaterialTheme.typography.labelLarge) } }, title = { Text(s(R.string.full), style = MaterialTheme.typography.headlineSmall) }, text = { Text(s(R.string.full_b), style = MaterialTheme.typography.bodyMedium) }, containerColor = P.solid)
     AnimatedContent(screen, transitionSpec = { fadeIn(tween(420)) togetherWith fadeOut(tween(240)) }, label = "root") { x -> when (x) {
@@ -139,8 +144,8 @@ internal fun Root(fresh: Boolean) {
         "unreadable" -> Backdrop { UnreadableScreen() }
         "setup" -> Backdrop { Setup() }
         "lock" -> Backdrop { LockScreen() }
-        "simple" -> SimpleShell(place)
-        else -> Shell(place)
+        "simple" -> kept.SaveableStateProvider("simple") { SimpleShell(place) }
+        else -> kept.SaveableStateProvider("app") { Shell(place) }
     } }
 }
 
@@ -176,7 +181,7 @@ fun Shell(place: Place) {
     SideEffect { (open - now).forEach(pages::removeState); open.clear(); open += now }
     BackHandler(stack.isNotEmpty()) { nav.back() }
     BackHandler(stack.isEmpty() && tab != Tab.HOME) { tab = Tab.HOME }
-    LaunchedEffect(Repo.incoming) { if (Repo.incoming != null) { pages.removeState("add:"); stack.clear(); stack.add("add:") } }
+    LaunchedEffect(Repo.incoming) { if (Repo.incoming != null) { stack.clear(); stack.add(Go.add()) } }
     LaunchedEffect(Go.route) { Go.route?.let { r -> Go.route = null; stack.clear(); if (r.startsWith("tab:")) Tab.entries.firstOrNull { it.name == r.drop(4) }?.let { tab = it } else stack.add(r) } }
     Backdrop {
         BoxWithConstraints {
@@ -199,7 +204,7 @@ fun Shell(place: Place) {
 @Composable
 fun SimpleShell(place: Place) { val stack = place.stack; val nav = remember { Nav(stack) { stack.clear() } }; val pages = rememberSaveableStateHolder()
     BackHandler(stack.isNotEmpty()) { nav.back() }
-    LaunchedEffect(Repo.incoming) { if (Repo.incoming != null) { pages.removeState("add:"); stack.clear(); stack.add("add:") } }
+    LaunchedEffect(Repo.incoming) { if (Repo.incoming != null) { stack.clear(); stack.add(Go.add()) } }
     LaunchedEffect(Go.route) { Go.route?.let { r -> Go.route = null; stack.clear(); if (!r.startsWith("tab:")) stack.add(r) else if (r == "tab:CALLS") stack.add("scalls") } }
     Backdrop { AnimatedContent(stack.lastOrNull(), transitionSpec = { (fadeIn(tween(240)) + slideInHorizontally(tween(260)) { if (targetState != null) it / 12 else -it / 14 }) togetherWith fadeOut(tween(150)) }, label = "simple") { r -> pages.SaveableStateProvider(r ?: "") { if (r == null) SimpleHome(nav) else Screen(r, nav) } } } }
 

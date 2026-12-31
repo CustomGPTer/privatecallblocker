@@ -81,7 +81,7 @@
     <string name="tip_rules_b">A quasi tutti basta la propria lista. Aggiungi un extra solo se un tipo di chiamata continua a disturbarti.</string>
     <string name="never_miss">Non perdere le chiamate importanti</string>
     <string name="repeat">Fai passare chi richiama</string>
-    <string name="repeat_b">Chiamare due volte in 5 minuti supera gli extra, ma non da un numero inventato o bloccato da te</string>
+    <string name="repeat_b">Due chiamate in 5 minuti superano gli extra. Non vale per i numeri nascosti, inventati o bloccati da te.</string>
     <string name="rang">Fai passare i numeri che ho chiamato</string>
     <string name="rang_b">Per 30 giorni dopo la tua chiamata</string>
     <string name="not_sure">Non ricordi cosa hai impostato?</string>
@@ -106,7 +106,7 @@
     <string name="add_tip_range">Per esempio 0203 812 blocca tutti i numeri che iniziano così</string>
     <string name="add_more">Scrivi il resto del numero</string>
     <string name="add_short">Aggiungi qualche cifra</string>
-    <string name="add_nothing">Non c’è nessun numero da incollare</string>
+    <string name="add_nothing">Lì non c’è nessun numero di telefono</string>
     <string name="add_emergency">I numeri di emergenza non si possono bloccare</string>
     <string name="add_covers">%1$s comprende %2$s numeri</string>
     <string name="add_wide">%1$s comprende %2$s numeri. Confermi?</string>
@@ -167,7 +167,7 @@
     <string name="history">Cronologia</string>
     <string name="history_none">Ancora nessuna chiamata da qui</string>
     <string name="tip_calls">Scorri a sinistra per bloccare</string>
-    <string name="tip_calls_b">Oppure tocca «Blocca». Ogni chiamata mostra perché è stata fermata o è passata. Quelle dei contatti non vengono mai salvate qui.</string>
+    <string name="tip_calls_b">Oppure tocca «Blocca». Ogni chiamata mostra perché è stata fermata o è passata. Quelle dei contatti restano qui solo se li hai bloccati.</string>
     <string name="calls_all">Tutte</string>
     <string name="calls_stopped">Fermate</string>
     <string name="calls_through">Passate</string>
@@ -262,7 +262,7 @@
     <string name="pr_2">Le tue liste sono cifrate</string>
     <string name="pr_2b">La chiave è nell’hardware sicuro del telefono e non ne esce mai</string>
     <string name="pr_3">I contatti restano privati</string>
-    <string name="pr_3b">Le chiamate di chi hai salvato non vengono mai registrate, e l’app vede i contatti solo se lo permetti</string>
+    <string name="pr_3b">Le chiamate di chi hai salvato vengono registrate solo se le hai bloccate, e l’app vede i contatti solo se lo permetti</string>
     <string name="pr_4">La cronologia è tua</string>
     <string name="pr_4b">Si elimina da sola dopo il tempo che scegli, o subito se preferisci</string>
     <string name="pr_5">Nessun tracciamento</string>
